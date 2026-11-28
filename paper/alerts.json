@@ -1,20 +1,6 @@
 [
  {
   "t": 1795568412,
-  "title": "📰 Dell earnings beat on AI strength, company authorizes $25 billion buyback - CNBC",
-  "message": "Risk: 🟢 news from a known outlet. Read before acting.\nMatched: earnings beat, buyback · via news.google.com",
-  "click": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0zMHE5bDhwdEJfa19fcjIxendtcFRoNDQ4OUJRcjlYdVVjN3R4cEZKSVRFTk16VDBPQW1NZXZGRk1yb0FOTm8zSEJUVDQyNU94RUFWaGVuRVZiRWNDajZGOWtPVnYyR1Z0QXl6M3RFcmFUOFnSAXhBVV95cUxOQjBwdGtodEVkTHJEcnZEMzVmRjVPM056UXpSeWtQZnRMQzUyb0p2VWFjeWNEVTZiVW94R1NUZ21zQjVvbVdZRGJ0c0ZrQW5uU2lmcHhpU2wwWEUzTTNpSjUxMU0xc1VmZDNNNU9MSDNJcFNxallNWXM?oc=5",
-  "priority": 3
- },
- {
-  "t": 1795568412,
-  "title": "📰 Best Buy (NYSE:BBY) Stock Surges After Earnings Beat as Holiday Sales Outlook Improves - Stocks Down Under",
-  "message": "Risk: 🟢 news from a known outlet. Read before acting.\nMatched: earnings beat, surges · via news.google.com",
-  "click": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZTTNCVnVOLTduOWRjcXE2RzVyMy1oSmFNSjdqbXdJUURFQU1mZFFCSV9MejQwN05xci1MWUFfdG9FOWNCSmxyaF9oSWRQVnoyVHdlN3BHam5GbWN1TlhvLWt5Qy1ZTEdQOVlOQ09RYmJieTJmN1lQWjlKRnlUNGc?oc=5",
-  "priority": 3
- },
- {
-  "t": 1795568412,
   "title": "🔥 Trending #1: Canton (CC)",
   "message": "Rank #25 · -5.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/canton-network",
@@ -417,6 +403,20 @@
   "title": "🔥 Trending #7: Bitway (BTW)",
   "message": "Rank #36 · +52.8% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 10/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/bitway",
+  "priority": 2
+ },
+ {
+  "t": 1795897530,
+  "title": "🔥 Trending #2: Variational X (VAR)",
+  "message": "Rank #938 · +394.8% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 10/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/variational-x",
+  "priority": 2
+ },
+ {
+  "t": 1795897530,
+  "title": "🔥 Trending #6: Monero (XMR)",
+  "message": "Rank #14 · +4.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 10/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/monero",
   "priority": 2
  }
 ]

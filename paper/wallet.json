@@ -608,7 +608,7 @@
  ],
  "started": 1793366521.920483,
  "btc_start": 77216,
- "last_report": "2026-11-27",
+ "last_report": "2026-11-28",
  "equity": [
   {
    "t": 1793366862,
@@ -1144,12 +1144,17 @@
    "t": 1795868401,
    "v": 81.87,
    "btc": 59301
+  },
+  {
+   "t": 1795897533,
+   "v": 81.87,
+   "btc": 59276
   }
  ],
  "mood": {
   "value": 10,
   "label": "Extreme Fear",
-  "t": 1795868397
+  "t": 1795897530
  },
  "learning": {
   "trending": {
@@ -1174,7 +1179,7 @@
   }
  },
  "pending": [],
- "updated": 1795868401,
+ "updated": 1795897533,
  "rewards": {
   "xp": 187.2,
   "level": "Chart reader",
@@ -1247,7 +1252,7 @@
    "Rising this hour": {
     "saves": 3,
     "missed": 3,
-    "neutral": 20,
+    "neutral": 21,
     "examples": [
      "$DESSA -51% (saved)",
      "$DESSA -52% (saved)",
@@ -1621,15 +1626,6 @@
   ],
   "pending_checks": [
    {
-    "id": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-    "chain": "solana",
-    "symbol": "CBUCKS",
-    "price": 0.007405,
-    "t": 1795783392,
-    "rule": "Rising this hour",
-    "reason": "not trending up this hour"
-   },
-   {
     "id": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
     "chain": "solana",
     "symbol": "JOB",
@@ -1637,22 +1633,21 @@
     "t": 1795836825,
     "rule": "Rising this hour",
     "reason": "not trending up this hour"
+   },
+   {
+    "id": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
+    "chain": "solana",
+    "symbol": "BRUH",
+    "price": 0.01314,
+    "t": 1795897533,
+    "rule": "Minimum holders",
+    "reason": "already pumped 187% (you'd be buying from early holders)"
    }
   ],
   "total_reward": -336.09999999999997,
   "trades": 23
  },
  "activity": [
-  {
-   "type": "sell",
-   "symbol": "ONDO",
-   "signal": "trending",
-   "eur": 3.51,
-   "pnl": -0.72,
-   "pct": -16.9,
-   "reason": "\ud83d\uded1 Stop loss (-16%)",
-   "t": 1794688627
-  },
   {
    "type": "skip",
    "symbol": "MIHAO",
@@ -2489,6 +2484,13 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
    "t": 1795868401
+  },
+  {
+   "type": "skip",
+   "symbol": "VAR",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
+   "t": 1795897533
   }
  ],
  "trend": {
