@@ -1154,12 +1154,17 @@
    "t": 1795915934,
    "v": 81.87,
    "btc": 59141
+  },
+  {
+   "t": 1795944219,
+   "v": 81.87,
+   "btc": 58772
   }
  ],
  "mood": {
   "value": 11,
   "label": "Extreme Fear",
-  "t": 1795915931
+  "t": 1795944217
  },
  "learning": {
   "trending": {
@@ -1184,7 +1189,7 @@
   }
  },
  "pending": [],
- "updated": 1795915934,
+ "updated": 1795944219,
  "rewards": {
   "xp": 187.2,
   "level": "Chart reader",
@@ -1257,7 +1262,7 @@
    "Rising this hour": {
     "saves": 3,
     "missed": 3,
-    "neutral": 21,
+    "neutral": 22,
     "examples": [
      "$DESSA -51% (saved)",
      "$DESSA -52% (saved)",
@@ -1631,15 +1636,6 @@
   ],
   "pending_checks": [
    {
-    "id": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
-    "chain": "solana",
-    "symbol": "JOB",
-    "price": 0.002785,
-    "t": 1795836825,
-    "rule": "Rising this hour",
-    "reason": "not trending up this hour"
-   },
-   {
     "id": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
     "chain": "solana",
     "symbol": "BRUH",
@@ -1653,13 +1649,6 @@
   "trades": 23
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "HYPE",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
-   "t": 1794701951
-  },
   {
    "type": "skip",
    "symbol": "KAVA",
@@ -2496,6 +2485,13 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.9%",
    "t": 1795915934
+  },
+  {
+   "type": "skip",
+   "symbol": "ARB",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
+   "t": 1795944219
   }
  ],
  "trend": {
