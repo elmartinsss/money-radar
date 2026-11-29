@@ -1,33 +1,5 @@
 [
  {
-  "t": 1795599945,
-  "title": "🔥 Trending #7: Ethereum (ETH)",
-  "message": "Rank #2 · -2.8% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/ethereum",
-  "priority": 2
- },
- {
-  "t": 1795635468,
-  "title": "🐸 Memecoin with real volume: $FIONA",
-  "message": "Liq $180.8k · Vol24h $1.3M · MC $2.7M\n1h +14.2% · 24h -9.83% · age 143h\nRugcheck: top 10 hold 13%, 24460 holders, pool 100% locked\nRisk: 🔴 gambling. Passed the safety filters, but it's a paid promo and most memecoins still go to 0.\nMarket mood: 13/100 Extreme Fear 🥶.",
-  "click": "https://dexscreener.com/solana/djbltx1hrgzzrjgj7cwtx6sn3d7tbliytkgwombuwtvb",
-  "priority": 3
- },
- {
-  "t": 1795635468,
-  "title": "🔥 Trending #1: Pepe Intelligence (PEI)",
-  "message": "Rank #808 · -12.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/pepe-intelligence",
-  "priority": 2
- },
- {
-  "t": 1795635468,
-  "title": "🔥 Trending #2: Non-Playable Shiba (NPS)",
-  "message": "Rank #876 · +373.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/non-playable-shiba",
-  "priority": 2
- },
- {
   "t": 1795635468,
   "title": "🔥 Trending #3: Variational X (VAR)",
   "message": "Rank #938 · -17.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
@@ -417,6 +389,34 @@
   "title": "🔥 Trending #7: Pump.fun (PUMP)",
   "message": "Rank #73 · -1.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 11/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/pump-fun",
+  "priority": 2
+ },
+ {
+  "t": 1795975574,
+  "title": "🔥 Trending #1: Derive (DRV)",
+  "message": "Rank #109 · +5.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 11/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/derive",
+  "priority": 2
+ },
+ {
+  "t": 1795975574,
+  "title": "🔥 Trending #2: Pepe Intelligence (PEI)",
+  "message": "Rank #820 · +284.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 11/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/pepe-intelligence",
+  "priority": 2
+ },
+ {
+  "t": 1795975574,
+  "title": "🔥 Trending #3: FIGHT (FIGHT)",
+  "message": "Rank #753 · +212.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 11/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/fight-2",
+  "priority": 2
+ },
+ {
+  "t": 1795975574,
+  "title": "🔥 Trending #6: PumpChan (PUMPCHAN)",
+  "message": "Rank #668 · +29.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 11/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/pumpchan",
   "priority": 2
  }
 ]

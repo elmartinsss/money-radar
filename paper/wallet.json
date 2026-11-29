@@ -608,7 +608,7 @@
  ],
  "started": 1793366521.920483,
  "btc_start": 77216,
- "last_report": "2026-11-28",
+ "last_report": "2026-11-29",
  "equity": [
   {
    "t": 1793366862,
@@ -1159,12 +1159,17 @@
    "t": 1795944219,
    "v": 81.87,
    "btc": 58772
+  },
+  {
+   "t": 1795975576,
+   "v": 81.87,
+   "btc": 59973
   }
  ],
  "mood": {
   "value": 11,
   "label": "Extreme Fear",
-  "t": 1795944217
+  "t": 1795975574
  },
  "learning": {
   "trending": {
@@ -1189,7 +1194,7 @@
   }
  },
  "pending": [],
- "updated": 1795944219,
+ "updated": 1795975576,
  "rewards": {
   "xp": 187.2,
   "level": "Chart reader",
@@ -1643,33 +1648,21 @@
     "t": 1795897533,
     "rule": "Minimum holders",
     "reason": "already pumped 187% (you'd be buying from early holders)"
+   },
+   {
+    "id": "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump",
+    "chain": "solana",
+    "symbol": "WOJAK",
+    "price": 0.001738,
+    "t": 1795975576,
+    "rule": "Buyers vs sellers",
+    "reason": "more sellers than buyers (0.6x)"
    }
   ],
   "total_reward": -336.09999999999997,
   "trades": 23
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "KAVA",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.2%",
-   "t": 1794725611
-  },
-  {
-   "type": "skip",
-   "symbol": "GATO",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.2%",
-   "t": 1794753303
-  },
-  {
-   "type": "skip",
-   "symbol": "IMD",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.2%",
-   "t": 1794753303
-  },
   {
    "type": "skip",
    "symbol": "MACCA",
@@ -2492,6 +2485,27 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
    "t": 1795944219
+  },
+  {
+   "type": "skip",
+   "symbol": "DRV",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
+   "t": 1795975576
+  },
+  {
+   "type": "skip",
+   "symbol": "PEI",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
+   "t": 1795975576
+  },
+  {
+   "type": "skip",
+   "symbol": "FIGHT",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
+   "t": 1795975576
   }
  ],
  "trend": {
