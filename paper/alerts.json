@@ -1,33 +1,5 @@
 [
  {
-  "t": 1795692386,
-  "title": "🔥 Trending #3: Zylo Ecosystem (ZYLO)",
-  "message": "Rank #735 · +17.7% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 11/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/zylo-ecosystem",
-  "priority": 2
- },
- {
-  "t": 1795692386,
-  "title": "🔥 Trending #7: Chainlink (LINK)",
-  "message": "Rank #16 · +6.8% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 11/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/chainlink",
-  "priority": 2
- },
- {
-  "t": 1795724912,
-  "title": "🔥 Trending #3: Hyperliquid (HYPE)",
-  "message": "Rank #10 · +1.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 11/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/hyperliquid",
-  "priority": 2
- },
- {
-  "t": 1795724912,
-  "title": "🔥 Trending #4: Monero (XMR)",
-  "message": "Rank #13 · -13.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 11/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/monero",
-  "priority": 2
- },
- {
   "t": 1795724912,
   "title": "🔥 Trending #7: Terra Luna Classic (LUNC)",
   "message": "Rank #139 · +3.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 11/100 Extreme Fear 🥶.",
@@ -417,6 +389,34 @@
   "title": "🔥 Trending #7: Akedo (AKE)",
   "message": "Rank #748 · -14.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 19/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/akedo",
+  "priority": 2
+ },
+ {
+  "t": 1796074791,
+  "title": "🔥 Trending #2: PumpChan (PUMPCHAN)",
+  "message": "Rank #680 · +15.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 19/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/pumpchan",
+  "priority": 2
+ },
+ {
+  "t": 1796074791,
+  "title": "🔥 Trending #3: Extended (XTEN)",
+  "message": "Rank #406 · +0.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 19/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/extended-2",
+  "priority": 2
+ },
+ {
+  "t": 1796074791,
+  "title": "🔥 Trending #4: Pearl (PEARL)",
+  "message": "Rank #85 · -4.8% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 19/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/pearl-2",
+  "priority": 2
+ },
+ {
+  "t": 1796074791,
+  "title": "🔥 Trending #7: USDC (USDC)",
+  "message": "Rank #5 · -0.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 19/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/usd-coin",
   "priority": 2
  }
 ]

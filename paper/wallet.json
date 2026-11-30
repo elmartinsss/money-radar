@@ -12,7 +12,7 @@
    "eur": 4.06955,
    "paid": 4.09,
    "time": 1795568420.470124,
-   "last": 400.0,
+   "last": 413.73,
    "liq0": null,
    "feats": {
     "signal": "momentum",
@@ -20,7 +20,7 @@
     "time": "night (UTC 0-6)"
    },
    "expected": -14.5,
-   "peak": 400.0
+   "peak": 413.73
   }
  ],
  "history": [
@@ -608,7 +608,7 @@
  ],
  "started": 1793366521.920483,
  "btc_start": 77216,
- "last_report": "2026-11-29",
+ "last_report": "2026-11-30",
  "equity": [
   {
    "t": 1793366862,
@@ -1174,12 +1174,17 @@
    "t": 1796027663,
    "v": 81.87,
    "btc": 59503
+  },
+  {
+   "t": 1796074793,
+   "v": 82.02,
+   "btc": 58774
   }
  ],
  "mood": {
   "value": 19,
   "label": "Extreme Fear",
-  "t": 1796027661
+  "t": 1796074791
  },
  "learning": {
   "trending": {
@@ -1204,7 +1209,7 @@
   }
  },
  "pending": [],
- "updated": 1796027663,
+ "updated": 1796074794,
  "rewards": {
   "xp": 187.2,
   "level": "Chart reader",
@@ -1324,7 +1329,7 @@
    "Buyers vs sellers": {
     "saves": 0,
     "missed": 0,
-    "neutral": 4,
+    "neutral": 5,
     "examples": []
    },
    "Top-10 wallet limit": {
@@ -1651,15 +1656,6 @@
   ],
   "pending_checks": [
    {
-    "id": "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump",
-    "chain": "solana",
-    "symbol": "WOJAK",
-    "price": 0.001738,
-    "t": 1795975576,
-    "rule": "Buyers vs sellers",
-    "reason": "more sellers than buyers (0.6x)"
-   },
-   {
     "id": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
     "chain": "solana",
     "symbol": "BRUH",
@@ -1673,20 +1669,6 @@
   "trades": 23
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "ZEC",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
-   "t": 1794808391
-  },
-  {
-   "type": "skip",
-   "symbol": "MACCA",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.2%",
-   "t": 1794841563
-  },
   {
    "type": "skip",
    "symbol": "LIT",
@@ -2516,6 +2498,20 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
    "t": 1796027663
+  },
+  {
+   "type": "skip",
+   "symbol": "PUMPCHAN",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
+   "t": 1796074793
+  },
+  {
+   "type": "skip",
+   "symbol": "XTEN",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
+   "t": 1796074793
   }
  ],
  "trend": {
