@@ -1164,12 +1164,17 @@
    "t": 1795975576,
    "v": 81.87,
    "btc": 59973
+  },
+  {
+   "t": 1795997439,
+   "v": 81.87,
+   "btc": 59957
   }
  ],
  "mood": {
-  "value": 11,
+  "value": 19,
   "label": "Extreme Fear",
-  "t": 1795975574
+  "t": 1795997436
  },
  "learning": {
   "trending": {
@@ -1194,7 +1199,7 @@
   }
  },
  "pending": [],
- "updated": 1795975576,
+ "updated": 1795997439,
  "rewards": {
   "xp": 187.2,
   "level": "Chart reader",
@@ -1305,7 +1310,7 @@
    "Minimum holders": {
     "saves": 2,
     "missed": 0,
-    "neutral": 1,
+    "neutral": 2,
     "examples": [
      "$Anakin -62% (saved)",
      "$BLOB -55% (saved)"
@@ -1641,15 +1646,6 @@
   ],
   "pending_checks": [
    {
-    "id": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
-    "chain": "solana",
-    "symbol": "BRUH",
-    "price": 0.01314,
-    "t": 1795897533,
-    "rule": "Minimum holders",
-    "reason": "already pumped 187% (you'd be buying from early holders)"
-   },
-   {
     "id": "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump",
     "chain": "solana",
     "symbol": "WOJAK",
@@ -1663,34 +1659,6 @@
   "trades": 23
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "MACCA",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.2%",
-   "t": 1794772599
-  },
-  {
-   "type": "skip",
-   "symbol": "MIHAO",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.2%",
-   "t": 1794772599
-  },
-  {
-   "type": "skip",
-   "symbol": "BTC",
-   "signal": "fear_dip",
-   "reason": "below its 50-day average (downtrend), not buying",
-   "t": 1794786891
-  },
-  {
-   "type": "skip",
-   "symbol": "VVV",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
-   "t": 1794808391
-  },
   {
    "type": "skip",
    "symbol": "PENGU",
@@ -2506,6 +2474,34 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
    "t": 1795975576
+  },
+  {
+   "type": "skip",
+   "symbol": "BTC",
+   "signal": "fear_dip",
+   "reason": "below its 50-day average (downtrend), not buying",
+   "t": 1795997439
+  },
+  {
+   "type": "skip",
+   "symbol": "WLFI",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.9%",
+   "t": 1795997439
+  },
+  {
+   "type": "skip",
+   "symbol": "EVAA",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.9%",
+   "t": 1795997439
+  },
+  {
+   "type": "skip",
+   "symbol": "PENGU",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.9%",
+   "t": 1795997439
   }
  ],
  "trend": {
@@ -2518,7 +2514,7 @@
    "up": true
   },
   "bitcoin": {
-   "day": "2026-11-29",
+   "day": "2026-11-30",
    "up": false
   },
   "NVDA": {

@@ -1,54 +1,5 @@
 [
  {
-  "t": 1795635468,
-  "title": "🔥 Trending #3: Variational X (VAR)",
-  "message": "Rank #938 · -17.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/variational-x",
-  "priority": 2
- },
- {
-  "t": 1795660095,
-  "title": "🔥 Trending #1: Venice Token (VVV)",
-  "message": "Rank #53 · +22.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 11/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/venice-token",
-  "priority": 2
- },
- {
-  "t": 1795660095,
-  "title": "🔥 Trending #2: Pearl (PEARL)",
-  "message": "Rank #78 · -3.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 11/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/pearl-2",
-  "priority": 2
- },
- {
-  "t": 1795660095,
-  "title": "🔥 Trending #3: Pudgy Penguins (PENGU)",
-  "message": "Rank #126 · +6.3% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 11/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/pudgy-penguins",
-  "priority": 2
- },
- {
-  "t": 1795660095,
-  "title": "🔥 Trending #4: Bitcoin (BTC)",
-  "message": "Rank #1 · +3.3% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 11/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/bitcoin",
-  "priority": 2
- },
- {
-  "t": 1795660095,
-  "title": "🔥 Trending #5: Pieverse (PIEVERSE)",
-  "message": "Rank #67 · +30.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 11/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/pieverse",
-  "priority": 2
- },
- {
-  "t": 1795660095,
-  "title": "🔥 Trending #6: Monad (MON)",
-  "message": "Rank #196 · +19.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 11/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/monad",
-  "priority": 2
- },
- {
   "t": 1795660095,
   "title": "🔥 Trending #7: Lighter (LIT)",
   "message": "Rank #89 · +6.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 11/100 Extreme Fear 🥶.",
@@ -417,6 +368,55 @@
   "title": "🔥 Trending #6: PumpChan (PUMPCHAN)",
   "message": "Rank #668 · +29.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 11/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/pumpchan",
+  "priority": 2
+ },
+ {
+  "t": 1795997436,
+  "title": "🔥 Trending #1: World Liberty Financial (WLFI)",
+  "message": "Rank #98 · -8.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 19/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/world-liberty-financial",
+  "priority": 2
+ },
+ {
+  "t": 1795997436,
+  "title": "🔥 Trending #2: EVAA Protocol (EVAA)",
+  "message": "Rank #358 · +218.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 19/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/evaa-protocol",
+  "priority": 2
+ },
+ {
+  "t": 1795997436,
+  "title": "🔥 Trending #3: Pudgy Penguins (PENGU)",
+  "message": "Rank #129 · +1.7% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 19/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/pudgy-penguins",
+  "priority": 2
+ },
+ {
+  "t": 1795997436,
+  "title": "🔥 Trending #4: FIGHT (FIGHT)",
+  "message": "Rank #605 · +344.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 19/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/fight-2",
+  "priority": 2
+ },
+ {
+  "t": 1795997436,
+  "title": "🔥 Trending #5: Solana (SOL)",
+  "message": "Rank #7 · +1.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 19/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/solana",
+  "priority": 2
+ },
+ {
+  "t": 1795997436,
+  "title": "🔥 Trending #6: Official Trump (TRUMP)",
+  "message": "Rank #150 · -6.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 19/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/official-trump",
+  "priority": 2
+ },
+ {
+  "t": 1795997436,
+  "title": "🔥 Trending #7: Lighter (LIT)",
+  "message": "Rank #80 · +12.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 19/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/lighter",
   "priority": 2
  }
 ]
