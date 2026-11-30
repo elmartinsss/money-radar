@@ -1,26 +1,5 @@
 [
  {
-  "t": 1795660095,
-  "title": "🔥 Trending #7: Lighter (LIT)",
-  "message": "Rank #89 · +6.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 11/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/lighter",
-  "priority": 2
- },
- {
-  "t": 1795692386,
-  "title": "🔥 Trending #1: Commander Vrax (VRAX)",
-  "message": "Rank #952 · +0.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 11/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/commander-vrax-4",
-  "priority": 2
- },
- {
-  "t": 1795692386,
-  "title": "🔥 Trending #2: Non-Playable Shiba (NPS)",
-  "message": "Rank #894 · -3.8% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 11/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/non-playable-shiba",
-  "priority": 2
- },
- {
   "t": 1795692386,
   "title": "🔥 Trending #3: Zylo Ecosystem (ZYLO)",
   "message": "Rank #735 · +17.7% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 11/100 Extreme Fear 🥶.",
@@ -417,6 +396,27 @@
   "title": "🔥 Trending #7: Lighter (LIT)",
   "message": "Rank #80 · +12.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 19/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/lighter",
+  "priority": 2
+ },
+ {
+  "t": 1796027661,
+  "title": "🔥 Trending #3: Bitcoin (BTC)",
+  "message": "Rank #1 · +1.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 19/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/bitcoin",
+  "priority": 2
+ },
+ {
+  "t": 1796027661,
+  "title": "🔥 Trending #5: Euler (EUL)",
+  "message": "Rank #525 · +102.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 19/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/euler",
+  "priority": 2
+ },
+ {
+  "t": 1796027661,
+  "title": "🔥 Trending #7: Akedo (AKE)",
+  "message": "Rank #748 · -14.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 19/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/akedo",
   "priority": 2
  }
 ]

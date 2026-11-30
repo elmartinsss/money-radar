@@ -1169,12 +1169,17 @@
    "t": 1795997439,
    "v": 81.87,
    "btc": 59957
+  },
+  {
+   "t": 1796027663,
+   "v": 81.87,
+   "btc": 59503
   }
  ],
  "mood": {
   "value": 19,
   "label": "Extreme Fear",
-  "t": 1795997436
+  "t": 1796027661
  },
  "learning": {
   "trending": {
@@ -1199,7 +1204,7 @@
   }
  },
  "pending": [],
- "updated": 1795997439,
+ "updated": 1796027663,
  "rewards": {
   "xp": 187.2,
   "level": "Chart reader",
@@ -1653,19 +1658,21 @@
     "t": 1795975576,
     "rule": "Buyers vs sellers",
     "reason": "more sellers than buyers (0.6x)"
+   },
+   {
+    "id": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
+    "chain": "solana",
+    "symbol": "BRUH",
+    "price": 0.02013,
+    "t": 1796027663,
+    "rule": "Liquidity vs size",
+    "reason": "thin liquidity for its size (1.8% of market cap)"
    }
   ],
   "total_reward": -336.09999999999997,
   "trades": 23
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "PENGU",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
-   "t": 1794808391
-  },
   {
    "type": "skip",
    "symbol": "ZEC",
@@ -2502,6 +2509,13 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.9%",
    "t": 1795997439
+  },
+  {
+   "type": "skip",
+   "symbol": "BTC",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
+   "t": 1796027663
   }
  ],
  "trend": {
