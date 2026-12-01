@@ -1179,12 +1179,17 @@
    "t": 1796074793,
    "v": 82.02,
    "btc": 58774
+  },
+  {
+   "t": 1796120017,
+   "v": 82.02,
+   "btc": 60883
   }
  ],
  "mood": {
-  "value": 19,
+  "value": 12,
   "label": "Extreme Fear",
-  "t": 1796074791
+  "t": 1796120015
  },
  "learning": {
   "trending": {
@@ -1209,9 +1214,9 @@
   }
  },
  "pending": [],
- "updated": 1796074794,
+ "updated": 1796120017,
  "rewards": {
-  "xp": 187.2,
+  "xp": 192.2,
   "level": "Chart reader",
   "medals": [
    {
@@ -1292,11 +1297,12 @@
     ]
    },
    "Liquidity vs size": {
-    "saves": 0,
+    "saves": 1,
     "missed": 1,
     "neutral": 14,
     "examples": [
-     "$BLOB +105% (missed)"
+     "$BLOB +105% (missed)",
+     "$BRUH -43% (saved)"
     ]
    },
    "Minimum age": {
@@ -1654,49 +1660,11 @@
     }
    }
   ],
-  "pending_checks": [
-   {
-    "id": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
-    "chain": "solana",
-    "symbol": "BRUH",
-    "price": 0.02013,
-    "t": 1796027663,
-    "rule": "Liquidity vs size",
-    "reason": "thin liquidity for its size (1.8% of market cap)"
-   }
-  ],
+  "pending_checks": [],
   "total_reward": -336.09999999999997,
   "trades": 23
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "LIT",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.2%",
-   "t": 1794841563
-  },
-  {
-   "type": "skip",
-   "symbol": "GATO",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.2%",
-   "t": 1794841563
-  },
-  {
-   "type": "skip",
-   "symbol": "BP",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.2%",
-   "t": 1794872669
-  },
-  {
-   "type": "skip",
-   "symbol": "BTC",
-   "signal": "fear_dip",
-   "reason": "below its 50-day average (downtrend), not buying",
-   "t": 1794892614
-  },
   {
    "type": "skip",
    "symbol": "BP",
@@ -2512,6 +2480,34 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
    "t": 1796074793
+  },
+  {
+   "type": "skip",
+   "symbol": "BTC",
+   "signal": "fear_dip",
+   "reason": "below its 50-day average (downtrend), not buying",
+   "t": 1796120017
+  },
+  {
+   "type": "skip",
+   "symbol": "EVAA",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
+   "t": 1796120017
+  },
+  {
+   "type": "skip",
+   "symbol": "XTEN",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
+   "t": 1796120017
+  },
+  {
+   "type": "skip",
+   "symbol": "SUI",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
+   "t": 1796120017
   }
  ],
  "trend": {
@@ -2524,7 +2520,7 @@
    "up": true
   },
   "bitcoin": {
-   "day": "2026-11-30",
+   "day": "2026-12-01",
    "up": false
   },
   "NVDA": {
