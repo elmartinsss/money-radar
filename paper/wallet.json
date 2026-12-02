@@ -1,28 +1,7 @@
 {
  "start_eur": 100,
- "cash": 77.64181690135055,
- "positions": [
-  {
-   "kind": "stock",
-   "id": "TSLA",
-   "chain": null,
-   "symbol": "TSLA",
-   "signal": "momentum",
-   "entry": 384.68,
-   "eur": 4.06955,
-   "paid": 4.09,
-   "time": 1795568420.470124,
-   "last": 413.73,
-   "liq0": null,
-   "feats": {
-    "signal": "momentum",
-    "mood": "extreme fear",
-    "time": "night (UTC 0-6)"
-   },
-   "expected": -14.5,
-   "peak": 413.73
-  }
- ],
+ "cash": 82.10974969493223,
+ "positions": [],
  "history": [
   {
    "kind": "cg",
@@ -604,6 +583,31 @@
    "reason": "\u23f0 Time's up (7 days)",
    "pnl_eur": -0.04,
    "pnl_pct": -0.9
+  },
+  {
+   "kind": "stock",
+   "id": "TSLA",
+   "chain": null,
+   "symbol": "TSLA",
+   "signal": "momentum",
+   "entry": 384.68,
+   "eur": 4.06955,
+   "paid": 4.09,
+   "time": 1795568420.470124,
+   "last": 424.46,
+   "liq0": null,
+   "feats": {
+    "signal": "momentum",
+    "mood": "extreme fear",
+    "time": "night (UTC 0-6)"
+   },
+   "expected": -14.5,
+   "peak": 424.46,
+   "exit": 424.46,
+   "exit_time": 1796198712.4391618,
+   "reason": "\u23f0 Time's up (7 days)",
+   "pnl_eur": 0.38,
+   "pnl_pct": 9.2
   }
  ],
  "started": 1793366521.920483,
@@ -1184,12 +1188,17 @@
    "t": 1796120017,
    "v": 82.02,
    "btc": 60883
+  },
+  {
+   "t": 1796198712,
+   "v": 82.11,
+   "btc": 60560
   }
  ],
  "mood": {
   "value": 12,
   "label": "Extreme Fear",
-  "t": 1796120015
+  "t": 1796198710
  },
  "learning": {
   "trending": {
@@ -1197,26 +1206,26 @@
    "wins": 2,
    "win_rate": 9,
    "avg_pct": -15.2,
-   "shrunk_pct": -14.9,
+   "shrunk_pct": -14.5,
    "t": -4.45,
    "mult": 1.0,
    "status": "still learning (22/30 trades)"
   },
   "momentum": {
-   "n": 1,
-   "wins": 0,
-   "win_rate": 0,
-   "avg_pct": -0.9,
-   "shrunk_pct": -14.0,
-   "t": 0,
+   "n": 2,
+   "wins": 1,
+   "win_rate": 50,
+   "avg_pct": 4.1,
+   "shrunk_pct": -12.0,
+   "t": 0.82,
    "mult": 1.0,
-   "status": "still learning (1/30 trades)"
+   "status": "still learning (2/30 trades)"
   }
  },
  "pending": [],
- "updated": 1796120017,
+ "updated": 1796198712,
  "rewards": {
-  "xp": 192.2,
+  "xp": 211.4,
   "level": "Chart reader",
   "medals": [
    {
@@ -1238,8 +1247,8 @@
     "t": 1794186530
    }
   ],
-  "confidence": -10.16,
-  "streak": 0,
+  "confidence": -6.29,
+  "streak": 1,
   "best_streak": 1,
   "situations": {
    "signal=trending": {
@@ -1268,9 +1277,9 @@
     "sq": 3253.97
    },
    "time=night (UTC 0-6)": {
-    "n": 13,
-    "sum": -186.8,
-    "sq": 4264.36
+    "n": 14,
+    "sum": -177.60000000000002,
+    "sq": 4349.0
    },
    "mood=neutral": {
     "n": 1,
@@ -1278,9 +1287,14 @@
     "sq": 139.24
    },
    "signal=momentum": {
+    "n": 2,
+    "sum": 8.299999999999999,
+    "sq": 85.44999999999999
+   },
+   "mood=extreme fear": {
     "n": 1,
-    "sum": -0.9,
-    "sq": 0.81
+    "sum": 9.2,
+    "sq": 84.63999999999999
    }
   },
   "rules": {
@@ -1658,48 +1672,26 @@
      "mood": "fear",
      "time": "evening (UTC 18-24)"
     }
+   },
+   {
+    "t": 1796198712,
+    "symbol": "TSLA",
+    "signal": "momentum",
+    "reward": 9.2,
+    "reason": "\u23f0 Time's up (7 days)",
+    "lesson": "Small win. After fees, every win counts.",
+    "situation": {
+     "signal": "momentum",
+     "mood": "extreme fear",
+     "time": "night (UTC 0-6)"
+    }
    }
   ],
   "pending_checks": [],
-  "total_reward": -336.09999999999997,
-  "trades": 23
+  "total_reward": -326.9,
+  "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "BP",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
-   "t": 1794892614
-  },
-  {
-   "type": "skip",
-   "symbol": "BTC",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
-   "t": 1794892614
-  },
-  {
-   "type": "skip",
-   "symbol": "LIT",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
-   "t": 1794892614
-  },
-  {
-   "type": "skip",
-   "symbol": "GATO",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.2%",
-   "t": 1794926517
-  },
-  {
-   "type": "skip",
-   "symbol": "PEARL",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.2%",
-   "t": 1794926517
-  },
   {
    "type": "sell",
    "symbol": "TSLA",
@@ -2508,6 +2500,44 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
    "t": 1796120017
+  },
+  {
+   "type": "sell",
+   "symbol": "TSLA",
+   "signal": "momentum",
+   "eur": 4.47,
+   "pnl": 0.38,
+   "pct": 9.2,
+   "reason": "\u23f0 Time's up (7 days)",
+   "t": 1796198712
+  },
+  {
+   "type": "skip",
+   "symbol": "BTC",
+   "signal": "fear_dip",
+   "reason": "below its 50-day average (downtrend), not buying",
+   "t": 1796198712
+  },
+  {
+   "type": "skip",
+   "symbol": "MON",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1796198712
+  },
+  {
+   "type": "skip",
+   "symbol": "RITUAL",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1796198712
+  },
+  {
+   "type": "skip",
+   "symbol": "EVAA",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1796198712
   }
  ],
  "trend": {
@@ -2520,7 +2550,7 @@
    "up": true
   },
   "bitcoin": {
-   "day": "2026-12-01",
+   "day": "2026-12-02",
    "up": false
   },
   "NVDA": {

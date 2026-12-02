@@ -1,68 +1,5 @@
 [
  {
-  "t": 1795749140,
-  "title": "🔥 Trending #7: Zylo Ecosystem (ZYLO)",
-  "message": "Rank #726 · +11.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/zylo-ecosystem",
-  "priority": 2
- },
- {
-  "t": 1795783391,
-  "title": "📰 Binance job listing points to potential expansion into on-chain IPOs - Crypto News",
-  "message": "Risk: 🟢 news from a known outlet. Read before acting.\nMatched: listing, binance · via news.google.com",
-  "click": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUC1pN1VoeG00ZjNVOXl0T3g3czdjekRITXpNakhzWkVIZkVBb0hYZkhMaF9ld2dpQUNIejB6TDA2NGp0b3pLczc3M3NwYk9KMG5QaTZPeEVGcWgtYS1rX0czOFByQjFEUkc3WmRpSzYteS1oaFRvMGhOeE9Xd3VQdVpubTd2b200WTd0aEg4Vk1HNHc?oc=5",
-  "priority": 3
- },
- {
-  "t": 1795783391,
-  "title": "🔥 Trending #2: Portal (PORTAL)",
-  "message": "Rank #718 · +90.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/portal-2",
-  "priority": 2
- },
- {
-  "t": 1795783391,
-  "title": "🔥 Trending #5: Pons (PONS)",
-  "message": "Rank #307 · +27.3% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/pons",
-  "priority": 2
- },
- {
-  "t": 1795783391,
-  "title": "🔥 Trending #7: Sui (SUI)",
-  "message": "Rank #31 · +3.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/sui",
-  "priority": 2
- },
- {
-  "t": 1795815631,
-  "title": "🐸 Memecoin with real volume: $JOB",
-  "message": "Liq $156.9k · Vol24h $438.8k · MC $2.1M\n1h +3.27% · 24h +31.6% · age 746h\nRugcheck: top 10 hold 7%, 7597 holders, pool 100% locked\nRisk: 🔴 gambling. Passed the safety filters, but it's a paid promo and most memecoins still go to 0.\nMarket mood: 12/100 Extreme Fear 🥶.",
-  "click": "https://dexscreener.com/solana/hauvbmnthcfmg9srxmvz1gaxnpu955hkpdsasc2cx4c8",
-  "priority": 3
- },
- {
-  "t": 1795815631,
-  "title": "🔥 Trending #3: PumpChan (PUMPCHAN)",
-  "message": "Rank #861 · +0.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/pumpchan",
-  "priority": 2
- },
- {
-  "t": 1795815631,
-  "title": "🔥 Trending #6: Hyperliquid (HYPE)",
-  "message": "Rank #10 · +1.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/hyperliquid",
-  "priority": 2
- },
- {
-  "t": 1795836822,
-  "title": "🔥 Trending #1: Portal (PORTAL)",
-  "message": "Rank #911 · +24.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 10/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/portal-2",
-  "priority": 2
- },
- {
   "t": 1795836822,
   "title": "🔥 Trending #2: Pepe (PEPE)",
   "message": "Rank #52 · -2.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 10/100 Extreme Fear 🥶.",
@@ -417,6 +354,69 @@
   "title": "🔥 Trending #7: Ondo (ONDO)",
   "message": "Rank #55 · +5.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/ondo-finance",
+  "priority": 2
+ },
+ {
+  "t": 1796198710,
+  "title": "📰 Binance Will List Monad (MON) with Seed Tag Applied - Binance",
+  "message": "Risk: 🟢 news from a known outlet. Read before acting.\nMatched: will list, binance · via news.google.com",
+  "click": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaTBrTEpiLVJKSEZiYm13dDZRbkJUajA1ZVRNWm9SZV9yZ1NHeVZwT2tmWjZZWVpUTUJUOHM5SEZ2bjhPUlRTLUtOSmJuU1dSS1A2blNuRlZRMjNycnNLeWxrMkgxbmpGaWtVT0E2cVBib2dkcW5FMEZiTC1adGtJOHZ1Q3Ntb3lVTFVIaFlGdkk?oc=5",
+  "priority": 3
+ },
+ {
+  "t": 1796198710,
+  "title": "📰 Binance Announces Long-Awaited Monad Listing With 850 Million MON Allocated to Future Campaigns - Kriptofoni",
+  "message": "Risk: 🟢 news from a known outlet. Read before acting.\nMatched: listing, binance · via news.google.com",
+  "click": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KbjRnSGtDT3ZVSTE3OFVUQjREekFzZlZLUGhmc3lDbVZpNTBjX1lxOGFyUlhmbER5bkpwTWlSaWFNaUhOOEc4V2NVMHB6U2RuSGY0TVh2S1RYTzRsdTgxY3BRaGxFZ1JqajNXOU5n?oc=5",
+  "priority": 3
+ },
+ {
+  "t": 1796198710,
+  "title": "🔥 Trending #1: Monad (MON)",
+  "message": "Rank #140 · +4.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/monad",
+  "priority": 2
+ },
+ {
+  "t": 1796198710,
+  "title": "🔥 Trending #2: Ritual (RITUAL)",
+  "message": "Rank #122 · +623.8% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/ritual",
+  "priority": 2
+ },
+ {
+  "t": 1796198710,
+  "title": "🔥 Trending #3: EVAA Protocol (EVAA)",
+  "message": "Rank #210 · +30.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/evaa-protocol",
+  "priority": 2
+ },
+ {
+  "t": 1796198710,
+  "title": "🔥 Trending #4: NEAR Protocol (NEAR)",
+  "message": "Rank #23 · -4.8% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/near",
+  "priority": 2
+ },
+ {
+  "t": 1796198710,
+  "title": "🔥 Trending #5: World Liberty Financial (WLFI)",
+  "message": "Rank #110 · +5.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/world-liberty-financial",
+  "priority": 2
+ },
+ {
+  "t": 1796198710,
+  "title": "🔥 Trending #6: Sui (SUI)",
+  "message": "Rank #31 · -1.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/sui",
+  "priority": 2
+ },
+ {
+  "t": 1796198710,
+  "title": "🔥 Trending #7: Solana (SOL)",
+  "message": "Rank #7 · -0.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/solana",
   "priority": 2
  }
 ]

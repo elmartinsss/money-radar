@@ -1,21 +1,21 @@
 # 📝 Paper wallet (fake money)
 
-Started 2026-10-30 with **100€** · now **82.02€ (-18.0%)** · cash 77.64€
+Started 2026-10-30 with **100€** · now **82.11€ (-17.9%)** · cash 82.11€
 
-Closed trades: 23 · wins: 2
+Closed trades: 24 · wins: 3
 
-_Updated 2026-12-01 12:13 Vilnius time._
+_Updated 2026-12-02 10:05 Vilnius time._
 
 ## Open positions
 
 | Coin | Signal | Bought | Value now | Change |
 |---|---|---|---|---|
-| TSLA | momentum | 4.09€ | 4.38€ | +7.0% |
 
 ## Last 30 closed trades
 
 | Coin | Signal | Result | Why |
 |---|---|---|---|
+| TSLA | momentum | +0.38€ (+9.2%) | ⏰ Time's up (7 days) |
 | TSLA | momentum | -0.04€ (-0.9%) | ⏰ Time's up (7 days) |
 | ONDO | trending | -0.72€ (-16.9%) | 🛑 Stop loss (-16%) |
 | PEPE | trending | -0.75€ (-17.8%) | 🛑 Stop loss (-17%) |
