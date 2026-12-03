@@ -1193,12 +1193,17 @@
    "t": 1796198712,
    "v": 82.11,
    "btc": 60560
+  },
+  {
+   "t": 1796292743,
+   "v": 82.11,
+   "btc": 53808
   }
  ],
  "mood": {
-  "value": 12,
+  "value": 13,
   "label": "Extreme Fear",
-  "t": 1796198710
+  "t": 1796292742
  },
  "learning": {
   "trending": {
@@ -1223,7 +1228,7 @@
   }
  },
  "pending": [],
- "updated": 1796198712,
+ "updated": 1796292743,
  "rewards": {
   "xp": 211.4,
   "level": "Chart reader",
@@ -1687,42 +1692,30 @@
     }
    }
   ],
-  "pending_checks": [],
+  "pending_checks": [
+   {
+    "id": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+    "chain": "solana",
+    "symbol": "CBUCKS",
+    "price": 0.003013,
+    "t": 1796292743,
+    "rule": "Rising this hour",
+    "reason": "not trending up this hour"
+   },
+   {
+    "id": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
+    "chain": "solana",
+    "symbol": "BRUH",
+    "price": 0.01036,
+    "t": 1796292743,
+    "rule": "Rising this hour",
+    "reason": "not trending up this hour"
+   }
+  ],
   "total_reward": -326.9,
   "trades": 24
  },
  "activity": [
-  {
-   "type": "sell",
-   "symbol": "TSLA",
-   "signal": "momentum",
-   "eur": 4.15,
-   "pnl": -0.04,
-   "pct": -0.9,
-   "reason": "\u23f0 Time's up (7 days)",
-   "t": 1794955266
-  },
-  {
-   "type": "skip",
-   "symbol": "BTC",
-   "signal": "fear_dip",
-   "reason": "below its 50-day average (downtrend), not buying",
-   "t": 1794955266
-  },
-  {
-   "type": "skip",
-   "symbol": "NEAR",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
-   "t": 1794955266
-  },
-  {
-   "type": "skip",
-   "symbol": "BREV",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.9%",
-   "t": 1794974052
-  },
   {
    "type": "skip",
    "symbol": "NEAR",
@@ -2538,6 +2531,34 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
    "t": 1796198712
+  },
+  {
+   "type": "skip",
+   "symbol": "BTC",
+   "signal": "fear_dip",
+   "reason": "below its 50-day average (downtrend), not buying",
+   "t": 1796292743
+  },
+  {
+   "type": "skip",
+   "symbol": "BTC",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1796292743
+  },
+  {
+   "type": "skip",
+   "symbol": "QTC",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1796292743
+  },
+  {
+   "type": "skip",
+   "symbol": "ALGO",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1796292743
   }
  ],
  "trend": {
@@ -2550,7 +2571,7 @@
    "up": true
   },
   "bitcoin": {
-   "day": "2026-12-02",
+   "day": "2026-12-03",
    "up": false
   },
   "NVDA": {
