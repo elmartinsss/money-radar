@@ -1208,12 +1208,17 @@
    "t": 1796400008,
    "v": 82.11,
    "btc": 51162
+  },
+  {
+   "t": 1796425796,
+   "v": 82.11,
+   "btc": 43860
   }
  ],
  "mood": {
   "value": 6,
   "label": "Extreme Fear",
-  "t": 1796400006
+  "t": 1796425793
  },
  "learning": {
   "trending": {
@@ -1238,7 +1243,7 @@
   }
  },
  "pending": [],
- "updated": 1796400008,
+ "updated": 1796425796,
  "rewards": {
   "xp": 216.4,
   "level": "Chart reader",
@@ -1707,20 +1712,6 @@
   "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "GATO",
-   "signal": "memecoin",
-   "reason": "I remember losing in situations like this (similar trades), expecting -14.6%",
-   "t": 1795035543
-  },
-  {
-   "type": "skip",
-   "symbol": "WASTED",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
-   "t": 1795035543
-  },
   {
    "type": "skip",
    "symbol": "WSTAR",
@@ -2550,6 +2541,20 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
    "t": 1796368230
+  },
+  {
+   "type": "skip",
+   "symbol": "BTC",
+   "signal": "fear_dip",
+   "reason": "below its 50-day average (downtrend), not buying",
+   "t": 1796425796
+  },
+  {
+   "type": "skip",
+   "symbol": "SOL",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1796425796
   }
  ],
  "trend": {
@@ -2562,7 +2567,7 @@
    "up": true
   },
   "bitcoin": {
-   "day": "2026-12-04",
+   "day": "2026-12-05",
    "up": false
   },
   "NVDA": {
