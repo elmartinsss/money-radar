@@ -1,34 +1,6 @@
 [
  {
   "t": 1795915931,
-  "title": "🔥 Trending #3: Bitcoin (BTC)",
-  "message": "Rank #1 · -1.7% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 11/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/bitcoin",
-  "priority": 2
- },
- {
-  "t": 1795915931,
-  "title": "🔥 Trending #4: Pudgy Penguins (PENGU)",
-  "message": "Rank #131 · -4.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 11/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/pudgy-penguins",
-  "priority": 2
- },
- {
-  "t": 1795915931,
-  "title": "🔥 Trending #5: Solana (SOL)",
-  "message": "Rank #7 · -2.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 11/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/solana",
-  "priority": 2
- },
- {
-  "t": 1795915931,
-  "title": "🔥 Trending #6: USD1 (USD1)",
-  "message": "Rank #32 · -0.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 11/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/usd1-wlfi",
-  "priority": 2
- },
- {
-  "t": 1795915931,
   "title": "🔥 Trending #7: Chainlink (LINK)",
   "message": "Rank #16 · -4.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 11/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/chainlink",
@@ -417,6 +389,34 @@
   "title": "🔥 Trending #7: Quantus (QTC)",
   "message": "Rank #763 · +28.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 6/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/quantus",
+  "priority": 2
+ },
+ {
+  "t": 1796400006,
+  "title": "📉 NVDA -8.8% today",
+  "message": "Now $137.26 (prev close $150.57)\nRisk: 🟢 big stock, real move. Check the news for the reason.",
+  "click": "https://finance.yahoo.com/quote/NVDA",
+  "priority": 4
+ },
+ {
+  "t": 1796400006,
+  "title": "🔥 Trending #5: Bittensor (TAO)",
+  "message": "Rank #41 · -7.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 6/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/bittensor",
+  "priority": 2
+ },
+ {
+  "t": 1796400006,
+  "title": "🔥 Trending #6: Quantum Resistant Ledger (QRL)",
+  "message": "Rank #208 · -10.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 6/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/quantum-resistant-ledger",
+  "priority": 2
+ },
+ {
+  "t": 1796400006,
+  "title": "🔥 Trending #7: World Liberty Financial (WLFI)",
+  "message": "Rank #125 · -19.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 6/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/world-liberty-financial",
   "priority": 2
  }
 ]

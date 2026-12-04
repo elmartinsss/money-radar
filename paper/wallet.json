@@ -1203,12 +1203,17 @@
    "t": 1796368230,
    "v": 82.11,
    "btc": 51232
+  },
+  {
+   "t": 1796400008,
+   "v": 82.11,
+   "btc": 51162
   }
  ],
  "mood": {
   "value": 6,
   "label": "Extreme Fear",
-  "t": 1796368227
+  "t": 1796400006
  },
  "learning": {
   "trending": {
@@ -1233,9 +1238,9 @@
   }
  },
  "pending": [],
- "updated": 1796368230,
+ "updated": 1796400008,
  "rewards": {
-  "xp": 211.4,
+  "xp": 216.4,
   "level": "Chart reader",
   "medals": [
    {
@@ -1309,15 +1314,15 @@
   },
   "rules": {
    "Rising this hour": {
-    "saves": 3,
+    "saves": 4,
     "missed": 3,
-    "neutral": 22,
+    "neutral": 23,
     "examples": [
-     "$DESSA -51% (saved)",
      "$DESSA -52% (saved)",
      "$GATO +58% (missed)",
      "$GATO +59% (missed)",
-     "$BRUH -44% (saved)"
+     "$BRUH -44% (saved)",
+     "$BRUH -75% (saved)"
     ]
    },
    "Liquidity vs size": {
@@ -1697,26 +1702,7 @@
     }
    }
   ],
-  "pending_checks": [
-   {
-    "id": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-    "chain": "solana",
-    "symbol": "CBUCKS",
-    "price": 0.003013,
-    "t": 1796292743,
-    "rule": "Rising this hour",
-    "reason": "not trending up this hour"
-   },
-   {
-    "id": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
-    "chain": "solana",
-    "symbol": "BRUH",
-    "price": 0.01036,
-    "t": 1796292743,
-    "rule": "Rising this hour",
-    "reason": "not trending up this hour"
-   }
-  ],
+  "pending_checks": [],
   "total_reward": -326.9,
   "trades": 24
  },
