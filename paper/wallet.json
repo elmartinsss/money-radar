@@ -1218,12 +1218,17 @@
    "t": 1796444698,
    "v": 82.11,
    "btc": 44421
+  },
+  {
+   "t": 1796477950,
+   "v": 82.11,
+   "btc": 41764
   }
  ],
  "mood": {
   "value": 9,
   "label": "Extreme Fear",
-  "t": 1796444695
+  "t": 1796477948
  },
  "learning": {
   "trending": {
@@ -1248,7 +1253,7 @@
   }
  },
  "pending": [],
- "updated": 1796444698,
+ "updated": 1796477950,
  "rewards": {
   "xp": 216.4,
   "level": "Chart reader",
@@ -1717,13 +1722,6 @@
   "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "GATO",
-   "signal": "memecoin",
-   "reason": "I remember losing in situations like this (time: night (UTC 0-6)), expecting -14.5%",
-   "t": 1795055376
-  },
   {
    "type": "skip",
    "symbol": "PEARL",
@@ -2560,6 +2558,13 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.2%",
    "t": 1796444698
+  },
+  {
+   "type": "skip",
+   "symbol": "ETH",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1796477950
   }
  ],
  "trend": {

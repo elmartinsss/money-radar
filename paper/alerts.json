@@ -1,26 +1,5 @@
 [
  {
-  "t": 1796027661,
-  "title": "🔥 Trending #7: Akedo (AKE)",
-  "message": "Rank #748 · -14.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 19/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/akedo",
-  "priority": 2
- },
- {
-  "t": 1796074791,
-  "title": "🔥 Trending #2: PumpChan (PUMPCHAN)",
-  "message": "Rank #680 · +15.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 19/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/pumpchan",
-  "priority": 2
- },
- {
-  "t": 1796074791,
-  "title": "🔥 Trending #3: Extended (XTEN)",
-  "message": "Rank #406 · +0.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 19/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/extended-2",
-  "priority": 2
- },
- {
   "t": 1796074791,
   "title": "🔥 Trending #4: Pearl (PEARL)",
   "message": "Rank #85 · -4.8% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 19/100 Extreme Fear 🥶.",
@@ -417,6 +396,27 @@
   "title": "🔥 Trending #7: Bittensor (TAO)",
   "message": "Rank #41 · -16.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 9/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/bittensor",
+  "priority": 2
+ },
+ {
+  "t": 1796477948,
+  "title": "🔥 Trending #3: Ethereum (ETH)",
+  "message": "Rank #3 · -19.3% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 9/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/ethereum",
+  "priority": 2
+ },
+ {
+  "t": 1796477948,
+  "title": "🔥 Trending #4: Starknet (STRK)",
+  "message": "Rank #108 · +14.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 9/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/starknet",
+  "priority": 2
+ },
+ {
+  "t": 1796477948,
+  "title": "🔥 Trending #7: Hyperliquid (HYPE)",
+  "message": "Rank #10 · -12.7% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 9/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/hyperliquid",
   "priority": 2
  }
 ]
