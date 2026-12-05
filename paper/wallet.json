@@ -1213,12 +1213,17 @@
    "t": 1796425796,
    "v": 82.11,
    "btc": 43860
+  },
+  {
+   "t": 1796444698,
+   "v": 82.11,
+   "btc": 44421
   }
  ],
  "mood": {
-  "value": 6,
+  "value": 9,
   "label": "Extreme Fear",
-  "t": 1796425793
+  "t": 1796444695
  },
  "learning": {
   "trending": {
@@ -1243,7 +1248,7 @@
   }
  },
  "pending": [],
- "updated": 1796425796,
+ "updated": 1796444698,
  "rewards": {
   "xp": 216.4,
   "level": "Chart reader",
@@ -1712,27 +1717,6 @@
   "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "WSTAR",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
-   "t": 1795035543
-  },
-  {
-   "type": "skip",
-   "symbol": "LUCIA",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
-   "t": 1795035543
-  },
-  {
-   "type": "skip",
-   "symbol": "BTC",
-   "signal": "fear_dip",
-   "reason": "below its 50-day average (downtrend), not buying",
-   "t": 1795055376
-  },
   {
    "type": "skip",
    "symbol": "GATO",
@@ -2555,6 +2539,27 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
    "t": 1796425796
+  },
+  {
+   "type": "skip",
+   "symbol": "BTC",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.2%",
+   "t": 1796444698
+  },
+  {
+   "type": "skip",
+   "symbol": "QTC",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.2%",
+   "t": 1796444698
+  },
+  {
+   "type": "skip",
+   "symbol": "SOL",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.2%",
+   "t": 1796444698
   }
  ],
  "trend": {
