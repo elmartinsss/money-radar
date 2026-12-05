@@ -1,19 +1,5 @@
 [
  {
-  "t": 1796074791,
-  "title": "🔥 Trending #4: Pearl (PEARL)",
-  "message": "Rank #85 · -4.8% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 19/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/pearl-2",
-  "priority": 2
- },
- {
-  "t": 1796074791,
-  "title": "🔥 Trending #7: USDC (USDC)",
-  "message": "Rank #5 · -0.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 19/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/usd-coin",
-  "priority": 2
- },
- {
   "t": 1796120015,
   "title": "🔥 Trending #1: EVAA Protocol (EVAA)",
   "message": "Rank #259 · +38.3% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
@@ -417,6 +403,20 @@
   "title": "🔥 Trending #7: Hyperliquid (HYPE)",
   "message": "Rank #10 · -12.7% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 9/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/hyperliquid",
+  "priority": 2
+ },
+ {
+  "t": 1796506347,
+  "title": "🔥 Trending #5: Nervos Network (CKB)",
+  "message": "Rank #227 · +89.3% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 9/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/nervos-network",
+  "priority": 2
+ },
+ {
+  "t": 1796506347,
+  "title": "🔥 Trending #7: Quantum Resistant Ledger (QRL)",
+  "message": "Rank #182 · +7.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 9/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/quantum-resistant-ledger",
   "priority": 2
  }
 ]
