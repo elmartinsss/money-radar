@@ -612,7 +612,7 @@
  ],
  "started": 1793366521.920483,
  "btc_start": 77216,
- "last_report": "2026-12-05",
+ "last_report": "2026-12-06",
  "equity": [
   {
    "t": 1793366862,
@@ -1238,12 +1238,17 @@
    "t": 1796554725,
    "v": 82.11,
    "btc": 44892
+  },
+  {
+   "t": 1796584370,
+   "v": 82.11,
+   "btc": 46101
   }
  ],
  "mood": {
   "value": 8,
   "label": "Extreme Fear",
-  "t": 1796554724
+  "t": 1796584368
  },
  "learning": {
   "trending": {
@@ -1268,7 +1273,7 @@
   }
  },
  "pending": [],
- "updated": 1796554725,
+ "updated": 1796584370,
  "rewards": {
   "xp": 216.4,
   "level": "Chart reader",
@@ -1737,20 +1742,6 @@
   "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "LUCIA",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
-   "t": 1795115514
-  },
-  {
-   "type": "skip",
-   "symbol": "BTC",
-   "signal": "fear_dip",
-   "reason": "below its 50-day average (downtrend), not buying",
-   "t": 1795137584
-  },
   {
    "type": "skip",
    "symbol": "BTC",
@@ -2580,11 +2571,25 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.2%",
    "t": 1796525027
+  },
+  {
+   "type": "skip",
+   "symbol": "ETHEREUM",
+   "signal": "momentum",
+   "reason": "below its 50-day average (downtrend), not buying",
+   "t": 1796584370
+  },
+  {
+   "type": "skip",
+   "symbol": "TRUMP",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1796584370
   }
  ],
  "trend": {
   "ethereum": {
-   "day": "2026-11-05",
+   "day": "2026-12-06",
    "up": false
   },
   "TSLA": {

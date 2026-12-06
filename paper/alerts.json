@@ -1,20 +1,6 @@
 [
  {
   "t": 1796198710,
-  "title": "🔥 Trending #5: World Liberty Financial (WLFI)",
-  "message": "Rank #110 · +5.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/world-liberty-financial",
-  "priority": 2
- },
- {
-  "t": 1796198710,
-  "title": "🔥 Trending #6: Sui (SUI)",
-  "message": "Rank #31 · -1.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/sui",
-  "priority": 2
- },
- {
-  "t": 1796198710,
   "title": "🔥 Trending #7: Solana (SOL)",
   "message": "Rank #7 · -0.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/solana",
@@ -417,6 +403,20 @@
   "title": "🔥 Trending #7: Bittensor (TAO)",
   "message": "Rank #41 · +4.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/bittensor",
+  "priority": 2
+ },
+ {
+  "t": 1796584368,
+  "title": "🚀 Ethereum +9.0% in 24h",
+  "message": "Now $1,444.48\nRisk: 🟢 big coin, real move. Find out WHY before doing anything.",
+  "click": "https://www.coingecko.com/en/coins/ethereum",
+  "priority": 4
+ },
+ {
+  "t": 1796584368,
+  "title": "🔥 Trending #2: Official Trump (TRUMP)",
+  "message": "Rank #135 · +0.8% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/official-trump",
   "priority": 2
  }
 ]
