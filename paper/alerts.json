@@ -1,34 +1,6 @@
 [
  {
   "t": 1796198710,
-  "title": "🔥 Trending #1: Monad (MON)",
-  "message": "Rank #140 · +4.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/monad",
-  "priority": 2
- },
- {
-  "t": 1796198710,
-  "title": "🔥 Trending #2: Ritual (RITUAL)",
-  "message": "Rank #122 · +623.8% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/ritual",
-  "priority": 2
- },
- {
-  "t": 1796198710,
-  "title": "🔥 Trending #3: EVAA Protocol (EVAA)",
-  "message": "Rank #210 · +30.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/evaa-protocol",
-  "priority": 2
- },
- {
-  "t": 1796198710,
-  "title": "🔥 Trending #4: NEAR Protocol (NEAR)",
-  "message": "Rank #23 · -4.8% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/near",
-  "priority": 2
- },
- {
-  "t": 1796198710,
   "title": "🔥 Trending #5: World Liberty Financial (WLFI)",
   "message": "Rank #110 · +5.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/world-liberty-financial",
@@ -417,6 +389,34 @@
   "title": "🔥 Trending #7: Hedera (HBAR)",
   "message": "Rank #35 · +15.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/hedera-hashgraph",
+  "priority": 2
+ },
+ {
+  "t": 1796554724,
+  "title": "🔥 Trending #4: Hyperliquid (HYPE)",
+  "message": "Rank #10 · +8.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/hyperliquid",
+  "priority": 2
+ },
+ {
+  "t": 1796554724,
+  "title": "🔥 Trending #5: Quantum Resistant Ledger (QRL)",
+  "message": "Rank #190 · -0.3% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/quantum-resistant-ledger",
+  "priority": 2
+ },
+ {
+  "t": 1796554724,
+  "title": "🔥 Trending #6: Pudgy Penguins (PENGU)",
+  "message": "Rank #137 · +0.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/pudgy-penguins",
+  "priority": 2
+ },
+ {
+  "t": 1796554724,
+  "title": "🔥 Trending #7: Bittensor (TAO)",
+  "message": "Rank #41 · +4.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/bittensor",
   "priority": 2
  }
 ]
