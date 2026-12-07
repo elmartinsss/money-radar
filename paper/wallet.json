@@ -1248,12 +1248,17 @@
    "t": 1796606227,
    "v": 82.11,
    "btc": 46049
+  },
+  {
+   "t": 1796637524,
+   "v": 82.11,
+   "btc": 48094
   }
  ],
  "mood": {
   "value": 6,
   "label": "Extreme Fear",
-  "t": 1796606224
+  "t": 1796637522
  },
  "learning": {
   "trending": {
@@ -1278,7 +1283,7 @@
   }
  },
  "pending": [],
- "updated": 1796606227,
+ "updated": 1796637524,
  "rewards": {
   "xp": 216.4,
   "level": "Chart reader",
@@ -1747,20 +1752,6 @@
   "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "WASTED",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
-   "t": 1795195349
-  },
-  {
-   "type": "skip",
-   "symbol": "TRUMP",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
-   "t": 1795195349
-  },
   {
    "type": "skip",
    "symbol": "BTC",
@@ -2590,6 +2581,20 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.2%",
    "t": 1796606227
+  },
+  {
+   "type": "skip",
+   "symbol": "BITCOIN",
+   "signal": "momentum",
+   "reason": "below its 50-day average (downtrend), not buying",
+   "t": 1796637524
+  },
+  {
+   "type": "skip",
+   "symbol": "QTC",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1796637524
   }
  ],
  "trend": {
