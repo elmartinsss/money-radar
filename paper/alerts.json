@@ -1,20 +1,6 @@
 [
  {
   "t": 1796368227,
-  "title": "🔥 Trending #2: Algorand (ALGO)",
-  "message": "Rank #70 · +21.3% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 6/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/algorand",
-  "priority": 2
- },
- {
-  "t": 1796368227,
-  "title": "🔥 Trending #3: Zcash (ZEC)",
-  "message": "Rank #10 · +24.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 6/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/zcash",
-  "priority": 2
- },
- {
-  "t": 1796368227,
   "title": "🔥 Trending #4: EVAA Protocol (EVAA)",
   "message": "Rank #518 · -63.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 6/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/evaa-protocol",
@@ -417,6 +403,20 @@
   "title": "🔥 Trending #7: Hyperliquid (HYPE)",
   "message": "Rank #10 · +1.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 6/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/hyperliquid",
+  "priority": 2
+ },
+ {
+  "t": 1796687141,
+  "title": "📉 TSLA -10.4% today",
+  "message": "Now $368.12 (prev close $410.65)\nRisk: 🟢 big stock, real move. Check the news for the reason.",
+  "click": "https://finance.yahoo.com/quote/TSLA",
+  "priority": 4
+ },
+ {
+  "t": 1796687141,
+  "title": "🔥 Trending #3: ZetaChain (ZETA)",
+  "message": "Rank #279 · +27.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 6/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/zetachain",
   "priority": 2
  }
 ]

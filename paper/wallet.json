@@ -1253,12 +1253,17 @@
    "t": 1796637524,
    "v": 82.11,
    "btc": 48094
+  },
+  {
+   "t": 1796687143,
+   "v": 82.11,
+   "btc": 47740
   }
  ],
  "mood": {
   "value": 6,
   "label": "Extreme Fear",
-  "t": 1796637522
+  "t": 1796687141
  },
  "learning": {
   "trending": {
@@ -1283,7 +1288,7 @@
   }
  },
  "pending": [],
- "updated": 1796637524,
+ "updated": 1796687143,
  "rewards": {
   "xp": 216.4,
   "level": "Chart reader",
@@ -1752,20 +1757,6 @@
   "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "BTC",
-   "signal": "fear_dip",
-   "reason": "below its 50-day average (downtrend), not buying",
-   "t": 1795233835
-  },
-  {
-   "type": "skip",
-   "symbol": "BTC",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.9%",
-   "t": 1795233835
-  },
   {
    "type": "skip",
    "symbol": "CHUNKEE",
@@ -2595,6 +2586,20 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
    "t": 1796637524
+  },
+  {
+   "type": "skip",
+   "symbol": "BTC",
+   "signal": "fear_dip",
+   "reason": "below its 50-day average (downtrend), not buying",
+   "t": 1796687143
+  },
+  {
+   "type": "skip",
+   "symbol": "ZETA",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1796687143
   }
  ],
  "trend": {
@@ -2607,7 +2612,7 @@
    "up": true
   },
   "bitcoin": {
-   "day": "2026-12-07",
+   "day": "2026-12-08",
    "up": false
   },
   "NVDA": {
