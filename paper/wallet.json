@@ -1258,12 +1258,17 @@
    "t": 1796687143,
    "v": 82.11,
    "btc": 47740
+  },
+  {
+   "t": 1796719294,
+   "v": 82.11,
+   "btc": 47431
   }
  ],
  "mood": {
-  "value": 6,
+  "value": 7,
   "label": "Extreme Fear",
-  "t": 1796687141
+  "t": 1796719292
  },
  "learning": {
   "trending": {
@@ -1288,7 +1293,7 @@
   }
  },
  "pending": [],
- "updated": 1796687143,
+ "updated": 1796719294,
  "rewards": {
   "xp": 216.4,
   "level": "Chart reader",
@@ -1757,20 +1762,6 @@
   "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "CHUNKEE",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.9%",
-   "t": 1795233835
-  },
-  {
-   "type": "skip",
-   "symbol": "SOL",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.9%",
-   "t": 1795233835
-  },
   {
    "type": "skip",
    "symbol": "WASTED",
@@ -2600,6 +2591,20 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
    "t": 1796687143
+  },
+  {
+   "type": "skip",
+   "symbol": "BTC",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1796719294
+  },
+  {
+   "type": "skip",
+   "symbol": "PENGU",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1796719294
   }
  ],
  "trend": {
