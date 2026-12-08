@@ -612,7 +612,7 @@
  ],
  "started": 1793366521.920483,
  "btc_start": 77216,
- "last_report": "2026-12-06",
+ "last_report": "2026-12-08",
  "equity": [
   {
    "t": 1793366862,
@@ -1263,12 +1263,17 @@
    "t": 1796719294,
    "v": 82.11,
    "btc": 47431
+  },
+  {
+   "t": 1796763361,
+   "v": 82.11,
+   "btc": 47521
   }
  ],
  "mood": {
   "value": 7,
   "label": "Extreme Fear",
-  "t": 1796719292
+  "t": 1796763338
  },
  "learning": {
   "trending": {
@@ -1293,7 +1298,7 @@
   }
  },
  "pending": [],
- "updated": 1796719294,
+ "updated": 1796763361,
  "rewards": {
   "xp": 216.4,
   "level": "Chart reader",
@@ -1762,20 +1767,6 @@
   "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "WASTED",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
-   "t": 1795264462
-  },
-  {
-   "type": "skip",
-   "symbol": "PIPI",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
-   "t": 1795290439
-  },
   {
    "type": "skip",
    "symbol": "ZEC",
@@ -2605,6 +2596,20 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
    "t": 1796719294
+  },
+  {
+   "type": "skip",
+   "symbol": "TRUMP",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1796763361
+  },
+  {
+   "type": "skip",
+   "symbol": "ENA",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1796763361
   }
  ],
  "trend": {
