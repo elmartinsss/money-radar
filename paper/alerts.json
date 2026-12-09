@@ -1,54 +1,5 @@
 [
  {
-  "t": 1796425793,
-  "title": "🔥 Trending #6: XRP (XRP)",
-  "message": "Rank #6 · -16.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 6/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/ripple",
-  "priority": 2
- },
- {
-  "t": 1796444695,
-  "title": "📉 Bitcoin -14.2% in 24h",
-  "message": "Now $44,408\nRisk: 🟢 big coin, real move. Find out WHY before doing anything.",
-  "click": "https://www.coingecko.com/en/coins/bitcoin",
-  "priority": 4
- },
- {
-  "t": 1796444695,
-  "title": "📉 Ethereum -11.6% in 24h",
-  "message": "Now $1,397.64\nRisk: 🟢 big coin, real move. Find out WHY before doing anything.",
-  "click": "https://www.coingecko.com/en/coins/ethereum",
-  "priority": 4
- },
- {
-  "t": 1796444695,
-  "title": "📉 Solana -15.9% in 24h",
-  "message": "Now $56.86\nRisk: 🟢 big coin, real move. Find out WHY before doing anything.",
-  "click": "https://www.coingecko.com/en/coins/solana",
-  "priority": 4
- },
- {
-  "t": 1796444695,
-  "title": "📉 NVDA -7.8% today",
-  "message": "Now $138.81 (prev close $150.57)\nRisk: 🟢 big stock, real move. Check the news for the reason.",
-  "click": "https://finance.yahoo.com/quote/NVDA",
-  "priority": 4
- },
- {
-  "t": 1796444695,
-  "title": "🔥 Trending #1: Bitcoin (BTC)",
-  "message": "Rank #1 · -13.8% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 9/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/bitcoin",
-  "priority": 2
- },
- {
-  "t": 1796444695,
-  "title": "🔥 Trending #2: Quantus (QTC)",
-  "message": "Rank #700 · +20.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 9/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/quantus",
-  "priority": 2
- },
- {
   "t": 1796444695,
   "title": "🔥 Trending #3: Solana (SOL)",
   "message": "Rank #7 · -16.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 9/100 Extreme Fear 🥶.",
@@ -417,6 +368,55 @@
   "title": "🔥 Trending #7: Pearl (PEARL)",
   "message": "Rank #89 · -8.8% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 7/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/pearl-2",
+  "priority": 2
+ },
+ {
+  "t": 1796794250,
+  "title": "🔥 Trending #1: Cash Cat (CASHCAT)",
+  "message": "Rank #400 · -10.7% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 5/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/cash-cat",
+  "priority": 2
+ },
+ {
+  "t": 1796794250,
+  "title": "🔥 Trending #2: Ethena (ENA)",
+  "message": "Rank #51 · +18.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 5/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/ethena",
+  "priority": 2
+ },
+ {
+  "t": 1796794250,
+  "title": "🔥 Trending #3: Bitcoin (BTC)",
+  "message": "Rank #1 · +0.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 5/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/bitcoin",
+  "priority": 2
+ },
+ {
+  "t": 1796794250,
+  "title": "🔥 Trending #4: ZetaChain (ZETA)",
+  "message": "Rank #188 · +3.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 5/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/zetachain",
+  "priority": 2
+ },
+ {
+  "t": 1796794250,
+  "title": "🔥 Trending #5: Pudgy Penguins (PENGU)",
+  "message": "Rank #140 · -1.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 5/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/pudgy-penguins",
+  "priority": 2
+ },
+ {
+  "t": 1796794250,
+  "title": "🔥 Trending #6: Zcash (ZEC)",
+  "message": "Rank #11 · -2.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 5/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/zcash",
+  "priority": 2
+ },
+ {
+  "t": 1796794250,
+  "title": "🔥 Trending #7: Starknet (STRK)",
+  "message": "Rank #103 · -27.3% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 5/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/starknet",
   "priority": 2
  }
 ]
