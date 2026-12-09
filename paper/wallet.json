@@ -612,7 +612,7 @@
  ],
  "started": 1793366521.920483,
  "btc_start": 77216,
- "last_report": "2026-12-08",
+ "last_report": "2026-12-09",
  "equity": [
   {
    "t": 1793366862,
@@ -1273,12 +1273,17 @@
    "t": 1796794252,
    "v": 82.11,
    "btc": 47591
+  },
+  {
+   "t": 1796844195,
+   "v": 82.11,
+   "btc": 49741
   }
  ],
  "mood": {
   "value": 5,
   "label": "Extreme Fear",
-  "t": 1796794250
+  "t": 1796844193
  },
  "learning": {
   "trending": {
@@ -1303,7 +1308,7 @@
   }
  },
  "pending": [],
- "updated": 1796794252,
+ "updated": 1796844195,
  "rewards": {
   "xp": 216.4,
   "level": "Chart reader",
@@ -1772,20 +1777,6 @@
   "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "TRUMP",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
-   "t": 1795329142
-  },
-  {
-   "type": "skip",
-   "symbol": "BTC",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
-   "t": 1795329142
-  },
   {
    "type": "skip",
    "symbol": "DRV",
@@ -2615,6 +2606,20 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.2%",
    "t": 1796794252
+  },
+  {
+   "type": "skip",
+   "symbol": "SHRUB",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1796844195
+  },
+  {
+   "type": "skip",
+   "symbol": "NEAR",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1796844195
   }
  ],
  "trend": {
