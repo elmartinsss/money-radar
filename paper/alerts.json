@@ -1,54 +1,5 @@
 [
  {
-  "t": 1796525024,
-  "title": "🔥 Trending #3: Algorand (ALGO)",
-  "message": "Rank #57 · +22.7% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/algorand",
-  "priority": 2
- },
- {
-  "t": 1796525024,
-  "title": "🔥 Trending #4: Quantus (QTC)",
-  "message": "Rank #648 · +10.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/quantus",
-  "priority": 2
- },
- {
-  "t": 1796525024,
-  "title": "🔥 Trending #5: Solana (SOL)",
-  "message": "Rank #7 · +6.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/solana",
-  "priority": 2
- },
- {
-  "t": 1796525024,
-  "title": "🔥 Trending #6: Nervos Network (CKB)",
-  "message": "Rank #231 · +91.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/nervos-network",
-  "priority": 2
- },
- {
-  "t": 1796525024,
-  "title": "🔥 Trending #7: Hedera (HBAR)",
-  "message": "Rank #35 · +15.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/hedera-hashgraph",
-  "priority": 2
- },
- {
-  "t": 1796554724,
-  "title": "🔥 Trending #4: Hyperliquid (HYPE)",
-  "message": "Rank #10 · +8.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/hyperliquid",
-  "priority": 2
- },
- {
-  "t": 1796554724,
-  "title": "🔥 Trending #5: Quantum Resistant Ledger (QRL)",
-  "message": "Rank #190 · -0.3% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/quantum-resistant-ledger",
-  "priority": 2
- },
- {
   "t": 1796554724,
   "title": "🔥 Trending #6: Pudgy Penguins (PENGU)",
   "message": "Rank #137 · +0.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
@@ -417,6 +368,55 @@
   "title": "🔥 Trending #7: ZetaChain (ZETA)",
   "message": "Rank #348 · -43.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 5/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/zetachain",
+  "priority": 2
+ },
+ {
+  "t": 1796954287,
+  "title": "🔥 Trending #1: Bitcoin (BTC)",
+  "message": "Rank #1 · -3.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 5/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/bitcoin",
+  "priority": 2
+ },
+ {
+  "t": 1796954287,
+  "title": "🔥 Trending #2: Pons (PONS)",
+  "message": "Rank #286 · -22.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 5/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/pons",
+  "priority": 2
+ },
+ {
+  "t": 1796954287,
+  "title": "🔥 Trending #3: Solana (SOL)",
+  "message": "Rank #7 · -3.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 5/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/solana",
+  "priority": 2
+ },
+ {
+  "t": 1796954287,
+  "title": "🔥 Trending #4: Pudgy Penguins (PENGU)",
+  "message": "Rank #141 · -0.8% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 5/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/pudgy-penguins",
+  "priority": 2
+ },
+ {
+  "t": 1796954287,
+  "title": "🔥 Trending #5: peaq (PEAQ)",
+  "message": "Rank #374 · -8.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 5/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/peaq-2",
+  "priority": 2
+ },
+ {
+  "t": 1796954287,
+  "title": "🔥 Trending #6: Spark (SPK)",
+  "message": "Rank #418 · -3.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 5/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/spark-2",
+  "priority": 2
+ },
+ {
+  "t": 1796954287,
+  "title": "🔥 Trending #7: Monero (XMR)",
+  "message": "Rank #15 · -1.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 5/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/monero",
   "priority": 2
  }
 ]
