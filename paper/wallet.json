@@ -1288,12 +1288,17 @@
    "t": 1796954289,
    "v": 82.11,
    "btc": 47196
+  },
+  {
+   "t": 1797011928,
+   "v": 82.11,
+   "btc": 46962
   }
  ],
  "mood": {
   "value": 5,
   "label": "Extreme Fear",
-  "t": 1796954287
+  "t": 1797011926
  },
  "learning": {
   "trending": {
@@ -1318,9 +1323,9 @@
   }
  },
  "pending": [],
- "updated": 1796954289,
+ "updated": 1797011928,
  "rewards": {
-  "xp": 216.4,
+  "xp": 221.4,
   "level": "Chart reader",
   "medals": [
    {
@@ -1415,15 +1420,15 @@
     ]
    },
    "Minimum age": {
-    "saves": 13,
+    "saves": 14,
     "missed": 2,
     "neutral": 3,
     "examples": [
-     "$NIHAO -100% (saved)",
      "$AMC -100% (saved)",
      "$UM -100% (saved)",
      "$MINELIUS -100% (saved)",
-     "$PUMPCHAN +53% (missed)"
+     "$PUMPCHAN +53% (missed)",
+     "$HOLD -100% (saved)"
     ]
    },
    "No chasing pumps": {
@@ -1782,42 +1787,11 @@
     }
    }
   ],
-  "pending_checks": [
-   {
-    "id": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump",
-    "chain": "solana",
-    "symbol": "HOLD",
-    "price": 0.001329,
-    "t": 1796891395,
-    "rule": "Minimum age",
-    "reason": "too new (11h)"
-   }
-  ],
+  "pending_checks": [],
   "total_reward": -326.9,
   "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "MINELIUS",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
-   "t": 1795427058
-  },
-  {
-   "type": "skip",
-   "symbol": "PENGU",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
-   "t": 1795427058
-  },
-  {
-   "type": "skip",
-   "symbol": "NVDA",
-   "signal": "momentum",
-   "reason": "big up-day: waiting a day, stocks often pull back after a jump",
-   "t": 1795470241
-  },
   {
    "type": "skip",
    "symbol": "TSLA",
@@ -2640,6 +2614,27 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.2%",
    "t": 1796954289
+  },
+  {
+   "type": "skip",
+   "symbol": "ZEC",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1797011928
+  },
+  {
+   "type": "skip",
+   "symbol": "BTW",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1797011928
+  },
+  {
+   "type": "skip",
+   "symbol": "EVAA",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1797011928
   }
  ],
  "trend": {

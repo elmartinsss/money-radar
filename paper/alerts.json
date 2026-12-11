@@ -1,40 +1,5 @@
 [
  {
-  "t": 1796554724,
-  "title": "🔥 Trending #6: Pudgy Penguins (PENGU)",
-  "message": "Rank #137 · +0.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/pudgy-penguins",
-  "priority": 2
- },
- {
-  "t": 1796554724,
-  "title": "🔥 Trending #7: Bittensor (TAO)",
-  "message": "Rank #41 · +4.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/bittensor",
-  "priority": 2
- },
- {
-  "t": 1796584368,
-  "title": "🚀 Ethereum +9.0% in 24h",
-  "message": "Now $1,444.48\nRisk: 🟢 big coin, real move. Find out WHY before doing anything.",
-  "click": "https://www.coingecko.com/en/coins/ethereum",
-  "priority": 4
- },
- {
-  "t": 1796584368,
-  "title": "🔥 Trending #2: Official Trump (TRUMP)",
-  "message": "Rank #135 · +0.8% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/official-trump",
-  "priority": 2
- },
- {
-  "t": 1796606224,
-  "title": "📉 NVDA -7.8% today",
-  "message": "Now $138.81 (prev close $150.57)\nRisk: 🟢 big stock, real move. Check the news for the reason.",
-  "click": "https://finance.yahoo.com/quote/NVDA",
-  "priority": 4
- },
- {
   "t": 1796606224,
   "title": "🔥 Trending #1: Official Trump (TRUMP)",
   "message": "Rank #133 · -3.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 6/100 Extreme Fear 🥶.",
@@ -417,6 +382,41 @@
   "title": "🔥 Trending #7: Monero (XMR)",
   "message": "Rank #15 · -1.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 5/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/monero",
+  "priority": 2
+ },
+ {
+  "t": 1797011926,
+  "title": "🔥 Trending #1: Zcash (ZEC)",
+  "message": "Rank #11 · -6.3% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 5/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/zcash",
+  "priority": 2
+ },
+ {
+  "t": 1797011926,
+  "title": "🔥 Trending #2: Bitway (BTW)",
+  "message": "Rank #25 · +70.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 5/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/bitway",
+  "priority": 2
+ },
+ {
+  "t": 1797011926,
+  "title": "🔥 Trending #3: EVAA Protocol (EVAA)",
+  "message": "Rank #903 · +69.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 5/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/evaa-protocol",
+  "priority": 2
+ },
+ {
+  "t": 1797011926,
+  "title": "🔥 Trending #6: Predict.fun (PREDICT)",
+  "message": "Rank #179 · +0.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 5/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/predict-fun",
+  "priority": 2
+ },
+ {
+  "t": 1797011926,
+  "title": "🔥 Trending #7: Pearl (PEARL)",
+  "message": "Rank #85 · +0.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 5/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/pearl-2",
   "priority": 2
  }
 ]
