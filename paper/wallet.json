@@ -1303,12 +1303,17 @@
    "t": 1797125192,
    "v": 82.11,
    "btc": 47777
+  },
+  {
+   "t": 1797173844,
+   "v": 82.11,
+   "btc": 47921
   }
  ],
  "mood": {
   "value": 7,
   "label": "Extreme Fear",
-  "t": 1797125189
+  "t": 1797173842
  },
  "learning": {
   "trending": {
@@ -1333,7 +1338,7 @@
   }
  },
  "pending": [],
- "updated": 1797125192,
+ "updated": 1797173844,
  "rewards": {
   "xp": 221.4,
   "level": "Chart reader",
@@ -1802,13 +1807,6 @@
   "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "NVDA",
-   "signal": "momentum",
-   "reason": "big up-day: waiting a day, stocks often pull back after a jump",
-   "t": 1795568420
-  },
   {
    "type": "skip",
    "symbol": "TSLA",
@@ -2645,6 +2643,13 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.2%",
    "t": 1797125191
+  },
+  {
+   "type": "skip",
+   "symbol": "INIT",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1797173844
   }
  ],
  "trend": {
