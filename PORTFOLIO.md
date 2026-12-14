@@ -4,7 +4,7 @@ Started 2026-10-30 with **100€** · now **82.11€ (-17.9%)** · cash 82.11€
 
 Closed trades: 24 · wins: 3
 
-_Updated 2026-12-13 16:57 Vilnius time._
+_Updated 2026-12-14 07:34 Vilnius time._
 
 ## Open positions
 
