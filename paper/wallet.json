@@ -1318,12 +1318,17 @@
    "t": 1797290696,
    "v": 82.11,
    "btc": 45622
+  },
+  {
+   "t": 1797353847,
+   "v": 82.11,
+   "btc": 45027
   }
  ],
  "mood": {
-  "value": 6,
+  "value": 5,
   "label": "Extreme Fear",
-  "t": 1797290693
+  "t": 1797353844
  },
  "learning": {
   "trending": {
@@ -1348,7 +1353,7 @@
   }
  },
  "pending": [],
- "updated": 1797290696,
+ "updated": 1797353847,
  "rewards": {
   "xp": 221.4,
   "level": "Chart reader",
@@ -1817,27 +1822,6 @@
   "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "HYPE",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
-   "t": 1795599948
-  },
-  {
-   "type": "skip",
-   "symbol": "FIONA",
-   "signal": "memecoin",
-   "reason": "I remember losing in situations like this (similar trades), expecting -14.6%",
-   "t": 1795635470
-  },
-  {
-   "type": "skip",
-   "symbol": "PEI",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
-   "t": 1795635470
-  },
   {
    "type": "skip",
    "symbol": "NPS",
@@ -2659,6 +2643,27 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
    "t": 1797290696
+  },
+  {
+   "type": "skip",
+   "symbol": "BTC",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1797353846
+  },
+  {
+   "type": "skip",
+   "symbol": "NEAR",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1797353846
+  },
+  {
+   "type": "skip",
+   "symbol": "PENGU",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1797353846
   }
  ],
  "trend": {
