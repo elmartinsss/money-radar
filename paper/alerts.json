@@ -1,33 +1,5 @@
 [
  {
-  "t": 1796891392,
-  "title": "🔥 Trending #5: Ethereum (ETH)",
-  "message": "Rank #2 · +2.8% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 5/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/ethereum",
-  "priority": 2
- },
- {
-  "t": 1796891392,
-  "title": "🔥 Trending #6: NEAR Protocol (NEAR)",
-  "message": "Rank #23 · -0.8% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 5/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/near",
-  "priority": 2
- },
- {
-  "t": 1796891392,
-  "title": "🔥 Trending #7: ZetaChain (ZETA)",
-  "message": "Rank #348 · -43.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 5/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/zetachain",
-  "priority": 2
- },
- {
-  "t": 1796954287,
-  "title": "🔥 Trending #1: Bitcoin (BTC)",
-  "message": "Rank #1 · -3.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 5/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/bitcoin",
-  "priority": 2
- },
- {
   "t": 1796954287,
   "title": "🔥 Trending #2: Pons (PONS)",
   "message": "Rank #286 · -22.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 5/100 Extreme Fear 🥶.",
@@ -417,6 +389,34 @@
   "title": "🔥 Trending #7: Solana (SOL)",
   "message": "Rank #7 · +0.7% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 6/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/solana",
+  "priority": 2
+ },
+ {
+  "t": 1797447107,
+  "title": "🔥 Trending #4: NEAR Protocol (NEAR)",
+  "message": "Rank #27 · -7.3% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 6/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/near",
+  "priority": 2
+ },
+ {
+  "t": 1797447107,
+  "title": "🔥 Trending #5: Sui (SUI)",
+  "message": "Rank #37 · -4.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 6/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/sui",
+  "priority": 2
+ },
+ {
+  "t": 1797447107,
+  "title": "🔥 Trending #6: Ethereum (ETH)",
+  "message": "Rank #3 · -5.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 6/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/ethereum",
+  "priority": 2
+ },
+ {
+  "t": 1797447107,
+  "title": "🔥 Trending #7: XRP (XRP)",
+  "message": "Rank #6 · -4.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 6/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/ripple",
   "priority": 2
  }
 ]
