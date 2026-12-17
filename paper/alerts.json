@@ -1,61 +1,5 @@
 [
  {
-  "t": 1797067479,
-  "title": "🔥 Trending #6: Pi Network (PI)",
-  "message": "Rank #84 · +11.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 7/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/pi-network",
-  "priority": 2
- },
- {
-  "t": 1797067479,
-  "title": "🔥 Trending #7: EVAA Protocol (EVAA)",
-  "message": "Rank #876 · +29.3% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 7/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/evaa-protocol",
-  "priority": 2
- },
- {
-  "t": 1797125189,
-  "title": "🔥 Trending #1: Bitcoin (BTC)",
-  "message": "Rank #1 · +1.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 7/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/bitcoin",
-  "priority": 2
- },
- {
-  "t": 1797125189,
-  "title": "🔥 Trending #2: Quant (QNT)",
-  "message": "Rank #43 · +7.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 7/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/quant-network",
-  "priority": 2
- },
- {
-  "t": 1797125189,
-  "title": "🔥 Trending #3: Pons (PONS)",
-  "message": "Rank #224 · +24.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 7/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/pons",
-  "priority": 2
- },
- {
-  "t": 1797125189,
-  "title": "🔥 Trending #4: Pieverse (PIEVERSE)",
-  "message": "Rank #53 · +8.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 7/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/pieverse",
-  "priority": 2
- },
- {
-  "t": 1797125189,
-  "title": "🔥 Trending #5: EVAA Protocol (EVAA)",
-  "message": "Rank #918 · +1.7% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 7/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/evaa-protocol",
-  "priority": 2
- },
- {
-  "t": 1797125189,
-  "title": "🔥 Trending #6: Pudgy Penguins (PENGU)",
-  "message": "Rank #139 · +0.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 7/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/pudgy-penguins",
-  "priority": 2
- },
- {
   "t": 1797125189,
   "title": "🔥 Trending #7: Pearl (PEARL)",
   "message": "Rank #81 · -1.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 7/100 Extreme Fear 🥶.",
@@ -417,6 +361,62 @@
   "title": "🔥 Trending #6: Bittensor (TAO)",
   "message": "Rank #42 · +6.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/bittensor",
+  "priority": 2
+ },
+ {
+  "t": 1797533215,
+  "title": "🚀 Bitcoin +7.2% in 24h",
+  "message": "Now $46,066\nRisk: 🟢 big coin, real move. Find out WHY before doing anything.",
+  "click": "https://www.coingecko.com/en/coins/bitcoin",
+  "priority": 4
+ },
+ {
+  "t": 1797533215,
+  "title": "🚀 Ethereum +12.1% in 24h",
+  "message": "Now $1,485.85\nRisk: 🟢 big coin, real move. Find out WHY before doing anything.",
+  "click": "https://www.coingecko.com/en/coins/ethereum",
+  "priority": 4
+ },
+ {
+  "t": 1797533215,
+  "title": "🚀 Solana +8.3% in 24h",
+  "message": "Now $57.9\nRisk: 🟢 big coin, real move. Find out WHY before doing anything.",
+  "click": "https://www.coingecko.com/en/coins/solana",
+  "priority": 4
+ },
+ {
+  "t": 1797533215,
+  "title": "🚀 NVDA +11.6% today",
+  "message": "Now $137.61 (prev close $123.28)\nRisk: 🟢 big stock, real move. Check the news for the reason.",
+  "click": "https://finance.yahoo.com/quote/NVDA",
+  "priority": 4
+ },
+ {
+  "t": 1797533215,
+  "title": "🔥 Trending #2: Ethereum (ETH)",
+  "message": "Rank #2 · +12.3% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/ethereum",
+  "priority": 2
+ },
+ {
+  "t": 1797533215,
+  "title": "🔥 Trending #3: Solana (SOL)",
+  "message": "Rank #7 · +8.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/solana",
+  "priority": 2
+ },
+ {
+  "t": 1797533215,
+  "title": "🔥 Trending #4: Ethena USDe (USDE)",
+  "message": "Rank #19 · +0.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/ethena-usde",
+  "priority": 2
+ },
+ {
+  "t": 1797533215,
+  "title": "🔥 Trending #5: NATIX Network (NATIX)",
+  "message": "Rank #814 · +6.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/natix-network",
   "priority": 2
  }
 ]

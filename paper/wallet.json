@@ -612,7 +612,7 @@
  ],
  "started": 1793366521.920483,
  "btc_start": 77216,
- "last_report": "2026-12-16",
+ "last_report": "2026-12-17",
  "equity": [
   {
    "t": 1793366862,
@@ -1348,12 +1348,17 @@
    "t": 1797515414,
    "v": 82.11,
    "btc": 45489
+  },
+  {
+   "t": 1797533218,
+   "v": 82.11,
+   "btc": 46065
   }
  ],
  "mood": {
   "value": 8,
   "label": "Extreme Fear",
-  "t": 1797515412
+  "t": 1797533215
  },
  "learning": {
   "trending": {
@@ -1377,8 +1382,16 @@
    "status": "still learning (2/30 trades)"
   }
  },
- "pending": [],
- "updated": 1797515414,
+ "pending": [
+  {
+   "kind": "stock",
+   "id": "NVDA",
+   "symbol": "NVDA",
+   "signal": "momentum",
+   "seen": 1797533218.2497408
+  }
+ ],
+ "updated": 1797533218,
  "rewards": {
   "xp": 221.4,
   "level": "Chart reader",
@@ -1847,48 +1860,6 @@
   "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "HYPE",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
-   "t": 1795724914
-  },
-  {
-   "type": "skip",
-   "symbol": "BTC",
-   "signal": "fear_dip",
-   "reason": "below its 50-day average (downtrend), not buying",
-   "t": 1795749142
-  },
-  {
-   "type": "skip",
-   "symbol": "BTC",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.9%",
-   "t": 1795749142
-  },
-  {
-   "type": "skip",
-   "symbol": "PENGU",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.9%",
-   "t": 1795749142
-  },
-  {
-   "type": "skip",
-   "symbol": "PEJAK",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.9%",
-   "t": 1795749142
-  },
-  {
-   "type": "skip",
-   "symbol": "PORTAL",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
-   "t": 1795783393
-  },
   {
    "type": "skip",
    "symbol": "JOB",
@@ -2689,11 +2660,53 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
    "t": 1797515414
+  },
+  {
+   "type": "skip",
+   "symbol": "BITCOIN",
+   "signal": "momentum",
+   "reason": "below its 50-day average (downtrend), not buying",
+   "t": 1797533217
+  },
+  {
+   "type": "skip",
+   "symbol": "ETHEREUM",
+   "signal": "momentum",
+   "reason": "below its 50-day average (downtrend), not buying",
+   "t": 1797533218
+  },
+  {
+   "type": "skip",
+   "symbol": "SOLANA",
+   "signal": "momentum",
+   "reason": "below its 50-day average (downtrend), not buying",
+   "t": 1797533218
+  },
+  {
+   "type": "skip",
+   "symbol": "NVDA",
+   "signal": "momentum",
+   "reason": "big up-day: waiting a day, stocks often pull back after a jump",
+   "t": 1797533218
+  },
+  {
+   "type": "skip",
+   "symbol": "ETH",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1797533218
+  },
+  {
+   "type": "skip",
+   "symbol": "SOL",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1797533218
   }
  ],
  "trend": {
   "ethereum": {
-   "day": "2026-12-06",
+   "day": "2026-12-17",
    "up": false
   },
   "TSLA": {
@@ -2709,7 +2722,7 @@
    "up": false
   },
   "solana": {
-   "day": "2026-12-06",
+   "day": "2026-12-17",
    "up": false
   }
  }
