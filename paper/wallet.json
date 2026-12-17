@@ -1343,12 +1343,17 @@
    "t": 1797489734,
    "v": 82.11,
    "btc": 45120
+  },
+  {
+   "t": 1797515414,
+   "v": 82.11,
+   "btc": 45489
   }
  ],
  "mood": {
   "value": 8,
   "label": "Extreme Fear",
-  "t": 1797489731
+  "t": 1797515412
  },
  "learning": {
   "trending": {
@@ -1373,7 +1378,7 @@
   }
  },
  "pending": [],
- "updated": 1797489734,
+ "updated": 1797515414,
  "rewards": {
   "xp": 221.4,
   "level": "Chart reader",
@@ -1842,13 +1847,6 @@
   "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "ZYLO",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
-   "t": 1795692388
-  },
   {
    "type": "skip",
    "symbol": "HYPE",
@@ -2684,6 +2682,13 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
    "t": 1797489734
+  },
+  {
+   "type": "skip",
+   "symbol": "ENA",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1797515414
   }
  ],
  "trend": {
