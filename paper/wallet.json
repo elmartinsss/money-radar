@@ -1353,12 +1353,17 @@
    "t": 1797533218,
    "v": 82.11,
    "btc": 46065
+  },
+  {
+   "t": 1797546965,
+   "v": 82.11,
+   "btc": 45634
   }
  ],
  "mood": {
   "value": 8,
   "label": "Extreme Fear",
-  "t": 1797533215
+  "t": 1797546962
  },
  "learning": {
   "trending": {
@@ -1391,7 +1396,7 @@
    "seen": 1797533218.2497408
   }
  ],
- "updated": 1797533218,
+ "updated": 1797546965,
  "rewards": {
   "xp": 221.4,
   "level": "Chart reader",
@@ -1860,13 +1865,6 @@
   "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "JOB",
-   "signal": "memecoin",
-   "reason": "I remember losing in situations like this (similar trades), expecting -14.6%",
-   "t": 1795815634
-  },
   {
    "type": "skip",
    "symbol": "PUMPCHAN",
@@ -2702,6 +2700,13 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
    "t": 1797533218
+  },
+  {
+   "type": "skip",
+   "symbol": "BTC",
+   "signal": "fear_dip",
+   "reason": "below its 50-day average (downtrend), not buying",
+   "t": 1797546965
   }
  ],
  "trend": {
@@ -2714,7 +2719,7 @@
    "up": true
   },
   "bitcoin": {
-   "day": "2026-12-17",
+   "day": "2026-12-18",
    "up": false
   },
   "NVDA": {
