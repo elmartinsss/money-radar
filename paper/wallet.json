@@ -612,7 +612,7 @@
  ],
  "started": 1793366521.920483,
  "btc_start": 77216,
- "last_report": "2026-12-17",
+ "last_report": "2026-12-18",
  "equity": [
   {
    "t": 1793366862,
@@ -1373,12 +1373,17 @@
    "t": 1797603303,
    "v": 82.11,
    "btc": 44034
+  },
+  {
+   "t": 1797620595,
+   "v": 82.11,
+   "btc": 45783
   }
  ],
  "mood": {
   "value": 10,
   "label": "Extreme Fear",
-  "t": 1797603300
+  "t": 1797620593
  },
  "learning": {
   "trending": {
@@ -1402,16 +1407,8 @@
    "status": "still learning (2/30 trades)"
   }
  },
- "pending": [
-  {
-   "kind": "stock",
-   "id": "NVDA",
-   "symbol": "NVDA",
-   "signal": "momentum",
-   "seen": 1797533218.2497408
-  }
- ],
- "updated": 1797603303,
+ "pending": [],
+ "updated": 1797620595,
  "rewards": {
   "xp": 221.4,
   "level": "Chart reader",
@@ -1880,20 +1877,6 @@
   "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "WLFI",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
-   "t": 1795868401
-  },
-  {
-   "type": "skip",
-   "symbol": "USD1",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
-   "t": 1795868401
-  },
   {
    "type": "skip",
    "symbol": "PENGU",
@@ -2722,6 +2705,20 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
    "t": 1797603303
+  },
+  {
+   "type": "skip",
+   "symbol": "XTEN",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1797620595
+  },
+  {
+   "type": "skip",
+   "symbol": "NVDA",
+   "signal": "momentum",
+   "reason": "below its 50-day average (downtrend), not buying",
+   "t": 1797620595
   }
  ],
  "trend": {
@@ -2738,7 +2735,7 @@
    "up": false
   },
   "NVDA": {
-   "day": "2026-11-26",
+   "day": "2026-12-18",
    "up": false
   },
   "solana": {
