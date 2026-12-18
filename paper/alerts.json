@@ -1,27 +1,6 @@
 [
  {
   "t": 1797226462,
-  "title": "🔥 Trending #4: XRP (XRP)",
-  "message": "Rank #6 · -0.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 6/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/ripple",
-  "priority": 2
- },
- {
-  "t": 1797226462,
-  "title": "🔥 Trending #5: Bitway (BTW)",
-  "message": "Rank #25 · -2.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 6/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/bitway",
-  "priority": 2
- },
- {
-  "t": 1797226462,
-  "title": "🔥 Trending #6: peaq (PEAQ)",
-  "message": "Rank #361 · +1.7% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 6/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/peaq-2",
-  "priority": 2
- },
- {
-  "t": 1797226462,
   "title": "🔥 Trending #7: Starknet (STRK)",
   "message": "Rank #113 · +7.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 6/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/starknet",
@@ -417,6 +396,27 @@
   "title": "🔥 Trending #7: Zcash (ZEC)",
   "message": "Rank #11 · +0.8% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/zcash",
+  "priority": 2
+ },
+ {
+  "t": 1797578613,
+  "title": "🔥 Trending #1: Hyperliquid (HYPE)",
+  "message": "Rank #10 · -2.7% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 10/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/hyperliquid",
+  "priority": 2
+ },
+ {
+  "t": 1797578613,
+  "title": "🔥 Trending #2: EigenCloud (prev. EigenLayer) (EIGEN)",
+  "message": "Rank #270 · +12.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 10/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/eigenlayer",
+  "priority": 2
+ },
+ {
+  "t": 1797578613,
+  "title": "🔥 Trending #7: Monad (MON)",
+  "message": "Rank #132 · +16.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 10/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/monad",
   "priority": 2
  }
 ]

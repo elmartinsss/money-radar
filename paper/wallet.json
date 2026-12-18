@@ -1363,12 +1363,17 @@
    "t": 1797558401,
    "v": 82.11,
    "btc": 45299
+  },
+  {
+   "t": 1797578615,
+   "v": 82.11,
+   "btc": 44803
   }
  ],
  "mood": {
-  "value": 8,
+  "value": 10,
   "label": "Extreme Fear",
-  "t": 1797558398
+  "t": 1797578613
  },
  "learning": {
   "trending": {
@@ -1401,7 +1406,7 @@
    "seen": 1797533218.2497408
   }
  ],
- "updated": 1797558401,
+ "updated": 1797578615,
  "rewards": {
   "xp": 221.4,
   "level": "Chart reader",
@@ -1870,20 +1875,6 @@
   "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "PEPE",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.9%",
-   "t": 1795836825
-  },
-  {
-   "type": "skip",
-   "symbol": "SOL",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.9%",
-   "t": 1795836825
-  },
   {
    "type": "skip",
    "symbol": "JOB",
@@ -2712,6 +2703,20 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.2%",
    "t": 1797558401
+  },
+  {
+   "type": "skip",
+   "symbol": "HYPE",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1797578615
+  },
+  {
+   "type": "skip",
+   "symbol": "EIGEN",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1797578615
   }
  ],
  "trend": {
