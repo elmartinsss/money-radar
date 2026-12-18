@@ -1378,12 +1378,17 @@
    "t": 1797620595,
    "v": 82.11,
    "btc": 45783
+  },
+  {
+   "t": 1797633780,
+   "v": 82.11,
+   "btc": 45780
   }
  ],
  "mood": {
   "value": 10,
   "label": "Extreme Fear",
-  "t": 1797620593
+  "t": 1797633776
  },
  "learning": {
   "trending": {
@@ -1408,7 +1413,7 @@
   }
  },
  "pending": [],
- "updated": 1797620595,
+ "updated": 1797633780,
  "rewards": {
   "xp": 221.4,
   "level": "Chart reader",
@@ -1877,20 +1882,6 @@
   "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "PENGU",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
-   "t": 1795868401
-  },
-  {
-   "type": "skip",
-   "symbol": "VAR",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
-   "t": 1795897533
-  },
   {
    "type": "skip",
    "symbol": "BTC",
@@ -2719,6 +2710,20 @@
    "signal": "momentum",
    "reason": "below its 50-day average (downtrend), not buying",
    "t": 1797620595
+  },
+  {
+   "type": "skip",
+   "symbol": "BTC",
+   "signal": "fear_dip",
+   "reason": "below its 50-day average (downtrend), not buying",
+   "t": 1797633780
+  },
+  {
+   "type": "skip",
+   "symbol": "GALA",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1797633780
   }
  ],
  "trend": {
@@ -2731,7 +2736,7 @@
    "up": true
   },
   "bitcoin": {
-   "day": "2026-12-18",
+   "day": "2026-12-19",
    "up": false
   },
   "NVDA": {
