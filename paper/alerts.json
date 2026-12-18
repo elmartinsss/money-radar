@@ -1,33 +1,5 @@
 [
  {
-  "t": 1797226462,
-  "title": "🔥 Trending #7: Starknet (STRK)",
-  "message": "Rank #113 · +7.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 6/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/starknet",
-  "priority": 2
- },
- {
-  "t": 1797290693,
-  "title": "🔥 Trending #2: Zcash (ZEC)",
-  "message": "Rank #11 · -13.8% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 6/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/zcash",
-  "priority": 2
- },
- {
-  "t": 1797290693,
-  "title": "🔥 Trending #3: Bittensor (TAO)",
-  "message": "Rank #45 · -2.8% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 6/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/bittensor",
-  "priority": 2
- },
- {
-  "t": 1797290693,
-  "title": "🔥 Trending #4: Mira (MIRA)",
-  "message": "Rank #852 · +41.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 6/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/mira-3",
-  "priority": 2
- },
- {
   "t": 1797290693,
   "title": "🔥 Trending #5: Litecoin (LTC)",
   "message": "Rank #23 · -0.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 6/100 Extreme Fear 🥶.",
@@ -417,6 +389,34 @@
   "title": "🔥 Trending #7: Monad (MON)",
   "message": "Rank #132 · +16.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 10/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/monad",
+  "priority": 2
+ },
+ {
+  "t": 1797603300,
+  "title": "📰 Micron Stock Falls After Earnings Beat, $19 Billion Buyback - Micron Technology (NASDAQ:MU) - Benzinga",
+  "message": "Risk: 🟢 news from a known outlet. Read before acting.\nMatched: earnings beat, buyback · via news.google.com",
+  "click": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdXE4aTJvV2VMcGdEM3hDeHBKbXBGOFRteTBpQzhpNW9mVjlWdkxOc19qOXE4MzZHaXZKYUN3UWNWV3RrTGo5NWNMcE5lZmR6cGFBNDZLZ0VYT2lRbU14MGZpdU82c3Jzc2hIdWhYU1phNmRKdUpCQVRSUkFSeVhaSURmZUNublJzclRfZVZsal9nbmR5dTZfS00tSUlWU2x4OFFqdXJVZldlZHdjOGU5UklhTQ?oc=5",
+  "priority": 3
+ },
+ {
+  "t": 1797603300,
+  "title": "🔥 Trending #3: Pi Network (PI)",
+  "message": "Rank #85 · -0.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 10/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/pi-network",
+  "priority": 2
+ },
+ {
+  "t": 1797603300,
+  "title": "🔥 Trending #6: AntSeed (ANTS)",
+  "message": "Rank #944 · +20.8% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 10/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/antseed",
+  "priority": 2
+ },
+ {
+  "t": 1797603300,
+  "title": "🔥 Trending #7: Bittensor (TAO)",
+  "message": "Rank #42 · -2.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 10/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/bittensor",
   "priority": 2
  }
 ]

@@ -1368,12 +1368,17 @@
    "t": 1797578615,
    "v": 82.11,
    "btc": 44803
+  },
+  {
+   "t": 1797603303,
+   "v": 82.11,
+   "btc": 44034
   }
  ],
  "mood": {
   "value": 10,
   "label": "Extreme Fear",
-  "t": 1797578613
+  "t": 1797603300
  },
  "learning": {
   "trending": {
@@ -1406,7 +1411,7 @@
    "seen": 1797533218.2497408
   }
  ],
- "updated": 1797578615,
+ "updated": 1797603303,
  "rewards": {
   "xp": 221.4,
   "level": "Chart reader",
@@ -1875,13 +1880,6 @@
   "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "JOB",
-   "signal": "memecoin",
-   "reason": "I remember losing in situations like this (similar trades), expecting -14.6%",
-   "t": 1795868401
-  },
   {
    "type": "skip",
    "symbol": "WLFI",
@@ -2717,6 +2715,13 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
    "t": 1797578615
+  },
+  {
+   "type": "skip",
+   "symbol": "PI",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1797603303
   }
  ],
  "trend": {
