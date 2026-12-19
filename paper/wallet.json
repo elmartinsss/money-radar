@@ -612,7 +612,7 @@
  ],
  "started": 1793366521.920483,
  "btc_start": 77216,
- "last_report": "2026-12-18",
+ "last_report": "2026-12-19",
  "equity": [
   {
    "t": 1793366862,
@@ -1403,12 +1403,17 @@
    "t": 1797702022,
    "v": 82.11,
    "btc": 46687
+  },
+  {
+   "t": 1797712461,
+   "v": 82.11,
+   "btc": 46993
   }
  ],
  "mood": {
   "value": 12,
   "label": "Extreme Fear",
-  "t": 1797702020
+  "t": 1797712459
  },
  "learning": {
   "trending": {
@@ -1448,7 +1453,7 @@
    "seen": 1797644636.0774646
   }
  ],
- "updated": 1797702022,
+ "updated": 1797712461,
  "rewards": {
   "xp": 221.4,
   "level": "Chart reader",
@@ -1927,13 +1932,6 @@
   "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "WLFI",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.9%",
-   "t": 1795997439
-  },
   {
    "type": "skip",
    "symbol": "EVAA",
@@ -2769,6 +2767,13 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
    "t": 1797685837
+  },
+  {
+   "type": "skip",
+   "symbol": "VVV",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1797712461
   }
  ],
  "trend": {
