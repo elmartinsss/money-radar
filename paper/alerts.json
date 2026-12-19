@@ -1,20 +1,6 @@
 [
  {
   "t": 1797489731,
-  "title": "🔥 Trending #4: GenLayer (GEN)",
-  "message": "Rank #453 · +31.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/genlayer",
-  "priority": 2
- },
- {
-  "t": 1797489731,
-  "title": "🔥 Trending #5: Hyperliquid (HYPE)",
-  "message": "Rank #10 · +3.8% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/hyperliquid",
-  "priority": 2
- },
- {
-  "t": 1797489731,
   "title": "🔥 Trending #6: Pons (PONS)",
   "message": "Rank #236 · -4.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/pons",
@@ -417,6 +403,20 @@
   "title": "🔥 Trending #7: NEAR Protocol (NEAR)",
   "message": "Rank #25 · +2.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/near",
+  "priority": 2
+ },
+ {
+  "t": 1797723032,
+  "title": "🔥 Trending #5: SPX6900 (SPX)",
+  "message": "Rank #129 · +2.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/spx6900",
+  "priority": 2
+ },
+ {
+  "t": 1797723032,
+  "title": "🔥 Trending #7: XRP (XRP)",
+  "message": "Rank #6 · +3.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/ripple",
   "priority": 2
  }
 ]

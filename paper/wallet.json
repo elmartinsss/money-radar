@@ -1,7 +1,27 @@
 {
  "start_eur": 100,
- "cash": 82.10974969493223,
- "positions": [],
+ "cash": 77.49974969493223,
+ "positions": [
+  {
+   "kind": "stock",
+   "id": "TSLA",
+   "chain": null,
+   "symbol": "TSLA",
+   "signal": "momentum",
+   "entry": 393.33,
+   "eur": 4.58695,
+   "paid": 4.61,
+   "time": 1797723035.09936,
+   "last": 393.33,
+   "liq0": null,
+   "feats": {
+    "signal": "momentum",
+    "mood": "extreme fear",
+    "time": "evening (UTC 18-24)"
+   },
+   "expected": -13.6
+  }
+ ],
  "history": [
   {
    "kind": "cg",
@@ -1408,12 +1428,17 @@
    "t": 1797712461,
    "v": 82.11,
    "btc": 46993
+  },
+  {
+   "t": 1797723035,
+   "v": 82.09,
+   "btc": 47083
   }
  ],
  "mood": {
   "value": 12,
   "label": "Extreme Fear",
-  "t": 1797712459
+  "t": 1797723032
  },
  "learning": {
   "trending": {
@@ -1437,23 +1462,8 @@
    "status": "still learning (2/30 trades)"
   }
  },
- "pending": [
-  {
-   "kind": "stock",
-   "id": "NVDA",
-   "symbol": "NVDA",
-   "signal": "momentum",
-   "seen": 1797644636.077457
-  },
-  {
-   "kind": "stock",
-   "id": "TSLA",
-   "symbol": "TSLA",
-   "signal": "momentum",
-   "seen": 1797644636.0774646
-  }
- ],
- "updated": 1797712461,
+ "pending": [],
+ "updated": 1797723035,
  "rewards": {
   "xp": 221.4,
   "level": "Chart reader",
@@ -1932,27 +1942,6 @@
   "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "EVAA",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.9%",
-   "t": 1795997439
-  },
-  {
-   "type": "skip",
-   "symbol": "PENGU",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.9%",
-   "t": 1795997439
-  },
-  {
-   "type": "skip",
-   "symbol": "BTC",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
-   "t": 1796027663
-  },
   {
    "type": "skip",
    "symbol": "PUMPCHAN",
@@ -2774,6 +2763,28 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
    "t": 1797712461
+  },
+  {
+   "type": "skip",
+   "symbol": "BTC",
+   "signal": "fear_dip",
+   "reason": "below its 50-day average (downtrend), not buying",
+   "t": 1797723034
+  },
+  {
+   "type": "skip",
+   "symbol": "NVDA",
+   "signal": "momentum",
+   "reason": "below its 50-day average (downtrend), not buying",
+   "t": 1797723035
+  },
+  {
+   "type": "buy",
+   "symbol": "TSLA",
+   "signal": "momentum",
+   "eur": 4.61,
+   "price": 393.33,
+   "t": 1797723035
   }
  ],
  "trend": {
@@ -2782,15 +2793,15 @@
    "up": false
   },
   "TSLA": {
-   "day": "2026-11-25",
+   "day": "2026-12-20",
    "up": true
   },
   "bitcoin": {
-   "day": "2026-12-19",
+   "day": "2026-12-20",
    "up": false
   },
   "NVDA": {
-   "day": "2026-12-18",
+   "day": "2026-12-20",
    "up": false
   },
   "solana": {
