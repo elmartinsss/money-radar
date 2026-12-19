@@ -1,27 +1,6 @@
 [
  {
   "t": 1797468231,
-  "title": "🔥 Trending #2: Lighter (LIT)",
-  "message": "Rank #85 · +7.8% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/lighter",
-  "priority": 2
- },
- {
-  "t": 1797468231,
-  "title": "🔥 Trending #3: Pearl (PEARL)",
-  "message": "Rank #78 · +3.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/pearl-2",
-  "priority": 2
- },
- {
-  "t": 1797468231,
-  "title": "🔥 Trending #4: Sui (SUI)",
-  "message": "Rank #37 · -0.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/sui",
-  "priority": 2
- },
- {
-  "t": 1797468231,
   "title": "🔥 Trending #5: Starknet (STRK)",
   "message": "Rank #113 · -13.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/starknet",
@@ -417,6 +396,27 @@
   "title": "🔥 Trending #7: Ethereum (ETH)",
   "message": "Rank #2 · +9.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/ethereum",
+  "priority": 2
+ },
+ {
+  "t": 1797702020,
+  "title": "🔥 Trending #5: Bittensor (TAO)",
+  "message": "Rank #40 · +9.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/bittensor",
+  "priority": 2
+ },
+ {
+  "t": 1797702020,
+  "title": "🔥 Trending #6: Chainlink (LINK)",
+  "message": "Rank #16 · +1.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/chainlink",
+  "priority": 2
+ },
+ {
+  "t": 1797702020,
+  "title": "🔥 Trending #7: Aero (AERO)",
+  "message": "Rank #116 · +10.7% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/aero",
   "priority": 2
  }
 ]
