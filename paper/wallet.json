@@ -1393,12 +1393,17 @@
    "t": 1797663791,
    "v": 82.11,
    "btc": 47003
+  },
+  {
+   "t": 1797685837,
+   "v": 82.11,
+   "btc": 47278
   }
  ],
  "mood": {
   "value": 12,
   "label": "Extreme Fear",
-  "t": 1797663789
+  "t": 1797685835
  },
  "learning": {
   "trending": {
@@ -1438,7 +1443,7 @@
    "seen": 1797644636.0774646
   }
  ],
- "updated": 1797663791,
+ "updated": 1797685837,
  "rewards": {
   "xp": 221.4,
   "level": "Chart reader",
@@ -1907,13 +1912,6 @@
   "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "BTC",
-   "signal": "fear_dip",
-   "reason": "below its 50-day average (downtrend), not buying",
-   "t": 1795997439
-  },
   {
    "type": "skip",
    "symbol": "WLFI",
@@ -2749,6 +2747,13 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
    "t": 1797663791
+  },
+  {
+   "type": "skip",
+   "symbol": "NATIX",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1797685837
   }
  ],
  "trend": {
