@@ -1388,12 +1388,17 @@
    "t": 1797644636,
    "v": 82.11,
    "btc": 47177
+  },
+  {
+   "t": 1797663791,
+   "v": 82.11,
+   "btc": 47003
   }
  ],
  "mood": {
   "value": 12,
   "label": "Extreme Fear",
-  "t": 1797644632
+  "t": 1797663789
  },
  "learning": {
   "trending": {
@@ -1433,7 +1438,7 @@
    "seen": 1797644636.0774646
   }
  ],
- "updated": 1797644636,
+ "updated": 1797663791,
  "rewards": {
   "xp": 221.4,
   "level": "Chart reader",
@@ -1902,20 +1907,6 @@
   "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "PEI",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
-   "t": 1795975576
-  },
-  {
-   "type": "skip",
-   "symbol": "FIGHT",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
-   "t": 1795975576
-  },
   {
    "type": "skip",
    "symbol": "BTC",
@@ -2744,6 +2735,20 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.2%",
    "t": 1797644636
+  },
+  {
+   "type": "skip",
+   "symbol": "SOLANA",
+   "signal": "momentum",
+   "reason": "below its 50-day average (downtrend), not buying",
+   "t": 1797663791
+  },
+  {
+   "type": "skip",
+   "symbol": "INIT",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1797663791
   }
  ],
  "trend": {
@@ -2764,7 +2769,7 @@
    "up": false
   },
   "solana": {
-   "day": "2026-12-17",
+   "day": "2026-12-19",
    "up": false
   }
  }
