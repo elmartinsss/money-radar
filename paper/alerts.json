@@ -1,26 +1,5 @@
 [
  {
-  "t": 1797533215,
-  "title": "🔥 Trending #3: Solana (SOL)",
-  "message": "Rank #7 · +8.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/solana",
-  "priority": 2
- },
- {
-  "t": 1797533215,
-  "title": "🔥 Trending #4: Ethena USDe (USDE)",
-  "message": "Rank #19 · +0.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/ethena-usde",
-  "priority": 2
- },
- {
-  "t": 1797533215,
-  "title": "🔥 Trending #5: NATIX Network (NATIX)",
-  "message": "Rank #814 · +6.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/natix-network",
-  "priority": 2
- },
- {
   "t": 1797558398,
   "title": "🚀 NVDA +15.6% today",
   "message": "Now $137.77 (prev close $119.22)\nRisk: 🟢 big stock, real move. Check the news for the reason.",
@@ -417,6 +396,27 @@
   "title": "🔥 Trending #6: Algorand (ALGO)",
   "message": "Rank #68 · -0.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/algorand",
+  "priority": 2
+ },
+ {
+  "t": 1797778083,
+  "title": "🔥 Trending #2: SkyAI (SKYAI)",
+  "message": "Rank #207 · +61.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/skyai",
+  "priority": 2
+ },
+ {
+  "t": 1797778083,
+  "title": "🔥 Trending #3: Venice Token (VVV)",
+  "message": "Rank #50 · +11.3% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/venice-token",
+  "priority": 2
+ },
+ {
+  "t": 1797778083,
+  "title": "🔥 Trending #5: Lighter (LIT)",
+  "message": "Rank #82 · +1.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/lighter",
   "priority": 2
  }
 ]

@@ -1444,12 +1444,17 @@
    "t": 1797755425,
    "v": 82.09,
    "btc": 46567
+  },
+  {
+   "t": 1797778085,
+   "v": 82.09,
+   "btc": 46295
   }
  ],
  "mood": {
   "value": 13,
   "label": "Extreme Fear",
-  "t": 1797755423
+  "t": 1797778083
  },
  "learning": {
   "trending": {
@@ -1474,7 +1479,7 @@
   }
  },
  "pending": [],
- "updated": 1797755425,
+ "updated": 1797778085,
  "rewards": {
   "xp": 221.4,
   "level": "Chart reader",
@@ -1953,20 +1958,6 @@
   "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "XTEN",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
-   "t": 1796120017
-  },
-  {
-   "type": "skip",
-   "symbol": "SUI",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
-   "t": 1796120017
-  },
   {
    "type": "sell",
    "symbol": "TSLA",
@@ -2796,6 +2787,20 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
    "t": 1797755425
+  },
+  {
+   "type": "skip",
+   "symbol": "SKYAI",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1797778085
+  },
+  {
+   "type": "skip",
+   "symbol": "VVV",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1797778085
   }
  ],
  "trend": {
