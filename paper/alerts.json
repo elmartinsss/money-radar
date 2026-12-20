@@ -1,54 +1,5 @@
 [
  {
-  "t": 1797489731,
-  "title": "🔥 Trending #6: Pons (PONS)",
-  "message": "Rank #236 · -4.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/pons",
-  "priority": 2
- },
- {
-  "t": 1797489731,
-  "title": "🔥 Trending #7: Chainlink (LINK)",
-  "message": "Rank #16 · +5.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/chainlink",
-  "priority": 2
- },
- {
-  "t": 1797515412,
-  "title": "📰 CarMax stock surges 6% on strong Q3 earnings beat - Investing.com",
-  "message": "Risk: 🟢 news from a known outlet. Read before acting.\nMatched: earnings beat, surges · via news.google.com",
-  "click": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbXEwa3RhMjVFVlN2c2drN3oxM3JJbUp0YVpZeTVkOE1rWDNpelFvT01jZ0p5bjlPOUt0bThLRmZjUmtlazBpeEUycWc3VkNwak1DY3FCWUR0dF9rUXZUakFrdDJVeHVhSzZTMk1ZVXpGRlZBcG5qVGoxLUEycmkzdDI4Q2RkMXhfR25xMTFkeTFGOHlGWmM0QzlycGw3X2NSejFV?oc=5",
-  "priority": 3
- },
- {
-  "t": 1797515412,
-  "title": "🔥 Trending #3: Ethena (ENA)",
-  "message": "Rank #49 · +13.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/ethena",
-  "priority": 2
- },
- {
-  "t": 1797515412,
-  "title": "🔥 Trending #4: Zcash (ZEC)",
-  "message": "Rank #11 · +8.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/zcash",
-  "priority": 2
- },
- {
-  "t": 1797515412,
-  "title": "🔥 Trending #6: Bittensor (TAO)",
-  "message": "Rank #42 · +6.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/bittensor",
-  "priority": 2
- },
- {
-  "t": 1797533215,
-  "title": "🚀 Bitcoin +7.2% in 24h",
-  "message": "Now $46,066\nRisk: 🟢 big coin, real move. Find out WHY before doing anything.",
-  "click": "https://www.coingecko.com/en/coins/bitcoin",
-  "priority": 4
- },
- {
   "t": 1797533215,
   "title": "🚀 Ethereum +12.1% in 24h",
   "message": "Now $1,485.85\nRisk: 🟢 big coin, real move. Find out WHY before doing anything.",
@@ -417,6 +368,55 @@
   "title": "🔥 Trending #7: XRP (XRP)",
   "message": "Rank #6 · +3.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/ripple",
+  "priority": 2
+ },
+ {
+  "t": 1797733160,
+  "title": "🔥 Trending #1: Solana (SOL)",
+  "message": "Rank #7 · +0.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/solana",
+  "priority": 2
+ },
+ {
+  "t": 1797733160,
+  "title": "🔥 Trending #2: Starknet (STRK)",
+  "message": "Rank #111 · -4.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/starknet",
+  "priority": 2
+ },
+ {
+  "t": 1797733160,
+  "title": "🔥 Trending #3: NATIX Network (NATIX)",
+  "message": "Rank #836 · -15.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/natix-network",
+  "priority": 2
+ },
+ {
+  "t": 1797733160,
+  "title": "🔥 Trending #4: Bitcoin (BTC)",
+  "message": "Rank #1 · -0.7% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/bitcoin",
+  "priority": 2
+ },
+ {
+  "t": 1797733160,
+  "title": "🔥 Trending #5: Pons (PONS)",
+  "message": "Rank #219 · +0.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/pons",
+  "priority": 2
+ },
+ {
+  "t": 1797733160,
+  "title": "🔥 Trending #6: Pump.fun (PUMP)",
+  "message": "Rank #66 · +2.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/pump-fun",
+  "priority": 2
+ },
+ {
+  "t": 1797733160,
+  "title": "🔥 Trending #7: Ethena (ENA)",
+  "message": "Rank #45 · +6.3% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/ethena",
   "priority": 2
  }
 ]

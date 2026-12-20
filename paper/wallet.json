@@ -19,7 +19,8 @@
     "mood": "extreme fear",
     "time": "evening (UTC 18-24)"
    },
-   "expected": -13.6
+   "expected": -13.6,
+   "peak": 393.33
   }
  ],
  "history": [
@@ -1433,12 +1434,17 @@
    "t": 1797723035,
    "v": 82.09,
    "btc": 47083
+  },
+  {
+   "t": 1797733162,
+   "v": 82.09,
+   "btc": 46698
   }
  ],
  "mood": {
-  "value": 12,
+  "value": 13,
   "label": "Extreme Fear",
-  "t": 1797723032
+  "t": 1797733160
  },
  "learning": {
   "trending": {
@@ -1463,7 +1469,7 @@
   }
  },
  "pending": [],
- "updated": 1797723035,
+ "updated": 1797733162,
  "rewards": {
   "xp": 221.4,
   "level": "Chart reader",
@@ -1942,27 +1948,6 @@
   "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "PUMPCHAN",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
-   "t": 1796074793
-  },
-  {
-   "type": "skip",
-   "symbol": "XTEN",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -15.0%",
-   "t": 1796074793
-  },
-  {
-   "type": "skip",
-   "symbol": "BTC",
-   "signal": "fear_dip",
-   "reason": "below its 50-day average (downtrend), not buying",
-   "t": 1796120017
-  },
   {
    "type": "skip",
    "symbol": "EVAA",
@@ -2785,6 +2770,27 @@
    "eur": 4.61,
    "price": 393.33,
    "t": 1797723035
+  },
+  {
+   "type": "skip",
+   "symbol": "SOL",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.2%",
+   "t": 1797733162
+  },
+  {
+   "type": "skip",
+   "symbol": "STRK",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.2%",
+   "t": 1797733162
+  },
+  {
+   "type": "skip",
+   "symbol": "NATIX",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.2%",
+   "t": 1797733162
   }
  ],
  "trend": {
