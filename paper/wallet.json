@@ -633,7 +633,7 @@
  ],
  "started": 1793366521.920483,
  "btc_start": 77216,
- "last_report": "2026-12-19",
+ "last_report": "2026-12-20",
  "equity": [
   {
    "t": 1793366862,
@@ -1449,12 +1449,17 @@
    "t": 1797778085,
    "v": 82.09,
    "btc": 46295
+  },
+  {
+   "t": 1797793001,
+   "v": 82.09,
+   "btc": 46889
   }
  ],
  "mood": {
   "value": 13,
   "label": "Extreme Fear",
-  "t": 1797778083
+  "t": 1797792998
  },
  "learning": {
   "trending": {
@@ -1479,7 +1484,7 @@
   }
  },
  "pending": [],
- "updated": 1797778085,
+ "updated": 1797793002,
  "rewards": {
   "xp": 221.4,
   "level": "Chart reader",
@@ -1596,7 +1601,7 @@
    "Minimum holders": {
     "saves": 2,
     "missed": 0,
-    "neutral": 2,
+    "neutral": 3,
     "examples": [
      "$Anakin -62% (saved)",
      "$BLOB -55% (saved)"
@@ -1943,38 +1948,11 @@
     }
    }
   ],
-  "pending_checks": [
-   {
-    "id": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
-    "chain": "solana",
-    "symbol": "three",
-    "price": 0.0009157,
-    "t": 1797702022,
-    "rule": "Minimum holders",
-    "reason": "already pumped 166% (you'd be buying from early holders)"
-   }
-  ],
+  "pending_checks": [],
   "total_reward": -326.9,
   "trades": 24
  },
  "activity": [
-  {
-   "type": "sell",
-   "symbol": "TSLA",
-   "signal": "momentum",
-   "eur": 4.47,
-   "pnl": 0.38,
-   "pct": 9.2,
-   "reason": "\u23f0 Time's up (7 days)",
-   "t": 1796198712
-  },
-  {
-   "type": "skip",
-   "symbol": "BTC",
-   "signal": "fear_dip",
-   "reason": "below its 50-day average (downtrend), not buying",
-   "t": 1796198712
-  },
   {
    "type": "skip",
    "symbol": "MON",
@@ -2801,6 +2779,20 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
    "t": 1797778085
+  },
+  {
+   "type": "skip",
+   "symbol": "ONDO",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1797793001
+  },
+  {
+   "type": "skip",
+   "symbol": "BTW",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1797793001
   }
  ],
  "trend": {

@@ -1,34 +1,6 @@
 [
  {
   "t": 1797558398,
-  "title": "🚀 NVDA +15.6% today",
-  "message": "Now $137.77 (prev close $119.22)\nRisk: 🟢 big stock, real move. Check the news for the reason.",
-  "click": "https://finance.yahoo.com/quote/NVDA",
-  "priority": 4
- },
- {
-  "t": 1797558398,
-  "title": "🔥 Trending #1: NATIX Network (NATIX)",
-  "message": "Rank #801 · -1.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/natix-network",
-  "priority": 2
- },
- {
-  "t": 1797558398,
-  "title": "🔥 Trending #2: Bitcoin (BTC)",
-  "message": "Rank #1 · +0.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/bitcoin",
-  "priority": 2
- },
- {
-  "t": 1797558398,
-  "title": "🔥 Trending #3: Velo (VELO)",
-  "message": "Rank #526 · -12.8% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/velo",
-  "priority": 2
- },
- {
-  "t": 1797558398,
   "title": "🔥 Trending #4: Venice Token (VVV)",
   "message": "Rank #54 · +6.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 8/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/venice-token",
@@ -417,6 +389,34 @@
   "title": "🔥 Trending #5: Lighter (LIT)",
   "message": "Rank #82 · +1.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/lighter",
+  "priority": 2
+ },
+ {
+  "t": 1797792998,
+  "title": "🔥 Trending #1: Ondo (ONDO)",
+  "message": "Rank #68 · -8.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/ondo-finance",
+  "priority": 2
+ },
+ {
+  "t": 1797792998,
+  "title": "🔥 Trending #3: Bitway (BTW)",
+  "message": "Rank #54 · -39.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/bitway",
+  "priority": 2
+ },
+ {
+  "t": 1797792998,
+  "title": "🔥 Trending #4: Dogecoin (DOGE)",
+  "message": "Rank #13 · +0.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/dogecoin",
+  "priority": 2
+ },
+ {
+  "t": 1797792998,
+  "title": "🔥 Trending #5: Pearl (PEARL)",
+  "message": "Rank #83 · +0.8% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/pearl-2",
   "priority": 2
  }
 ]
