@@ -1,26 +1,5 @@
 [
  {
-  "t": 1797633776,
-  "title": "🔥 Trending #1: GALA (GALA)",
-  "message": "Rank #366 · -11.8% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 10/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/gala",
-  "priority": 2
- },
- {
-  "t": 1797633776,
-  "title": "🔥 Trending #7: Aave (AAVE)",
-  "message": "Rank #52 · +3.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 10/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/aave",
-  "priority": 2
- },
- {
-  "t": 1797644632,
-  "title": "🚀 Ethereum +7.9% in 24h",
-  "message": "Now $1,567.89\nRisk: 🟢 big coin, real move. Find out WHY before doing anything.",
-  "click": "https://www.coingecko.com/en/coins/ethereum",
-  "priority": 4
- },
- {
   "t": 1797644632,
   "title": "🚀 NVDA +14.6% today",
   "message": "Now $141.22 (prev close $123.28)\nRisk: 🟢 big stock, real move. Check the news for the reason.",
@@ -417,6 +396,27 @@
   "title": "🔥 Trending #7: Pi Network (PI)",
   "message": "Rank #86 · +0.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 14/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/pi-network",
+  "priority": 2
+ },
+ {
+  "t": 1797873286,
+  "title": "🔥 Trending #2: HOME (HOME)",
+  "message": "Rank #486 · +140.3% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 14/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/home",
+  "priority": 2
+ },
+ {
+  "t": 1797873286,
+  "title": "🔥 Trending #5: Sui (SUI)",
+  "message": "Rank #35 · -5.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 14/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/sui",
+  "priority": 2
+ },
+ {
+  "t": 1797873286,
+  "title": "🔥 Trending #6: Hyperliquid (HYPE)",
+  "message": "Rank #10 · +0.3% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 14/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/hyperliquid",
   "priority": 2
  }
 ]

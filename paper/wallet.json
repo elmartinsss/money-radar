@@ -12,7 +12,7 @@
    "eur": 4.58695,
    "paid": 4.61,
    "time": 1797723035.09936,
-   "last": 393.33,
+   "last": 393.34,
    "liq0": null,
    "feats": {
     "signal": "momentum",
@@ -20,7 +20,7 @@
     "time": "evening (UTC 18-24)"
    },
    "expected": -13.6,
-   "peak": 393.33
+   "peak": 393.34
   }
  ],
  "history": [
@@ -1469,12 +1469,17 @@
    "t": 1797838759,
    "v": 82.09,
    "btc": 46009
+  },
+  {
+   "t": 1797873288,
+   "v": 82.09,
+   "btc": 45058
   }
  ],
  "mood": {
   "value": 14,
   "label": "Extreme Fear",
-  "t": 1797838757
+  "t": 1797873286
  },
  "learning": {
   "trending": {
@@ -1499,7 +1504,7 @@
   }
  },
  "pending": [],
- "updated": 1797838759,
+ "updated": 1797873288,
  "rewards": {
   "xp": 221.4,
   "level": "Chart reader",
@@ -1968,13 +1973,6 @@
   "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "QTC",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
-   "t": 1796292743
-  },
   {
    "type": "skip",
    "symbol": "ALGO",
@@ -2808,6 +2806,13 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
    "t": 1797838759
+  },
+  {
+   "type": "skip",
+   "symbol": "HOME",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1797873288
   }
  ],
  "trend": {
