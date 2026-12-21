@@ -1,40 +1,5 @@
 [
  {
-  "t": 1797603300,
-  "title": "🔥 Trending #6: AntSeed (ANTS)",
-  "message": "Rank #944 · +20.8% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 10/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/antseed",
-  "priority": 2
- },
- {
-  "t": 1797603300,
-  "title": "🔥 Trending #7: Bittensor (TAO)",
-  "message": "Rank #42 · -2.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 10/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/bittensor",
-  "priority": 2
- },
- {
-  "t": 1797620593,
-  "title": "🔥 Trending #3: Extended (XTEN)",
-  "message": "Rank #356 · +16.8% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 10/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/extended-2",
-  "priority": 2
- },
- {
-  "t": 1797620593,
-  "title": "🔥 Trending #4: Kinetiq (KNTQ)",
-  "message": "Rank #268 · +14.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 10/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/kinetiq",
-  "priority": 2
- },
- {
-  "t": 1797620593,
-  "title": "🔥 Trending #5: Pump.fun (PUMP)",
-  "message": "Rank #67 · +5.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 10/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/pump-fun",
-  "priority": 2
- },
- {
   "t": 1797633776,
   "title": "🔥 Trending #1: GALA (GALA)",
   "message": "Rank #366 · -11.8% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 10/100 Extreme Fear 🥶.",
@@ -417,6 +382,41 @@
   "title": "🔥 Trending #7: Pump.fun (PUMP)",
   "message": "Rank #67 · -5.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 14/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/pump-fun",
+  "priority": 2
+ },
+ {
+  "t": 1797838757,
+  "title": "📰 Aster Token Slips 4% as Buyback Pause and 96 Million-Token Airdrop Loom - BigGo Finance",
+  "message": "Risk: 🟢 news from a known outlet. Read before acting.\nMatched: airdrop, buyback · via news.google.com",
+  "click": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zd0VnWTVoVlpDdlBOSlBRV2I0YjRrUmQtY1dLUnlYVHRVcnlLeU5pODQ0am1vX2ptQjV5QlV4RGFNT2dLc3Q3eHBxclRCdlJwVmRXWGc4VXRoOVNPZk16Y0FRNGNpNTdVMUJjNUhtN0luYTRlcXc?oc=5",
+  "priority": 3
+ },
+ {
+  "t": 1797838757,
+  "title": "🔥 Trending #3: Starknet (STRK)",
+  "message": "Rank #101 · +1.8% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 14/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/starknet",
+  "priority": 2
+ },
+ {
+  "t": 1797838757,
+  "title": "🔥 Trending #5: Solana (SOL)",
+  "message": "Rank #7 · -0.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 14/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/solana",
+  "priority": 2
+ },
+ {
+  "t": 1797838757,
+  "title": "🔥 Trending #6: Pearl (PEARL)",
+  "message": "Rank #85 · +0.8% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 14/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/pearl-2",
+  "priority": 2
+ },
+ {
+  "t": 1797838757,
+  "title": "🔥 Trending #7: Pi Network (PI)",
+  "message": "Rank #86 · +0.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 14/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/pi-network",
   "priority": 2
  }
 ]
