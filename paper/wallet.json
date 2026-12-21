@@ -12,7 +12,7 @@
    "eur": 4.58695,
    "paid": 4.61,
    "time": 1797723035.09936,
-   "last": 393.34,
+   "last": 391.54,
    "liq0": null,
    "feats": {
     "signal": "momentum",
@@ -1474,12 +1474,17 @@
    "t": 1797873288,
    "v": 82.09,
    "btc": 45058
+  },
+  {
+   "t": 1797896433,
+   "v": 82.07,
+   "btc": 44920
   }
  ],
  "mood": {
   "value": 14,
   "label": "Extreme Fear",
-  "t": 1797873286
+  "t": 1797896430
  },
  "learning": {
   "trending": {
@@ -1504,7 +1509,7 @@
   }
  },
  "pending": [],
- "updated": 1797873288,
+ "updated": 1797896433,
  "rewards": {
   "xp": 221.4,
   "level": "Chart reader",
@@ -1973,13 +1978,6 @@
   "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "ALGO",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
-   "t": 1796292743
-  },
   {
    "type": "skip",
    "symbol": "BTC",
@@ -2813,6 +2811,13 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
    "t": 1797873288
+  },
+  {
+   "type": "skip",
+   "symbol": "BTC",
+   "signal": "fear_dip",
+   "reason": "below its 50-day average (downtrend), not buying",
+   "t": 1797896432
   }
  ],
  "trend": {
@@ -2825,7 +2830,7 @@
    "up": true
   },
   "bitcoin": {
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "up": false
   },
   "NVDA": {

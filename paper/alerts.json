@@ -1,13 +1,6 @@
 [
  {
   "t": 1797644632,
-  "title": "🚀 NVDA +14.6% today",
-  "message": "Now $141.22 (prev close $123.28)\nRisk: 🟢 big stock, real move. Check the news for the reason.",
-  "click": "https://finance.yahoo.com/quote/NVDA",
-  "priority": 4
- },
- {
-  "t": 1797644632,
   "title": "🚀 TSLA +8.2% today",
   "message": "Now $393.33 (prev close $363.56)\nRisk: 🟢 big stock, real move. Check the news for the reason.",
   "click": "https://finance.yahoo.com/quote/TSLA",
@@ -417,6 +410,13 @@
   "title": "🔥 Trending #6: Hyperliquid (HYPE)",
   "message": "Rank #10 · +0.3% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 14/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/hyperliquid",
+  "priority": 2
+ },
+ {
+  "t": 1797896430,
+  "title": "🔥 Trending #5: Aero (AERO)",
+  "message": "Rank #117 · -6.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 14/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/aero",
   "priority": 2
  }
 ]
