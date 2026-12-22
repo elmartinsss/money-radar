@@ -1,19 +1,5 @@
 [
  {
-  "t": 1797644632,
-  "title": "🔥 Trending #7: Sui (SUI)",
-  "message": "Rank #33 · +6.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/sui",
-  "priority": 2
- },
- {
-  "t": 1797663789,
-  "title": "🚀 Solana +7.7% in 24h",
-  "message": "Now $60.06\nRisk: 🟢 big coin, real move. Find out WHY before doing anything.",
-  "click": "https://www.coingecko.com/en/coins/solana",
-  "priority": 4
- },
- {
   "t": 1797663789,
   "title": "🔥 Trending #3: Initia (INIT)",
   "message": "Rank #306 · +24.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
@@ -417,6 +403,20 @@
   "title": "🔥 Trending #7: Hedera (HBAR)",
   "message": "Rank #38 · -3.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/hedera-hashgraph",
+  "priority": 2
+ },
+ {
+  "t": 1797940438,
+  "title": "🔥 Trending #2: Artificial Superintelligence Alliance (FET)",
+  "message": "Rank #147 · +2.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/fetch-ai",
+  "priority": 2
+ },
+ {
+  "t": 1797940438,
+  "title": "🔥 Trending #6: Initia (INIT)",
+  "message": "Rank #353 · -23.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/initia",
   "priority": 2
  }
 ]
