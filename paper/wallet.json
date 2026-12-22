@@ -1479,12 +1479,17 @@
    "t": 1797896433,
    "v": 82.07,
    "btc": 44920
+  },
+  {
+   "t": 1797913160,
+   "v": 82.07,
+   "btc": 45768
   }
  ],
  "mood": {
-  "value": 14,
+  "value": 12,
   "label": "Extreme Fear",
-  "t": 1797896430
+  "t": 1797913158
  },
  "learning": {
   "trending": {
@@ -1509,7 +1514,7 @@
   }
  },
  "pending": [],
- "updated": 1797896433,
+ "updated": 1797913160,
  "rewards": {
   "xp": 221.4,
   "level": "Chart reader",
@@ -1978,27 +1983,6 @@
   "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "BTC",
-   "signal": "fear_dip",
-   "reason": "below its 50-day average (downtrend), not buying",
-   "t": 1796368230
-  },
-  {
-   "type": "skip",
-   "symbol": "BTC",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
-   "t": 1796368230
-  },
-  {
-   "type": "skip",
-   "symbol": "ALGO",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
-   "t": 1796368230
-  },
   {
    "type": "skip",
    "symbol": "ZEC",
@@ -2818,6 +2802,27 @@
    "signal": "fear_dip",
    "reason": "below its 50-day average (downtrend), not buying",
    "t": 1797896432
+  },
+  {
+   "type": "skip",
+   "symbol": "ONDO",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.2%",
+   "t": 1797913160
+  },
+  {
+   "type": "skip",
+   "symbol": "SOL",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.2%",
+   "t": 1797913160
+  },
+  {
+   "type": "skip",
+   "symbol": "BTC",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.2%",
+   "t": 1797913160
   }
  ],
  "trend": {
