@@ -1,12 +1,5 @@
 [
  {
-  "t": 1797685835,
-  "title": "🔥 Trending #7: Ethereum (ETH)",
-  "message": "Rank #2 · +9.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/ethereum",
-  "priority": 2
- },
- {
   "t": 1797702020,
   "title": "🔥 Trending #5: Bittensor (TAO)",
   "message": "Rank #40 · +9.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
@@ -417,6 +410,13 @@
   "title": "🔥 Trending #7: HOME (HOME)",
   "message": "Rank #489 · +9.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/home",
+  "priority": 2
+ },
+ {
+  "t": 1797983200,
+  "title": "🔥 Trending #5: Starknet (STRK)",
+  "message": "Rank #100 · +16.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/starknet",
   "priority": 2
  }
 ]

@@ -4,13 +4,13 @@ Started 2026-10-30 with **100€** · now **82.07€ (-17.9%)** · cash 77.50€
 
 Closed trades: 24 · wins: 3
 
-_Updated 2026-12-22 20:56 Vilnius time._
+_Updated 2026-12-23 01:46 Vilnius time._
 
 ## Open positions
 
 | Coin | Signal | Bought | Value now | Change |
 |---|---|---|---|---|
-| TSLA | momentum | 4.61€ | 4.57€ | -0.9% |
+| TSLA | momentum | 4.61€ | 4.57€ | -0.8% |
 
 ## Last 30 closed trades
 
