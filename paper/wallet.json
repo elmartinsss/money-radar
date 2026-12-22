@@ -12,7 +12,7 @@
    "eur": 4.58695,
    "paid": 4.61,
    "time": 1797723035.09936,
-   "last": 391.54,
+   "last": 391.695,
    "liq0": null,
    "feats": {
     "signal": "momentum",
@@ -633,7 +633,7 @@
  ],
  "started": 1793366521.920483,
  "btc_start": 77216,
- "last_report": "2026-12-20",
+ "last_report": "2026-12-22",
  "equity": [
   {
    "t": 1793366862,
@@ -1489,12 +1489,17 @@
    "t": 1797940441,
    "v": 82.07,
    "btc": 45384
+  },
+  {
+   "t": 1797965807,
+   "v": 82.07,
+   "btc": 45198
   }
  ],
  "mood": {
   "value": 12,
   "label": "Extreme Fear",
-  "t": 1797940438
+  "t": 1797965804
  },
  "learning": {
   "trending": {
@@ -1519,7 +1524,7 @@
   }
  },
  "pending": [],
- "updated": 1797940441,
+ "updated": 1797965807,
  "rewards": {
   "xp": 221.4,
   "level": "Chart reader",
@@ -1988,13 +1993,6 @@
   "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "BTC",
-   "signal": "fear_dip",
-   "reason": "below its 50-day average (downtrend), not buying",
-   "t": 1796425796
-  },
   {
    "type": "skip",
    "symbol": "SOL",
@@ -2828,6 +2826,13 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
    "t": 1797940441
+  },
+  {
+   "type": "skip",
+   "symbol": "ETH",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1797965807
   }
  ],
  "trend": {
