@@ -12,7 +12,7 @@
    "eur": 4.58695,
    "paid": 4.61,
    "time": 1797723035.09936,
-   "last": 392.16,
+   "last": 393.64,
    "liq0": null,
    "feats": {
     "signal": "momentum",
@@ -20,7 +20,7 @@
     "time": "evening (UTC 18-24)"
    },
    "expected": -13.6,
-   "peak": 393.34
+   "peak": 393.64
   }
  ],
  "history": [
@@ -1509,12 +1509,17 @@
    "t": 1798023507,
    "v": 82.07,
    "btc": 47170
+  },
+  {
+   "t": 1798048278,
+   "v": 82.09,
+   "btc": 47042
   }
  ],
  "mood": {
   "value": 10,
   "label": "Extreme Fear",
-  "t": 1798023505
+  "t": 1798048276
  },
  "learning": {
   "trending": {
@@ -1539,7 +1544,7 @@
   }
  },
  "pending": [],
- "updated": 1798023507,
+ "updated": 1798048278,
  "rewards": {
   "xp": 221.4,
   "level": "Chart reader",
