@@ -12,7 +12,7 @@
    "eur": 4.58695,
    "paid": 4.61,
    "time": 1797723035.09936,
-   "last": 393.64,
+   "last": 394.02,
    "liq0": null,
    "feats": {
     "signal": "momentum",
@@ -20,7 +20,7 @@
     "time": "evening (UTC 18-24)"
    },
    "expected": -13.6,
-   "peak": 393.64
+   "peak": 394.02
   }
  ],
  "history": [
@@ -1514,12 +1514,17 @@
    "t": 1798048278,
    "v": 82.09,
    "btc": 47042
+  },
+  {
+   "t": 1798065102,
+   "v": 82.09,
+   "btc": 47159
   }
  ],
  "mood": {
   "value": 10,
   "label": "Extreme Fear",
-  "t": 1798048276
+  "t": 1798065100
  },
  "learning": {
   "trending": {
@@ -1544,7 +1549,7 @@
   }
  },
  "pending": [],
- "updated": 1798048278,
+ "updated": 1798065102,
  "rewards": {
   "xp": 221.4,
   "level": "Chart reader",
@@ -2013,20 +2018,6 @@
   "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "BTC",
-   "signal": "fear_dip",
-   "reason": "below its 50-day average (downtrend), not buying",
-   "t": 1796525026
-  },
-  {
-   "type": "skip",
-   "symbol": "SOLANA",
-   "signal": "momentum",
-   "reason": "below its 50-day average (downtrend), not buying",
-   "t": 1796525027
-  },
   {
    "type": "skip",
    "symbol": "STRK",
@@ -2853,6 +2844,20 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
    "t": 1798023507
+  },
+  {
+   "type": "skip",
+   "symbol": "BTC",
+   "signal": "fear_dip",
+   "reason": "below its 50-day average (downtrend), not buying",
+   "t": 1798065102
+  },
+  {
+   "type": "skip",
+   "symbol": "TRUMP",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1798065102
   }
  ],
  "trend": {
@@ -2865,7 +2870,7 @@
    "up": true
   },
   "bitcoin": {
-   "day": "2026-12-23",
+   "day": "2026-12-24",
    "up": false
   },
   "NVDA": {
