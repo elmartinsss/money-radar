@@ -1519,12 +1519,17 @@
    "t": 1798065102,
    "v": 82.09,
    "btc": 47159
+  },
+  {
+   "t": 1798080902,
+   "v": 82.09,
+   "btc": null
   }
  ],
  "mood": {
-  "value": 10,
+  "value": 13,
   "label": "Extreme Fear",
-  "t": 1798065100
+  "t": 1798080900
  },
  "learning": {
   "trending": {
@@ -1549,7 +1554,7 @@
   }
  },
  "pending": [],
- "updated": 1798065102,
+ "updated": 1798080902,
  "rewards": {
   "xp": 221.4,
   "level": "Chart reader",
@@ -2018,27 +2023,6 @@
   "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "STRK",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.2%",
-   "t": 1796525027
-  },
-  {
-   "type": "skip",
-   "symbol": "BTC",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.2%",
-   "t": 1796525027
-  },
-  {
-   "type": "skip",
-   "symbol": "ALGO",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.2%",
-   "t": 1796525027
-  },
   {
    "type": "skip",
    "symbol": "ETHEREUM",
@@ -2858,6 +2842,27 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
    "t": 1798065102
+  },
+  {
+   "type": "skip",
+   "symbol": "TRUMP",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.2%",
+   "t": 1798080902
+  },
+  {
+   "type": "skip",
+   "symbol": "BTC",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.2%",
+   "t": 1798080902
+  },
+  {
+   "type": "skip",
+   "symbol": "ZEC",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.2%",
+   "t": 1798080902
   }
  ],
  "trend": {

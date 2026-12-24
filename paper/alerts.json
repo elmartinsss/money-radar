@@ -1,54 +1,5 @@
 [
  {
-  "t": 1797755423,
-  "title": "🔥 Trending #3: Zcash (ZEC)",
-  "message": "Rank #11 · -2.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/zcash",
-  "priority": 2
- },
- {
-  "t": 1797755423,
-  "title": "🔥 Trending #4: peaq (PEAQ)",
-  "message": "Rank #407 · -4.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/peaq-2",
-  "priority": 2
- },
- {
-  "t": 1797755423,
-  "title": "🔥 Trending #5: Ethereum (ETH)",
-  "message": "Rank #2 · -2.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/ethereum",
-  "priority": 2
- },
- {
-  "t": 1797755423,
-  "title": "🔥 Trending #6: Algorand (ALGO)",
-  "message": "Rank #68 · -0.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/algorand",
-  "priority": 2
- },
- {
-  "t": 1797778083,
-  "title": "🔥 Trending #2: SkyAI (SKYAI)",
-  "message": "Rank #207 · +61.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/skyai",
-  "priority": 2
- },
- {
-  "t": 1797778083,
-  "title": "🔥 Trending #3: Venice Token (VVV)",
-  "message": "Rank #50 · +11.3% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/venice-token",
-  "priority": 2
- },
- {
-  "t": 1797778083,
-  "title": "🔥 Trending #5: Lighter (LIT)",
-  "message": "Rank #82 · +1.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/lighter",
-  "priority": 2
- },
- {
   "t": 1797792998,
   "title": "🔥 Trending #1: Ondo (ONDO)",
   "message": "Rank #68 · -8.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
@@ -417,6 +368,55 @@
   "title": "🔥 Trending #7: World Liberty Financial (WLFI)",
   "message": "Rank #153 · +0.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 10/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/world-liberty-financial",
+  "priority": 2
+ },
+ {
+  "t": 1798080900,
+  "title": "🔥 Trending #1: Official Trump (TRUMP)",
+  "message": "Rank #122 · +2.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/official-trump",
+  "priority": 2
+ },
+ {
+  "t": 1798080900,
+  "title": "🔥 Trending #2: Bitcoin (BTC)",
+  "message": "Rank #1 · +0.3% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/bitcoin",
+  "priority": 2
+ },
+ {
+  "t": 1798080900,
+  "title": "🔥 Trending #3: Zcash (ZEC)",
+  "message": "Rank #11 · -2.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/zcash",
+  "priority": 2
+ },
+ {
+  "t": 1798080900,
+  "title": "🔥 Trending #4: Ethereum (ETH)",
+  "message": "Rank #2 · +1.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/ethereum",
+  "priority": 2
+ },
+ {
+  "t": 1798080900,
+  "title": "🔥 Trending #5: Notcoin (NOT)",
+  "message": "Rank #540 · +11.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/notcoin",
+  "priority": 2
+ },
+ {
+  "t": 1798080900,
+  "title": "🔥 Trending #6: Venice Token (VVV)",
+  "message": "Rank #49 · +12.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/venice-token",
+  "priority": 2
+ },
+ {
+  "t": 1798080900,
+  "title": "🔥 Trending #7: Algorand (ALGO)",
+  "message": "Rank #65 · -1.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/algorand",
   "priority": 2
  }
 ]
