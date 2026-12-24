@@ -1524,12 +1524,17 @@
    "t": 1798080902,
    "v": 82.09,
    "btc": null
+  },
+  {
+   "t": 1798106380,
+   "v": 82.09,
+   "btc": 48197
   }
  ],
  "mood": {
   "value": 13,
   "label": "Extreme Fear",
-  "t": 1798080900
+  "t": 1798106378
  },
  "learning": {
   "trending": {
@@ -1554,7 +1559,7 @@
   }
  },
  "pending": [],
- "updated": 1798080902,
+ "updated": 1798106380,
  "rewards": {
   "xp": 221.4,
   "level": "Chart reader",
@@ -2023,13 +2028,6 @@
   "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "ETHEREUM",
-   "signal": "momentum",
-   "reason": "below its 50-day average (downtrend), not buying",
-   "t": 1796584370
-  },
   {
    "type": "skip",
    "symbol": "TRUMP",
@@ -2863,6 +2861,13 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.2%",
    "t": 1798080902
+  },
+  {
+   "type": "skip",
+   "symbol": "SOL",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1798106380
   }
  ],
  "trend": {
