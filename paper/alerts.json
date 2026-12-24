@@ -1,27 +1,6 @@
 [
  {
   "t": 1797816135,
-  "title": "🔥 Trending #2: Ondo (ONDO)",
-  "message": "Rank #69 · -18.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 14/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/ondo-finance",
-  "priority": 2
- },
- {
-  "t": 1797816135,
-  "title": "🔥 Trending #3: Venice Token (VVV)",
-  "message": "Rank #51 · +2.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 14/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/venice-token",
-  "priority": 2
- },
- {
-  "t": 1797816135,
-  "title": "🔥 Trending #4: Zcash (ZEC)",
-  "message": "Rank #11 · -2.7% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 14/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/zcash",
-  "priority": 2
- },
- {
-  "t": 1797816135,
   "title": "🔥 Trending #5: NEAR Protocol (NEAR)",
   "message": "Rank #26 · -6.7% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 14/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/near",
@@ -417,6 +396,27 @@
   "title": "🔥 Trending #5: Zilliqa (ZIL)",
   "message": "Rank #662 · +17.7% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/zilliqa",
+  "priority": 2
+ },
+ {
+  "t": 1798149688,
+  "title": "🔥 Trending #3: Pearl (PEARL)",
+  "message": "Rank #85 · +0.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/pearl-2",
+  "priority": 2
+ },
+ {
+  "t": 1798149688,
+  "title": "🔥 Trending #4: AntSeed (ANTS)",
+  "message": "Rank #683 · +43.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/antseed",
+  "priority": 2
+ },
+ {
+  "t": 1798149688,
+  "title": "🔥 Trending #7: Zama (ZAMA)",
+  "message": "Rank #273 · +1.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/zama",
   "priority": 2
  }
 ]

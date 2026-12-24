@@ -12,7 +12,7 @@
    "eur": 4.58695,
    "paid": 4.61,
    "time": 1797723035.09936,
-   "last": 394.42,
+   "last": 393.52,
    "liq0": null,
    "feats": {
     "signal": "momentum",
@@ -1534,12 +1534,17 @@
    "t": 1798132313,
    "v": 82.1,
    "btc": 49749
+  },
+  {
+   "t": 1798149692,
+   "v": 82.09,
+   "btc": 48571
   }
  ],
  "mood": {
   "value": 13,
   "label": "Extreme Fear",
-  "t": 1798132311
+  "t": 1798149688
  },
  "learning": {
   "trending": {
@@ -1564,7 +1569,7 @@
   }
  },
  "pending": [],
- "updated": 1798132313,
+ "updated": 1798149692,
  "rewards": {
   "xp": 221.4,
   "level": "Chart reader",
@@ -2033,20 +2038,6 @@
   "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "BTC",
-   "signal": "fear_dip",
-   "reason": "below its 50-day average (downtrend), not buying",
-   "t": 1796606227
-  },
-  {
-   "type": "skip",
-   "symbol": "TRUMP",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.2%",
-   "t": 1796606227
-  },
   {
    "type": "skip",
    "symbol": "BTC",
@@ -2873,6 +2864,20 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
    "t": 1798132313
+  },
+  {
+   "type": "skip",
+   "symbol": "BTC",
+   "signal": "fear_dip",
+   "reason": "below its 50-day average (downtrend), not buying",
+   "t": 1798149692
+  },
+  {
+   "type": "skip",
+   "symbol": "PEARL",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1798149692
   }
  ],
  "trend": {
@@ -2885,7 +2890,7 @@
    "up": true
   },
   "bitcoin": {
-   "day": "2026-12-24",
+   "day": "2026-12-25",
    "up": false
   },
   "NVDA": {
