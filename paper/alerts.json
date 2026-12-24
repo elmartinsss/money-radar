@@ -1,26 +1,5 @@
 [
  {
-  "t": 1797804890,
-  "title": "🔥 Trending #5: Bittensor (TAO)",
-  "message": "Rank #39 · -4.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/bittensor",
-  "priority": 2
- },
- {
-  "t": 1797804890,
-  "title": "🔥 Trending #7: Useless Coin (USELESS)",
-  "message": "Rank #186 · +14.7% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/useless-3",
-  "priority": 2
- },
- {
-  "t": 1797816135,
-  "title": "🔥 Trending #1: Bitcoin (BTC)",
-  "message": "Rank #1 · -2.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 14/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/bitcoin",
-  "priority": 2
- },
- {
   "t": 1797816135,
   "title": "🔥 Trending #2: Ondo (ONDO)",
   "message": "Rank #69 · -18.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 14/100 Extreme Fear 🥶.",
@@ -417,6 +396,27 @@
   "title": "🔥 Trending #7: World Liberty Financial (WLFI)",
   "message": "Rank #153 · +2.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/world-liberty-financial",
+  "priority": 2
+ },
+ {
+  "t": 1798132311,
+  "title": "🔥 Trending #2: Starknet (STRK)",
+  "message": "Rank #92 · +23.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/starknet",
+  "priority": 2
+ },
+ {
+  "t": 1798132311,
+  "title": "🔥 Trending #4: Ondo (ONDO)",
+  "message": "Rank #70 · +6.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/ondo-finance",
+  "priority": 2
+ },
+ {
+  "t": 1798132311,
+  "title": "🔥 Trending #5: Zilliqa (ZIL)",
+  "message": "Rank #662 · +17.7% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/zilliqa",
   "priority": 2
  }
 ]
