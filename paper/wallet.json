@@ -1544,12 +1544,17 @@
    "t": 1798165720,
    "v": 82.09,
    "btc": 49465
+  },
+  {
+   "t": 1798190793,
+   "v": 82.09,
+   "btc": 50016
   }
  ],
  "mood": {
   "value": 15,
   "label": "Extreme Fear",
-  "t": 1798165719
+  "t": 1798190791
  },
  "learning": {
   "trending": {
@@ -1574,7 +1579,7 @@
   }
  },
  "pending": [],
- "updated": 1798165720,
+ "updated": 1798190793,
  "rewards": {
   "xp": 221.4,
   "level": "Chart reader",
@@ -2043,20 +2048,6 @@
   "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "QTC",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
-   "t": 1796637524
-  },
-  {
-   "type": "skip",
-   "symbol": "BTC",
-   "signal": "fear_dip",
-   "reason": "below its 50-day average (downtrend), not buying",
-   "t": 1796687143
-  },
   {
    "type": "skip",
    "symbol": "ZETA",
@@ -2883,6 +2874,20 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.2%",
    "t": 1798165720
+  },
+  {
+   "type": "skip",
+   "symbol": "HYPE",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1798190793
+  },
+  {
+   "type": "skip",
+   "symbol": "SUI",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1798190793
   }
  ],
  "trend": {

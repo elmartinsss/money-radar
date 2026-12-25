@@ -1,33 +1,5 @@
 [
  {
-  "t": 1797838757,
-  "title": "🔥 Trending #7: Pi Network (PI)",
-  "message": "Rank #86 · +0.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 14/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/pi-network",
-  "priority": 2
- },
- {
-  "t": 1797873286,
-  "title": "🔥 Trending #2: HOME (HOME)",
-  "message": "Rank #486 · +140.3% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 14/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/home",
-  "priority": 2
- },
- {
-  "t": 1797873286,
-  "title": "🔥 Trending #5: Sui (SUI)",
-  "message": "Rank #35 · -5.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 14/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/sui",
-  "priority": 2
- },
- {
-  "t": 1797873286,
-  "title": "🔥 Trending #6: Hyperliquid (HYPE)",
-  "message": "Rank #10 · +0.3% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 14/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/hyperliquid",
-  "priority": 2
- },
- {
   "t": 1797896430,
   "title": "🔥 Trending #5: Aero (AERO)",
   "message": "Rank #117 · -6.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 14/100 Extreme Fear 🥶.",
@@ -417,6 +389,34 @@
   "title": "🔥 Trending #7: Venice Token (VVV)",
   "message": "Rank #47 · +1.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 15/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/venice-token",
+  "priority": 2
+ },
+ {
+  "t": 1798190791,
+  "title": "🔥 Trending #2: Hyperliquid (HYPE)",
+  "message": "Rank #10 · +1.3% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 15/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/hyperliquid",
+  "priority": 2
+ },
+ {
+  "t": 1798190791,
+  "title": "🔥 Trending #3: Sui (SUI)",
+  "message": "Rank #32 · +2.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 15/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/sui",
+  "priority": 2
+ },
+ {
+  "t": 1798190791,
+  "title": "🔥 Trending #4: Solana (SOL)",
+  "message": "Rank #7 · +2.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 15/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/solana",
+  "priority": 2
+ },
+ {
+  "t": 1798190791,
+  "title": "🔥 Trending #5: Lighter (LIT)",
+  "message": "Rank #85 · +4.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 15/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/lighter",
   "priority": 2
  }
 ]
