@@ -1,20 +1,6 @@
 [
  {
   "t": 1797913158,
-  "title": "🔥 Trending #2: Solana (SOL)",
-  "message": "Rank #7 · -1.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/solana",
-  "priority": 2
- },
- {
-  "t": 1797913158,
-  "title": "🔥 Trending #3: Bitcoin (BTC)",
-  "message": "Rank #1 · +0.8% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/bitcoin",
-  "priority": 2
- },
- {
-  "t": 1797913158,
   "title": "🔥 Trending #4: Hyperliquid (HYPE)",
   "message": "Rank #10 · -2.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/hyperliquid",
@@ -417,6 +403,20 @@
   "title": "🔥 Trending #7: Ethereum (ETH)",
   "message": "Rank #2 · -0.3% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 15/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/ethereum",
+  "priority": 2
+ },
+ {
+  "t": 1798234919,
+  "title": "🔥 Trending #3: Ondo (ONDO)",
+  "message": "Rank #71 · -2.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 15/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/ondo-finance",
+  "priority": 2
+ },
+ {
+  "t": 1798234919,
+  "title": "🔥 Trending #6: Hedera (HBAR)",
+  "message": "Rank #38 · +1.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 15/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/hedera-hashgraph",
   "priority": 2
  }
 ]
