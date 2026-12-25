@@ -1,19 +1,5 @@
 [
  {
-  "t": 1797896430,
-  "title": "🔥 Trending #5: Aero (AERO)",
-  "message": "Rank #117 · -6.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 14/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/aero",
-  "priority": 2
- },
- {
-  "t": 1797913158,
-  "title": "🔥 Trending #1: Ondo (ONDO)",
-  "message": "Rank #74 · -19.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/ondo-finance",
-  "priority": 2
- },
- {
   "t": 1797913158,
   "title": "🔥 Trending #2: Solana (SOL)",
   "message": "Rank #7 · -1.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
@@ -417,6 +403,20 @@
   "title": "🔥 Trending #5: Lighter (LIT)",
   "message": "Rank #85 · +4.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 15/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/lighter",
+  "priority": 2
+ },
+ {
+  "t": 1798217245,
+  "title": "🔥 Trending #6: Pepe (PEPE)",
+  "message": "Rank #47 · -0.7% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 15/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/pepe",
+  "priority": 2
+ },
+ {
+  "t": 1798217245,
+  "title": "🔥 Trending #7: Ethereum (ETH)",
+  "message": "Rank #2 · -0.3% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 15/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/ethereum",
   "priority": 2
  }
 ]

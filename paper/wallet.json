@@ -1549,12 +1549,17 @@
    "t": 1798190793,
    "v": 82.09,
    "btc": 50016
+  },
+  {
+   "t": 1798217248,
+   "v": 82.09,
+   "btc": 49350
   }
  ],
  "mood": {
   "value": 15,
   "label": "Extreme Fear",
-  "t": 1798190791
+  "t": 1798217245
  },
  "learning": {
   "trending": {
@@ -1579,7 +1584,7 @@
   }
  },
  "pending": [],
- "updated": 1798190793,
+ "updated": 1798217248,
  "rewards": {
   "xp": 221.4,
   "level": "Chart reader",
