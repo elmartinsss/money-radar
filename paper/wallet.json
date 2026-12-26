@@ -1569,12 +1569,17 @@
    "t": 1798272202,
    "v": 82.09,
    "btc": 49205
+  },
+  {
+   "t": 1798296720,
+   "v": 82.09,
+   "btc": 49357
   }
  ],
  "mood": {
   "value": 15,
   "label": "Extreme Fear",
-  "t": 1798272201
+  "t": 1798296717
  },
  "learning": {
   "trending": {
@@ -1599,7 +1604,7 @@
   }
  },
  "pending": [],
- "updated": 1798272202,
+ "updated": 1798296720,
  "rewards": {
   "xp": 221.4,
   "level": "Chart reader",
@@ -2068,13 +2073,6 @@
   "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "CASHCAT",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.2%",
-   "t": 1796794252
-  },
   {
    "type": "skip",
    "symbol": "ENA",
@@ -2908,6 +2906,13 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
    "t": 1798272202
+  },
+  {
+   "type": "skip",
+   "symbol": "TAO",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1798296720
   }
  ],
  "trend": {
