@@ -1,40 +1,5 @@
 [
  {
-  "t": 1797965804,
-  "title": "🔥 Trending #4: Zcash (ZEC)",
-  "message": "Rank #11 · -3.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/zcash",
-  "priority": 2
- },
- {
-  "t": 1797965804,
-  "title": "🔥 Trending #5: Venice Token (VVV)",
-  "message": "Rank #52 · -1.8% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/venice-token",
-  "priority": 2
- },
- {
-  "t": 1797965804,
-  "title": "🔥 Trending #6: Canton (CC)",
-  "message": "Rank #23 · +9.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/canton-network",
-  "priority": 2
- },
- {
-  "t": 1797965804,
-  "title": "🔥 Trending #7: HOME (HOME)",
-  "message": "Rank #489 · +9.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/home",
-  "priority": 2
- },
- {
-  "t": 1797983200,
-  "title": "🔥 Trending #5: Starknet (STRK)",
-  "message": "Rank #100 · +16.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/starknet",
-  "priority": 2
- },
- {
   "t": 1797997321,
   "title": "🔥 Trending #1: Zcash (ZEC)",
   "message": "Rank #11 · +15.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 10/100 Extreme Fear 🥶.",
@@ -417,6 +382,41 @@
   "title": "🔥 Trending #7: Ethereum (ETH)",
   "message": "Rank #2 · +1.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 15/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/ethereum",
+  "priority": 2
+ },
+ {
+  "t": 1798272201,
+  "title": "📰 Bitdeer says Century Huatong stake was below 1% at listing and denies partnership - PrimeXBT",
+  "message": "Risk: 🟢 news from a known outlet. Read before acting.\nMatched: listing, partnership · via news.google.com",
+  "click": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcmV1S0NjdU5WYVdVZW1xYmhJWE5kVjNVMTJqOG1RQnB4bV94YUY1clppa21kc3JKcS1Iclp2UW9abnIzNG42Q1p6SER6cXlNY0VZc3pNYllIbUt6eEdKWnhDYVVLTzZXdmFpSTIxZWJpSi04bUE1MFVwdXZGWGdkdDhvS1BnS3hnQWJDQ1BBcmlqc1lFN0dNTUdBZDVFazktVjVfU09sRzYzdzg?oc=5",
+  "priority": 3
+ },
+ {
+  "t": 1798272201,
+  "title": "🔥 Trending #1: Movement (MOVE)",
+  "message": "Rank #580 · +44.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 15/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/movement",
+  "priority": 2
+ },
+ {
+  "t": 1798272201,
+  "title": "🔥 Trending #4: SkyAI (SKYAI)",
+  "message": "Rank #235 · +29.7% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 15/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/skyai",
+  "priority": 2
+ },
+ {
+  "t": 1798272201,
+  "title": "🔥 Trending #5: Canton (CC)",
+  "message": "Rank #23 · +8.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 15/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/canton-network",
+  "priority": 2
+ },
+ {
+  "t": 1798272201,
+  "title": "🔥 Trending #7: Venice Token (VVV)",
+  "message": "Rank #47 · +0.7% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 15/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/venice-token",
   "priority": 2
  }
 ]

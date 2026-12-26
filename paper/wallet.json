@@ -1564,12 +1564,17 @@
    "t": 1798249837,
    "v": 82.09,
    "btc": 50016
+  },
+  {
+   "t": 1798272202,
+   "v": 82.09,
+   "btc": 49205
   }
  ],
  "mood": {
   "value": 15,
   "label": "Extreme Fear",
-  "t": 1798249835
+  "t": 1798272201
  },
  "learning": {
   "trending": {
@@ -1594,7 +1599,7 @@
   }
  },
  "pending": [],
- "updated": 1798249837,
+ "updated": 1798272202,
  "rewards": {
   "xp": 221.4,
   "level": "Chart reader",
@@ -2063,13 +2068,6 @@
   "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "BTC",
-   "signal": "fear_dip",
-   "reason": "below its 50-day average (downtrend), not buying",
-   "t": 1796794252
-  },
   {
    "type": "skip",
    "symbol": "CASHCAT",
@@ -2903,6 +2901,13 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.2%",
    "t": 1798249837
+  },
+  {
+   "type": "skip",
+   "symbol": "MOVE",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
+   "t": 1798272202
   }
  ],
  "trend": {
