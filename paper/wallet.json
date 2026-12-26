@@ -633,7 +633,7 @@
  ],
  "started": 1793366521.920483,
  "btc_start": 77216,
- "last_report": "2026-12-25",
+ "last_report": "2026-12-26",
  "equity": [
   {
    "t": 1793366862,
@@ -1574,12 +1574,17 @@
    "t": 1798296720,
    "v": 82.09,
    "btc": 49357
+  },
+  {
+   "t": 1798312568,
+   "v": 82.09,
+   "btc": 49436
   }
  ],
  "mood": {
   "value": 15,
   "label": "Extreme Fear",
-  "t": 1798296717
+  "t": 1798312565
  },
  "learning": {
   "trending": {
@@ -1604,7 +1609,7 @@
   }
  },
  "pending": [],
- "updated": 1798296720,
+ "updated": 1798312568,
  "rewards": {
   "xp": 221.4,
   "level": "Chart reader",
