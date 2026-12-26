@@ -1559,12 +1559,17 @@
    "t": 1798234922,
    "v": 82.09,
    "btc": 49886
+  },
+  {
+   "t": 1798249837,
+   "v": 82.09,
+   "btc": 50016
   }
  ],
  "mood": {
   "value": 15,
   "label": "Extreme Fear",
-  "t": 1798234919
+  "t": 1798249835
  },
  "learning": {
   "trending": {
@@ -1589,7 +1594,7 @@
   }
  },
  "pending": [],
- "updated": 1798234922,
+ "updated": 1798249837,
  "rewards": {
   "xp": 221.4,
   "level": "Chart reader",
@@ -2058,34 +2063,6 @@
   "trades": 24
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "BTC",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
-   "t": 1796719294
-  },
-  {
-   "type": "skip",
-   "symbol": "PENGU",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
-   "t": 1796719294
-  },
-  {
-   "type": "skip",
-   "symbol": "TRUMP",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
-   "t": 1796763361
-  },
-  {
-   "type": "skip",
-   "symbol": "ENA",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
-   "t": 1796763361
-  },
   {
    "type": "skip",
    "symbol": "BTC",
@@ -2898,6 +2875,34 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
    "t": 1798234922
+  },
+  {
+   "type": "skip",
+   "symbol": "BTC",
+   "signal": "fear_dip",
+   "reason": "below its 50-day average (downtrend), not buying",
+   "t": 1798249837
+  },
+  {
+   "type": "skip",
+   "symbol": "TRUMP",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.2%",
+   "t": 1798249837
+  },
+  {
+   "type": "skip",
+   "symbol": "ZEC",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.2%",
+   "t": 1798249837
+  },
+  {
+   "type": "skip",
+   "symbol": "HYPE",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.2%",
+   "t": 1798249837
   }
  ],
  "trend": {
@@ -2910,7 +2915,7 @@
    "up": true
   },
   "bitcoin": {
-   "day": "2026-12-25",
+   "day": "2026-12-26",
    "up": false
   },
   "NVDA": {
