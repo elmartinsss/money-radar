@@ -1593,12 +1593,17 @@
    "t": 1798337780,
    "v": 82.07,
    "btc": 49187
+  },
+  {
+   "t": 1798362079,
+   "v": 82.07,
+   "btc": 49761
   }
  ],
  "mood": {
   "value": 16,
   "label": "Extreme Fear",
-  "t": 1798337777
+  "t": 1798362077
  },
  "learning": {
   "trending": {
@@ -1623,7 +1628,7 @@
   }
  },
  "pending": [],
- "updated": 1798337780,
+ "updated": 1798362079,
  "rewards": {
   "xp": 223.4,
   "level": "Chart reader",
@@ -2105,20 +2110,6 @@
   "trades": 25
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "PENGU",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
-   "t": 1796891395
-  },
-  {
-   "type": "skip",
-   "symbol": "BTC",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
-   "t": 1796891395
-  },
   {
    "type": "skip",
    "symbol": "LIT",
@@ -2948,6 +2939,20 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.3%",
    "t": 1798337780
+  },
+  {
+   "type": "skip",
+   "symbol": "ZEC",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.6%",
+   "t": 1798362079
+  },
+  {
+   "type": "skip",
+   "symbol": "MAGMA",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.6%",
+   "t": 1798362079
   }
  ],
  "trend": {
