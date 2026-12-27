@@ -1,34 +1,6 @@
 [
  {
   "t": 1798080900,
-  "title": "🔥 Trending #3: Zcash (ZEC)",
-  "message": "Rank #11 · -2.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/zcash",
-  "priority": 2
- },
- {
-  "t": 1798080900,
-  "title": "🔥 Trending #4: Ethereum (ETH)",
-  "message": "Rank #2 · +1.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/ethereum",
-  "priority": 2
- },
- {
-  "t": 1798080900,
-  "title": "🔥 Trending #5: Notcoin (NOT)",
-  "message": "Rank #540 · +11.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/notcoin",
-  "priority": 2
- },
- {
-  "t": 1798080900,
-  "title": "🔥 Trending #6: Venice Token (VVV)",
-  "message": "Rank #49 · +12.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/venice-token",
-  "priority": 2
- },
- {
-  "t": 1798080900,
   "title": "🔥 Trending #7: Algorand (ALGO)",
   "message": "Rank #65 · -1.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/algorand",
@@ -417,6 +389,34 @@
   "title": "🔥 Trending #7: XRP (XRP)",
   "message": "Rank #6 · +0.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 16/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/ripple",
+  "priority": 2
+ },
+ {
+  "t": 1798387386,
+  "title": "🔥 Trending #2: Official Trump (TRUMP)",
+  "message": "Rank #122 · +0.3% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 16/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/official-trump",
+  "priority": 2
+ },
+ {
+  "t": 1798387386,
+  "title": "🔥 Trending #5: Le Chonk (CHONK)",
+  "message": "Rank #749 · +30.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 16/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/le-chonk",
+  "priority": 2
+ },
+ {
+  "t": 1798387386,
+  "title": "🔥 Trending #6: Sui (SUI)",
+  "message": "Rank #35 · +0.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 16/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/sui",
+  "priority": 2
+ },
+ {
+  "t": 1798387386,
+  "title": "🔥 Trending #7: Pump.fun (PUMP)",
+  "message": "Rank #62 · +5.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 16/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/pump-fun",
   "priority": 2
  }
 ]
