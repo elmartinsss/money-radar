@@ -1618,12 +1618,17 @@
    "t": 1798441442,
    "v": 82.07,
    "btc": 48384
+  },
+  {
+   "t": 1798479720,
+   "v": 82.07,
+   "btc": 48568
   }
  ],
  "mood": {
   "value": 13,
   "label": "Extreme Fear",
-  "t": 1798441440
+  "t": 1798479718
  },
  "learning": {
   "trending": {
@@ -1648,7 +1653,7 @@
   }
  },
  "pending": [],
- "updated": 1798441442,
+ "updated": 1798479720,
  "rewards": {
   "xp": 223.4,
   "level": "Chart reader",
@@ -2130,20 +2135,6 @@
   "trades": 25
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "BTC",
-   "signal": "fear_dip",
-   "reason": "below its 50-day average (downtrend), not buying",
-   "t": 1797067481
-  },
-  {
-   "type": "skip",
-   "symbol": "PENGU",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
-   "t": 1797067481
-  },
   {
    "type": "skip",
    "symbol": "BTC",
@@ -2973,6 +2964,20 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.6%",
    "t": 1798441442
+  },
+  {
+   "type": "skip",
+   "symbol": "TRUMP",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.6%",
+   "t": 1798479720
+  },
+  {
+   "type": "skip",
+   "symbol": "MAGMA",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.6%",
+   "t": 1798479720
   }
  ],
  "trend": {
