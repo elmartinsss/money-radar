@@ -1628,12 +1628,17 @@
    "t": 1798507061,
    "v": 82.07,
    "btc": 49098
+  },
+  {
+   "t": 1798532957,
+   "v": 82.07,
+   "btc": 48603
   }
  ],
  "mood": {
   "value": 12,
   "label": "Extreme Fear",
-  "t": 1798507058
+  "t": 1798532955
  },
  "learning": {
   "trending": {
@@ -1658,7 +1663,7 @@
   }
  },
  "pending": [],
- "updated": 1798507061,
+ "updated": 1798532957,
  "rewards": {
   "xp": 223.4,
   "level": "Chart reader",
@@ -2140,13 +2145,6 @@
   "trades": 25
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "QNT",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.2%",
-   "t": 1797125191
-  },
   {
    "type": "skip",
    "symbol": "PONS",
@@ -2983,6 +2981,13 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.3%",
    "t": 1798507061
+  },
+  {
+   "type": "skip",
+   "symbol": "ICNT",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.6%",
+   "t": 1798532957
   }
  ],
  "trend": {
