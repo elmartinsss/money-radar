@@ -1,27 +1,6 @@
 [
  {
   "t": 1798337777,
-  "title": "🔥 Trending #3: Bitcoin (BTC)",
-  "message": "Rank #1 · -1.3% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 16/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/bitcoin",
-  "priority": 2
- },
- {
-  "t": 1798337777,
-  "title": "🔥 Trending #4: Bittensor (TAO)",
-  "message": "Rank #37 · +3.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 16/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/bittensor",
-  "priority": 2
- },
- {
-  "t": 1798337777,
-  "title": "🔥 Trending #5: Solana (SOL)",
-  "message": "Rank #7 · -2.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 16/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/solana",
-  "priority": 2
- },
- {
-  "t": 1798337777,
   "title": "🔥 Trending #6: NEAR Protocol (NEAR)",
   "message": "Rank #26 · -1.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 16/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/near",
@@ -417,6 +396,27 @@
   "title": "🔥 Trending #7: Banana Gun (BANANA)",
   "message": "Rank #706 · +45.7% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 10/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/banana-gun",
+  "priority": 2
+ },
+ {
+  "t": 1798653563,
+  "title": "📰 Xerox Surges On A Short Squeeze No One Can Copy - Investor's Business Daily",
+  "message": "Risk: 🟢 news from a known outlet. Read before acting.\nMatched: short squeeze, surges · via news.google.com",
+  "click": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oOE8tMHpQdkl2aldLYUJLY3NVS2ZLYXlXTGh6dTdYb1l1Y2tWMkJOTEJVRFdBbDFCWXdkV0NOOVZheUI4cndLaWd4Nm54SlJjT1BKTk0wUFFBZnFsdDBtRGhiakJYN2NHdGMwb2NSNXRoRTg5TmFCMEZkUmo?oc=5",
+  "priority": 3
+ },
+ {
+  "t": 1798653563,
+  "title": "🔥 Trending #4: Hyperliquid (HYPE)",
+  "message": "Rank #11 · +0.7% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 10/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/hyperliquid",
+  "priority": 2
+ },
+ {
+  "t": 1798653563,
+  "title": "🔥 Trending #7: XRP (XRP)",
+  "message": "Rank #6 · -0.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 10/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/ripple",
   "priority": 2
  }
 ]
