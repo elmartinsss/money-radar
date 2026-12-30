@@ -1,54 +1,5 @@
 [
  {
-  "t": 1798272201,
-  "title": "🔥 Trending #5: Canton (CC)",
-  "message": "Rank #23 · +8.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 15/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/canton-network",
-  "priority": 2
- },
- {
-  "t": 1798272201,
-  "title": "🔥 Trending #7: Venice Token (VVV)",
-  "message": "Rank #47 · +0.7% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 15/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/venice-token",
-  "priority": 2
- },
- {
-  "t": 1798296717,
-  "title": "🔥 Trending #2: Bittensor (TAO)",
-  "message": "Rank #38 · +5.3% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 15/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/bittensor",
-  "priority": 2
- },
- {
-  "t": 1798296717,
-  "title": "🔥 Trending #6: TAU FA (TAUFA)",
-  "message": "Rank #754 · +0.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 15/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/tau-fa",
-  "priority": 2
- },
- {
-  "t": 1798312565,
-  "title": "🔥 Trending #4: Pons (PONS)",
-  "message": "Rank #258 · -8.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 15/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/pons",
-  "priority": 2
- },
- {
-  "t": 1798312565,
-  "title": "🔥 Trending #5: XRP (XRP)",
-  "message": "Rank #6 · -1.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 15/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/ripple",
-  "priority": 2
- },
- {
-  "t": 1798312565,
-  "title": "🔥 Trending #6: Ondo (ONDO)",
-  "message": "Rank #73 · -2.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 15/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/ondo-finance",
-  "priority": 2
- },
- {
   "t": 1798312565,
   "title": "🔥 Trending #7: Pi Network (PI)",
   "message": "Rank #80 · +2.3% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 15/100 Extreme Fear 🥶.",
@@ -417,6 +368,55 @@
   "title": "🔥 Trending #7: Sui (SUI)",
   "message": "Rank #35 · +1.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/sui",
+  "priority": 2
+ },
+ {
+  "t": 1798599473,
+  "title": "🔥 Trending #1: Magma Finance (MAGMA)",
+  "message": "Rank #70 · +355.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 10/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/magma-finance",
+  "priority": 2
+ },
+ {
+  "t": 1798599473,
+  "title": "🔥 Trending #2: Sui (SUI)",
+  "message": "Rank #36 · -1.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 10/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/sui",
+  "priority": 2
+ },
+ {
+  "t": 1798599473,
+  "title": "🔥 Trending #3: Starknet (STRK)",
+  "message": "Rank #94 · +14.3% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 10/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/starknet",
+  "priority": 2
+ },
+ {
+  "t": 1798599473,
+  "title": "🔥 Trending #4: Bitcoin (BTC)",
+  "message": "Rank #1 · -1.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 10/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/bitcoin",
+  "priority": 2
+ },
+ {
+  "t": 1798599473,
+  "title": "🔥 Trending #5: Bittensor (TAO)",
+  "message": "Rank #37 · +1.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 10/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/bittensor",
+  "priority": 2
+ },
+ {
+  "t": 1798599473,
+  "title": "🔥 Trending #6: Zcash (ZEC)",
+  "message": "Rank #11 · +7.7% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 10/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/zcash",
+  "priority": 2
+ },
+ {
+  "t": 1798599473,
+  "title": "🔥 Trending #7: Venice Token (VVV)",
+  "message": "Rank #43 · -1.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 10/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/venice-token",
   "priority": 2
  }
 ]

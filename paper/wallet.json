@@ -1643,12 +1643,17 @@
    "t": 1798583336,
    "v": 82.07,
    "btc": 48210
+  },
+  {
+   "t": 1798599476,
+   "v": 82.07,
+   "btc": 48150
   }
  ],
  "mood": {
-  "value": 12,
+  "value": 10,
   "label": "Extreme Fear",
-  "t": 1798583334
+  "t": 1798599473
  },
  "learning": {
   "trending": {
@@ -1673,7 +1678,7 @@
   }
  },
  "pending": [],
- "updated": 1798583336,
+ "updated": 1798599476,
  "rewards": {
   "xp": 223.4,
   "level": "Chart reader",
@@ -2155,27 +2160,6 @@
   "trades": 25
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "BTC",
-   "signal": "fear_dip",
-   "reason": "below its 50-day average (downtrend), not buying",
-   "t": 1797226464
-  },
-  {
-   "type": "skip",
-   "symbol": "BTC",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.2%",
-   "t": 1797226464
-  },
-  {
-   "type": "skip",
-   "symbol": "PI",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.2%",
-   "t": 1797226464
-  },
   {
    "type": "skip",
    "symbol": "TAIKO",
@@ -2998,6 +2982,27 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.6%",
    "t": 1798583336
+  },
+  {
+   "type": "skip",
+   "symbol": "MAGMA",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.3%",
+   "t": 1798599475
+  },
+  {
+   "type": "skip",
+   "symbol": "SUI",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.3%",
+   "t": 1798599475
+  },
+  {
+   "type": "skip",
+   "symbol": "STRK",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.3%",
+   "t": 1798599475
   }
  ],
  "trend": {
