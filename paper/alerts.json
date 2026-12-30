@@ -1,19 +1,5 @@
 [
  {
-  "t": 1798337777,
-  "title": "🔥 Trending #6: NEAR Protocol (NEAR)",
-  "message": "Rank #26 · -1.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 16/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/near",
-  "priority": 2
- },
- {
-  "t": 1798337777,
-  "title": "🔥 Trending #7: Ethereum (ETH)",
-  "message": "Rank #2 · -0.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 16/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/ethereum",
-  "priority": 2
- },
- {
   "t": 1798362077,
   "title": "🔥 Trending #2: Zcash (ZEC)",
   "message": "Rank #11 · +1.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 16/100 Extreme Fear 🥶.",
@@ -417,6 +403,20 @@
   "title": "🔥 Trending #7: XRP (XRP)",
   "message": "Rank #6 · -0.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 10/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/ripple",
+  "priority": 2
+ },
+ {
+  "t": 1798673428,
+  "title": "🔥 Trending #3: Enjin Coin (ENJ)",
+  "message": "Rank #413 · +40.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 10/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/enjincoin",
+  "priority": 2
+ },
+ {
+  "t": 1798673428,
+  "title": "🔥 Trending #6: Stellar (XLM)",
+  "message": "Rank #22 · -2.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 10/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/stellar",
   "priority": 2
  }
 ]

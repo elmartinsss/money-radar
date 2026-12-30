@@ -1658,12 +1658,17 @@
    "t": 1798653567,
    "v": 82.07,
    "btc": 48379
+  },
+  {
+   "t": 1798673430,
+   "v": 82.07,
+   "btc": 49767
   }
  ],
  "mood": {
   "value": 10,
   "label": "Extreme Fear",
-  "t": 1798653563
+  "t": 1798673428
  },
  "learning": {
   "trending": {
@@ -1688,7 +1693,7 @@
   }
  },
  "pending": [],
- "updated": 1798653567,
+ "updated": 1798673430,
  "rewards": {
   "xp": 223.4,
   "level": "Chart reader",
@@ -2165,25 +2170,21 @@
     }
    }
   ],
-  "pending_checks": [],
+  "pending_checks": [
+   {
+    "id": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
+    "chain": "solana",
+    "symbol": "three",
+    "price": 0.001238,
+    "t": 1798673430,
+    "rule": "Rising this hour",
+    "reason": "not trending up this hour"
+   }
+  ],
   "total_reward": -327.79999999999995,
   "trades": 25
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "TAIKO",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.2%",
-   "t": 1797226464
-  },
-  {
-   "type": "skip",
-   "symbol": "BTC",
-   "signal": "fear_dip",
-   "reason": "below its 50-day average (downtrend), not buying",
-   "t": 1797290696
-  },
   {
    "type": "skip",
    "symbol": "ZEC",
@@ -3013,6 +3014,20 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.3%",
    "t": 1798599475
+  },
+  {
+   "type": "skip",
+   "symbol": "BTC",
+   "signal": "fear_dip",
+   "reason": "below its 50-day average (downtrend), not buying",
+   "t": 1798673430
+  },
+  {
+   "type": "skip",
+   "symbol": "ENJ",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.6%",
+   "t": 1798673430
   }
  ],
  "trend": {
@@ -3025,7 +3040,7 @@
    "up": true
   },
   "bitcoin": {
-   "day": "2026-12-30",
+   "day": "2026-12-31",
    "up": false
   },
   "NVDA": {
