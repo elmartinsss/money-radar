@@ -1668,12 +1668,17 @@
    "t": 1798689067,
    "v": 82.07,
    "btc": 50995
+  },
+  {
+   "t": 1798717984,
+   "v": 82.07,
+   "btc": 51021
   }
  ],
  "mood": {
   "value": 19,
   "label": "Extreme Fear",
-  "t": 1798689066
+  "t": 1798717981
  },
  "learning": {
   "trending": {
@@ -1698,7 +1703,7 @@
   }
  },
  "pending": [],
- "updated": 1798689067,
+ "updated": 1798717984,
  "rewards": {
   "xp": 223.4,
   "level": "Chart reader",
@@ -2190,20 +2195,6 @@
   "trades": 25
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "NEAR",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
-   "t": 1797353846
-  },
-  {
-   "type": "skip",
-   "symbol": "PENGU",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
-   "t": 1797353846
-  },
   {
    "type": "skip",
    "symbol": "BTC",
@@ -3033,6 +3024,20 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.3%",
    "t": 1798689067
+  },
+  {
+   "type": "skip",
+   "symbol": "three",
+   "signal": "memecoin",
+   "reason": "I remember losing in situations like this (similar trades), expecting -13.1%",
+   "t": 1798717984
+  },
+  {
+   "type": "skip",
+   "symbol": "NEAR",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.6%",
+   "t": 1798717984
   }
  ],
  "trend": {
