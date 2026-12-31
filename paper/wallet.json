@@ -1663,12 +1663,17 @@
    "t": 1798673430,
    "v": 82.07,
    "btc": 49767
+  },
+  {
+   "t": 1798689067,
+   "v": 82.07,
+   "btc": 50995
   }
  ],
  "mood": {
-  "value": 10,
+  "value": 19,
   "label": "Extreme Fear",
-  "t": 1798673428
+  "t": 1798689066
  },
  "learning": {
   "trending": {
@@ -1693,7 +1698,7 @@
   }
  },
  "pending": [],
- "updated": 1798673430,
+ "updated": 1798689067,
  "rewards": {
   "xp": 223.4,
   "level": "Chart reader",
@@ -2185,27 +2190,6 @@
   "trades": 25
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "ZEC",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
-   "t": 1797290696
-  },
-  {
-   "type": "skip",
-   "symbol": "TAO",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
-   "t": 1797290696
-  },
-  {
-   "type": "skip",
-   "symbol": "BTC",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
-   "t": 1797353846
-  },
   {
    "type": "skip",
    "symbol": "NEAR",
@@ -3028,6 +3012,27 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.6%",
    "t": 1798673430
+  },
+  {
+   "type": "skip",
+   "symbol": "TAO",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.3%",
+   "t": 1798689067
+  },
+  {
+   "type": "skip",
+   "symbol": "STRK",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.3%",
+   "t": 1798689067
+  },
+  {
+   "type": "skip",
+   "symbol": "MAGMA",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.3%",
+   "t": 1798689067
   }
  ],
  "trend": {
