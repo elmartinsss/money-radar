@@ -1,34 +1,6 @@
 [
  {
   "t": 1798441440,
-  "title": "🔥 Trending #2: Bitcoin (BTC)",
-  "message": "Rank #1 · -2.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/bitcoin",
-  "priority": 2
- },
- {
-  "t": 1798441440,
-  "title": "🔥 Trending #3: XRP (XRP)",
-  "message": "Rank #6 · -3.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/ripple",
-  "priority": 2
- },
- {
-  "t": 1798441440,
-  "title": "🔥 Trending #4: Aero (AERO)",
-  "message": "Rank #115 · -3.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/aero",
-  "priority": 2
- },
- {
-  "t": 1798441440,
-  "title": "🔥 Trending #5: Sui (SUI)",
-  "message": "Rank #36 · -2.8% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/sui",
-  "priority": 2
- },
- {
-  "t": 1798441440,
   "title": "🔥 Trending #6: Gram (prev. Toncoin) (GRAM)",
   "message": "Rank #38 · -1.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/the-open-network",
@@ -417,6 +389,34 @@
   "title": "🔥 Trending #7: Canton (CC)",
   "message": "Rank #21 · +5.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 19/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/canton-network",
+  "priority": 2
+ },
+ {
+  "t": 1798790481,
+  "title": "🔥 Trending #3: NEAR Protocol (NEAR)",
+  "message": "Rank #24 · -2.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 19/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/near",
+  "priority": 2
+ },
+ {
+  "t": 1798790481,
+  "title": "🔥 Trending #4: SkyAI (SKYAI)",
+  "message": "Rank #813 · -19.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 19/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/skyai",
+  "priority": 2
+ },
+ {
+  "t": 1798790481,
+  "title": "🔥 Trending #6: Bittensor (TAO)",
+  "message": "Rank #42 · -0.3% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 19/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/bittensor",
+  "priority": 2
+ },
+ {
+  "t": 1798790481,
+  "title": "🔥 Trending #7: Zama (ZAMA)",
+  "message": "Rank #236 · -8.3% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 19/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/zama",
   "priority": 2
  }
 ]
