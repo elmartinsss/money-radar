@@ -1678,12 +1678,17 @@
    "t": 1798745765,
    "v": 82.07,
    "btc": 49252
+  },
+  {
+   "t": 1798764956,
+   "v": 82.07,
+   "btc": 49174
   }
  ],
  "mood": {
   "value": 19,
   "label": "Extreme Fear",
-  "t": 1798745762
+  "t": 1798764953
  },
  "learning": {
   "trending": {
@@ -1708,7 +1713,7 @@
   }
  },
  "pending": [],
- "updated": 1798745765,
+ "updated": 1798764956,
  "rewards": {
   "xp": 223.4,
   "level": "Chart reader",
@@ -1786,7 +1791,7 @@
    "Rising this hour": {
     "saves": 4,
     "missed": 3,
-    "neutral": 23,
+    "neutral": 24,
     "examples": [
      "$DESSA -52% (saved)",
      "$GATO +58% (missed)",
@@ -2185,49 +2190,11 @@
     }
    }
   ],
-  "pending_checks": [
-   {
-    "id": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
-    "chain": "solana",
-    "symbol": "three",
-    "price": 0.001238,
-    "t": 1798673430,
-    "rule": "Rising this hour",
-    "reason": "not trending up this hour"
-   }
-  ],
+  "pending_checks": [],
   "total_reward": -327.79999999999995,
   "trades": 25
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "BTC",
-   "signal": "fear_dip",
-   "reason": "below its 50-day average (downtrend), not buying",
-   "t": 1797407883
-  },
-  {
-   "type": "skip",
-   "symbol": "BTC",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
-   "t": 1797407883
-  },
-  {
-   "type": "skip",
-   "symbol": "ZEC",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
-   "t": 1797407883
-  },
-  {
-   "type": "skip",
-   "symbol": "LIT",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
-   "t": 1797407883
-  },
   {
    "type": "skip",
    "symbol": "BTC",
@@ -3043,6 +3010,34 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.6%",
    "t": 1798717984
+  },
+  {
+   "type": "skip",
+   "symbol": "BTC",
+   "signal": "fear_dip",
+   "reason": "below its 50-day average (downtrend), not buying",
+   "t": 1798764956
+  },
+  {
+   "type": "skip",
+   "symbol": "TRUMP",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.3%",
+   "t": 1798764956
+  },
+  {
+   "type": "skip",
+   "symbol": "ZEC",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.3%",
+   "t": 1798764956
+  },
+  {
+   "type": "skip",
+   "symbol": "STRK",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.3%",
+   "t": 1798764956
   }
  ],
  "trend": {
@@ -3055,7 +3050,7 @@
    "up": true
   },
   "bitcoin": {
-   "day": "2026-12-31",
+   "day": "2027-01-01",
    "up": false
   },
   "NVDA": {
