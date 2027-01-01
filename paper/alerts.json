@@ -1,20 +1,6 @@
 [
  {
   "t": 1798479718,
-  "title": "🔥 Trending #2: Official Trump (TRUMP)",
-  "message": "Rank #124 · -3.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/official-trump",
-  "priority": 2
- },
- {
-  "t": 1798479718,
-  "title": "🔥 Trending #3: Magma Finance (MAGMA)",
-  "message": "Rank #168 · +62.3% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/magma-finance",
-  "priority": 2
- },
- {
-  "t": 1798479718,
   "title": "🔥 Trending #5: Frax (prev. FXS) (FRAX)",
   "message": "Rank #316 · +43.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/frax-share",
@@ -417,6 +403,20 @@
   "title": "🔥 Trending #7: Fartcoin (FARTCOIN)",
   "message": "Rank #288 · +21.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 19/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/fartcoin",
+  "priority": 2
+ },
+ {
+  "t": 1798842428,
+  "title": "🔥 Trending #5: Quant (QNT)",
+  "message": "Rank #43 · +5.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 19/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/quant-network",
+  "priority": 2
+ },
+ {
+  "t": 1798842428,
+  "title": "🔥 Trending #6: Solana (SOL)",
+  "message": "Rank #7 · -1.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 19/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/solana",
   "priority": 2
  }
 ]
