@@ -1,19 +1,5 @@
 [
  {
-  "t": 1798441440,
-  "title": "🔥 Trending #6: Gram (prev. Toncoin) (GRAM)",
-  "message": "Rank #38 · -1.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/the-open-network",
-  "priority": 2
- },
- {
-  "t": 1798441440,
-  "title": "🔥 Trending #7: Starknet (STRK)",
-  "message": "Rank #99 · -15.5% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/starknet",
-  "priority": 2
- },
- {
   "t": 1798479718,
   "title": "🔥 Trending #2: Official Trump (TRUMP)",
   "message": "Rank #124 · -3.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 13/100 Extreme Fear 🥶.",
@@ -417,6 +403,20 @@
   "title": "🔥 Trending #7: Zama (ZAMA)",
   "message": "Rank #236 · -8.3% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 19/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/zama",
+  "priority": 2
+ },
+ {
+  "t": 1798821352,
+  "title": "🔥 Trending #6: Pearl (PEARL)",
+  "message": "Rank #89 · -4.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 19/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/pearl-2",
+  "priority": 2
+ },
+ {
+  "t": 1798821352,
+  "title": "🔥 Trending #7: Fartcoin (FARTCOIN)",
+  "message": "Rank #288 · +21.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 19/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/fartcoin",
   "priority": 2
  }
 ]
