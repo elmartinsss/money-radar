@@ -1703,12 +1703,17 @@
    "t": 1798858370,
    "v": 82.07,
    "btc": 47239
+  },
+  {
+   "t": 1798883846,
+   "v": 82.07,
+   "btc": 46974
   }
  ],
  "mood": {
   "value": 12,
   "label": "Extreme Fear",
-  "t": 1798858368
+  "t": 1798883843
  },
  "learning": {
   "trending": {
@@ -1733,7 +1738,7 @@
   }
  },
  "pending": [],
- "updated": 1798858370,
+ "updated": 1798883846,
  "rewards": {
   "xp": 223.4,
   "level": "Chart reader",
@@ -2215,20 +2220,6 @@
   "trades": 25
  },
  "activity": [
-  {
-   "type": "skip",
-   "symbol": "ENA",
-   "signal": "trending",
-   "reason": "I remember losing in situations like this (signal: trending), expecting -14.7%",
-   "t": 1797515414
-  },
-  {
-   "type": "skip",
-   "symbol": "BITCOIN",
-   "signal": "momentum",
-   "reason": "below its 50-day average (downtrend), not buying",
-   "t": 1797533217
-  },
   {
    "type": "skip",
    "symbol": "ETHEREUM",
@@ -3058,6 +3049,20 @@
    "signal": "trending",
    "reason": "I remember losing in situations like this (signal: trending), expecting -14.3%",
    "t": 1798858370
+  },
+  {
+   "type": "skip",
+   "symbol": "SOL",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.6%",
+   "t": 1798883846
+  },
+  {
+   "type": "skip",
+   "symbol": "TAO",
+   "signal": "trending",
+   "reason": "I remember losing in situations like this (signal: trending), expecting -14.6%",
+   "t": 1798883846
   }
  ],
  "trend": {

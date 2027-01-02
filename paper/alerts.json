@@ -1,40 +1,5 @@
 [
  {
-  "t": 1798507058,
-  "title": "🔥 Trending #6: Magma Finance (MAGMA)",
-  "message": "Rank #141 · +129.7% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/magma-finance",
-  "priority": 2
- },
- {
-  "t": 1798507058,
-  "title": "🔥 Trending #7: Starknet (STRK)",
-  "message": "Rank #99 · -4.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/starknet",
-  "priority": 2
- },
- {
-  "t": 1798532955,
-  "title": "📰 MAGMA price surges 106% to $1 ahead of South Korea’s Upbit listing - Crypto News",
-  "message": "Risk: 🟢 news from a known outlet. Read before acting.\nMatched: listing, surges · via news.google.com",
-  "click": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNnByMnl0ZklrRlV6WVFjQmZtSmhCNjFsR1NaZDliaWxMeUdWZFVyWFdyLUdUNy1vOGFpMlAyVk0xTWVCbkpMMXJYV3dPX00tbkNiQk5Lb0xYeXlLaE52MHh6d1ZHdnVwVm02UnJPQThaRDFlZDRKVGp2bVdMWlROS1BIQklpQWhsRWRvVA?oc=5",
-  "priority": 3
- },
- {
-  "t": 1798532955,
-  "title": "📰 South Korea’s Fair Trade Commission Pushes Crypto LP System to Curb Listing Surges, Narrow Exchange Liquidity Gaps - b",
-  "message": "Risk: 🟢 news from a known outlet. Read before acting.\nMatched: listing, surges · via news.google.com",
-  "click": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MQTJidDhiTzNRZmFBSDFFSDlJZGhYeEhvUHdsX0Z1djJPaUJJZFVRMDN4MDV4a2E2SjEwbnB4bFh2enFTR044LV9ySUFzbnR3alFNMg?oc=5",
-  "priority": 3
- },
- {
-  "t": 1798532955,
-  "title": "🔥 Trending #3: Impossible Cloud Network Token (ICNT)",
-  "message": "Rank #222 · +63.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/impossible-cloud-network-token",
-  "priority": 2
- },
- {
   "t": 1798532955,
   "title": "🔥 Trending #5: SkyAI (SKYAI)",
   "message": "Rank #413 · -49.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
@@ -417,6 +382,41 @@
   "title": "🔥 Trending #7: NEAR Protocol (NEAR)",
   "message": "Rank #24 · +2.9% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/near",
+  "priority": 2
+ },
+ {
+  "t": 1798883843,
+  "title": "🔥 Trending #2: Solana (SOL)",
+  "message": "Rank #7 · -4.7% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/solana",
+  "priority": 2
+ },
+ {
+  "t": 1798883843,
+  "title": "🔥 Trending #3: Bittensor (TAO)",
+  "message": "Rank #44 · -6.6% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/bittensor",
+  "priority": 2
+ },
+ {
+  "t": 1798883843,
+  "title": "🔥 Trending #4: Comedian (BAN)",
+  "message": "Rank #206 · -2.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/comedian",
+  "priority": 2
+ },
+ {
+  "t": 1798883843,
+  "title": "🔥 Trending #5: SkyAI (SKYAI)",
+  "message": "Rank #719 · +20.8% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/skyai",
+  "priority": 2
+ },
+ {
+  "t": 1798883843,
+  "title": "🔥 Trending #6: Veranta (AVNT)",
+  "message": "Rank #625 · +30.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/avantis",
   "priority": 2
  }
 ]
