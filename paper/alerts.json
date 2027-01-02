@@ -1,33 +1,5 @@
 [
  {
-  "t": 1798532955,
-  "title": "🔥 Trending #5: SkyAI (SKYAI)",
-  "message": "Rank #413 · -49.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/skyai",
-  "priority": 2
- },
- {
-  "t": 1798532955,
-  "title": "🔥 Trending #6: Uniswap (UNI)",
-  "message": "Rank #28 · +6.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/uniswap",
-  "priority": 2
- },
- {
-  "t": 1798532955,
-  "title": "🔥 Trending #7: PancakeSwap (CAKE)",
-  "message": "Rank #98 · +1.3% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/pancakeswap-token",
-  "priority": 2
- },
- {
-  "t": 1798562688,
-  "title": "🔥 Trending #7: Cetus Protocol (CETUS)",
-  "message": "Rank #784 · +34.0% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
-  "click": "https://www.coingecko.com/en/coins/cetus-protocol",
-  "priority": 2
- },
- {
   "t": 1798583334,
   "title": "🔥 Trending #1: Tezos (XTZ)",
   "message": "Rank #144 · +0.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
@@ -417,6 +389,34 @@
   "title": "🔥 Trending #6: Veranta (AVNT)",
   "message": "Rank #625 · +30.1% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
   "click": "https://www.coingecko.com/en/coins/avantis",
+  "priority": 2
+ },
+ {
+  "t": 1798908695,
+  "title": "📉 Ethereum -7.7% in 24h",
+  "message": "Now $1,490.15\nRisk: 🟢 big coin, real move. Find out WHY before doing anything.",
+  "click": "https://www.coingecko.com/en/coins/ethereum",
+  "priority": 4
+ },
+ {
+  "t": 1798908695,
+  "title": "🔥 Trending #2: Official Trump (TRUMP)",
+  "message": "Rank #129 · -10.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/official-trump",
+  "priority": 2
+ },
+ {
+  "t": 1798908695,
+  "title": "🔥 Trending #3: XRP (XRP)",
+  "message": "Rank #6 · -5.2% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/ripple",
+  "priority": 2
+ },
+ {
+  "t": 1798908695,
+  "title": "🔥 Trending #4: Ethereum (ETH)",
+  "message": "Rank #2 · -7.4% 24h\nRisk: 🟡 trending = lots of people searching it. Usually late to the move.\nMarket mood: 12/100 Extreme Fear 🥶.",
+  "click": "https://www.coingecko.com/en/coins/ethereum",
   "priority": 2
  }
 ]
